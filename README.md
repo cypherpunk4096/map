@@ -58,6 +58,20 @@ The map of [cypherpunk4096](https://github.com/cypherpunk4096), kept inside it: 
 | [coinpunkwallet](https://github.com/cypherpunk4096/coinpunkwallet) | Self-hosted bitcoin wallet, installed by a script you can read. The 2014 Coinpunk procedure, made to run again. | 2026-08-06 |
 | [pay2play](https://github.com/cypherpunk4096/pay2play) | pay2play — pay to play: a confirmed BTC payment IS the login. Modular LAN storefront over your own node: $50 complete-blockchain delivery (tip-attested at the data-initiation moment) · $99+$1 lifetime BANKON BTC WaaS membership. Wallet-signature auth (cryptossh concept, in-house for Bitcoin) · FireFTP/FireSSH lineage. cypherpunk4096. | 2026-08-26 |
 
+## Communication tools reference
+
+[eXcomm](https://github.com/eXcomm), *the easy X communications machine*: 406 repositories gathered from 2015 to 2022, sorted by what they do. **[Open the board](https://cypherpunk4096.github.io/map/site/eXcomm.html)**: tabs, accordion shelves, sorting, and a kit you drag tools into. Agents: [eXcomm/llms.txt](eXcomm/llms.txt).
+
+| Tab | Shelves |
+|---|---|
+| **Talk** | Voice & video calls (51) · Chat & teams (32) · Realtime & notifications (19) · Mail (10) |
+| **Protect** | Off-the-record messaging (20) · Encrypted messengers (27) · Private networks (25) · Keys, encryption & sign-in (24) · Privacy & hardening (18) |
+| **Move** | Files, SSH & sync (15) |
+| **Pay** | Bitcoin, wallets & exchanges (73) |
+| **Build** | 3D & the visual interface (28) · Sound, sight & learning (8) · Android & phones (19) · Systems & live Linux (19) · Network study & forensics (8) · Web & developer tools (10) |
+
+These are historical copies. For encryption and anything that faces a network, use the upstream project's current release.
+
 ## Thanks
 
 To the **100,000 developers** and the **million man-hours** that went into making this possible: the people who wrote Bitcoin Core, the compilers, the libraries, the standards and the tools this work stands on. Thank you.
@@ -79,8 +93,9 @@ The developers and the hours are a tribute in round numbers, not a count. The el
 | [llms.txt](llms.txt) | The fast read for agents: one line per repository |
 | [site/](site/) | The browsable map. Online at <https://cypherpunk4096.github.io/map/>, or clone and open `site/index.html` |
 | [site/llms.txt](site/llms.txt) · [site/cypherpunk4096.xml](site/cypherpunk4096.xml) | The full map for machines |
+| [eXcomm/](eXcomm/) | The communication tools reference: its categories, and [llms.txt](eXcomm/llms.txt) for agents |
 | [cypherpunk4096/repomapper.json](cypherpunk4096/repomapper.json) · [site.json](site.json) · [theme.css](theme.css) | Categories, text and theme |
 | [refresh.py](refresh.py) | Takes a new snapshot and rebuilds everything here, this page included |
-| [snapshots/](snapshots/) | The GitHub API snapshot the map is built from |
+| [snapshots/](snapshots/) | The GitHub API snapshots the maps are built from |
 
 Made with [repomapper](https://github.com/cryptoAGI/repomapper). Licence: [BANKON](LICENSE), [MIT](LICENSE.MIT) tier; each mapped repository keeps its own.

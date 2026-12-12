@@ -1,17 +1,18 @@
 #!/usr/bin/env python3
-"""Refresh this map: snapshot the organization, build the site, gfx/field.svg, README.md and llms.txt.
+"""Refresh this map: snapshot the organization, build the site, gfx/field.svg, README.md and the two llms.txt files.
 
   PYTHONPATH=<repomapper checkout> python3 refresh.py            snapshot, then build
-  PYTHONPATH=<repomapper checkout> python3 refresh.py --offline  build from the snapshot already here
+  PYTHONPATH=<repomapper checkout> python3 refresh.py --offline  build from the snapshots already here
+  PYTHONPATH=<repomapper checkout> python3 refresh.py --tools    snapshot eXcomm again too (about 80 calls)
 
-Needs repomapper 0.3.0 or later and, for a snapshot, gh logged in. Public repositories only.
+Needs repomapper 0.4.0 or later and, for a snapshot, gh logged in. Public repositories only.
 """
 import collections, json, os, re, sys
 
 from repomapper.build import build
 from repomapper.fetch import fetch
 
-ORG, SELF, N = "cypherpunk4096", "map", 4096
+ORG, SELF, N, TOOLS = "cypherpunk4096", "map", 4096, "eXcomm"
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 SNAP = os.path.join("snapshots", ORG)
 
@@ -34,7 +35,7 @@ def first_sentence(r):
     return re.split(r"(?<=[^.\s])\.\s", d)[0].rstrip(".")
 
 
-def llms(rs, taken):
+def llms(rs, taken, ts, tabs):
     raw = lambda n: f"https://raw.githubusercontent.com/{ORG}/{n}/HEAD/" + ("profile/README.md" if n == ".github" else "README.md")
     o = [f"# {ORG}\n",
          f"> The next power of two. {N} is a number (2^12) and a date (the year {N}). A strict superset of cypherpunk2048: "
@@ -49,6 +50,9 @@ def llms(rs, taken):
         o += [f"- [{r['n']}]({raw(r['n'])}): {first_sentence(r)}" + (f" (fork of {r['u']})" if r["u"] else "") for r in sub]
         o.append("")
     base = f"https://raw.githubusercontent.com/{ORG}/{SELF}/main/site"
+    o += ["## Communication tools reference\n",
+          f"- [{TOOLS}](https://raw.githubusercontent.com/{ORG}/{SELF}/main/{TOOLS}/llms.txt): {len(ts)} tools, one line each with the upstream link. "
+          + " ".join(f"{t['name']}: {'; '.join(t['categories'])}." for t in tabs) + "\n"]
     o += ["## Thanks\n",
           f"To the {DEVELOPERS:,} developers and the million man-hours that made this possible. At an assumed {WATTS} W a "
           f"workstation: {KW_EACH:g} kW each, {KW_ALL:,.0f} kW ({KW_ALL / 1000:g} MW) all at once, {KWH:,.0f} kWh ({KWH / 1000:g} MWh) over the million hours.\n",
@@ -59,6 +63,32 @@ def llms(rs, taken):
           "- [cypherpunk2048](https://github.com/cypherpunk2048): the standard this one stands on"]
     with open("llms.txt", "w") as f:
         f.write("\n".join(o) + "\n")
+
+
+def shelves_of(rs):
+    out = collections.OrderedDict()
+    for r in rs:
+        out.setdefault(r["c"], []).append(r)
+    return out
+
+
+def tools_llms(ts, tabs):
+    """eXcomm/llms.txt: one line per tool, linked to the upstream project where it is still there."""
+    o = [f"# {TOOLS}: communication tools reference\n",
+         f"> {len(ts)} repositories gathered from 2015 to 2022 by {TOOLS}, the easy X communications machine, sorted by what they do. "
+         "Each link is the upstream project where it is still there, otherwise the copy.\n",
+         "These are historical copies. For encryption and anything that faces a network, use the upstream project's current release.\n"]
+    shelves = shelves_of(ts)
+    for t in tabs:
+        for c in t["categories"]:
+            o.append(f"## {t['name']}: {c}\n")
+            for r in shelves[c]:
+                d = first_sentence(r) if r["d"] else ""
+                note = " (upstream archived)" if r["u"] and r.get("a") else " (copy only)" if not r["u"] and not r["o"] else ""
+                o.append(f"- [{r['n']}](https://github.com/{r['u'] or TOOLS + '/' + r['n']})" + (f": {d}" if d else "") + note)
+            o.append("")
+    with open(f"{TOOLS}/llms.txt", "w") as f:
+        f.write("\n".join(o))
 
 
 def field(year):
@@ -79,7 +109,7 @@ def field(year):
         f.write(svg)
 
 
-def readme(rs, taken):
+def readme(rs, taken, ts, tabs):
     year = int(taken[:4])
     cell = lambda t: (t or "—").replace("|", "\\|")
     o = ["<!-- written by refresh.py: edit that, or cypherpunk4096/repomapper.json, not this file -->",
@@ -101,6 +131,14 @@ def readme(rs, taken):
             what = cell(r["d"]) + (f"{'' if r['d'].endswith('.') else '.'} Forked from [{r['u']}](https://github.com/{r['u']})." if r["u"] else "")
             o.append(f"| [{r['n']}](https://github.com/{ORG}/{r['n']})" + (" · *you are here*" if r["n"] == SELF else "") + f" | {what} | {r['cr']} |")
         o.append("")
+    n = collections.Counter(r["c"] for r in ts)
+    o += ["## Communication tools reference\n",
+          f"[{TOOLS}](https://github.com/{TOOLS}), *the easy X communications machine*: {len(ts)} repositories gathered from 2015 to 2022, sorted by what they do. "
+          f"**[Open the board](https://{ORG}.github.io/{SELF}/site/{TOOLS}.html)**: tabs, accordion shelves, sorting, and a kit you drag tools into. "
+          f"Agents: [{TOOLS}/llms.txt]({TOOLS}/llms.txt).\n",
+          "| Tab | Shelves |\n|---|---|"]
+    o += [f"| **{t['name']}** | " + " · ".join(f"{c} ({n[c]})" for c in t["categories"]) + " |" for t in tabs]
+    o += ["\nThese are historical copies. For encryption and anything that faces a network, use the upstream project's current release.\n"]
     o += ["## Thanks\n",
           f"To the **{DEVELOPERS:,} developers** and the **million man-hours** that went into making this possible: the people who wrote "
           "Bitcoin Core, the compilers, the libraries, the standards and the tools this work stands on. Thank you.\n",
@@ -116,9 +154,10 @@ def readme(rs, taken):
           "| [llms.txt](llms.txt) | The fast read for agents: one line per repository |",
           "| [site/](site/) | The browsable map. Online at <https://cypherpunk4096.github.io/map/>, or clone and open `site/index.html` |",
           "| [site/llms.txt](site/llms.txt) · [site/cypherpunk4096.xml](site/cypherpunk4096.xml) | The full map for machines |",
+          f"| [{TOOLS}/]({TOOLS}/) | The communication tools reference: its categories, and [llms.txt]({TOOLS}/llms.txt) for agents |",
           "| [cypherpunk4096/repomapper.json](cypherpunk4096/repomapper.json) · [site.json](site.json) · [theme.css](theme.css) | Categories, text and theme |",
           "| [refresh.py](refresh.py) | Takes a new snapshot and rebuilds everything here, this page included |",
-          "| [snapshots/](snapshots/) | The GitHub API snapshot the map is built from |\n",
+          "| [snapshots/](snapshots/) | The GitHub API snapshots the maps are built from |\n",
           "Made with [repomapper](https://github.com/cryptoAGI/repomapper). Licence: [BANKON](LICENSE), [MIT](LICENSE.MIT) tier; each mapped repository keeps its own."]
     with open("README.md", "w") as f:
         f.write("\n".join(o) + "\n")
@@ -126,9 +165,15 @@ def readme(rs, taken):
 
 if "--offline" not in sys.argv:
     fetch(ORG, out="snapshots")
+if "--tools" in sys.argv:
+    fetch(TOOLS, out="snapshots")
 build("site.json")
 taken = load(f"{SNAP}/snapshot.json")["taken"][:10]
 field(int(taken[:4]))
 rows = load(f"site/data/{ORG}.json")
-readme(rows, taken)
-llms(rows, taken)
+ts = load(f"site/data/{TOOLS}.json")
+with open(f"site/data/{TOOLS}.js") as f:
+    tabs = json.loads(re.search(r'"groups": (\[.*?\}\])', f.read())[1])
+readme(rows, taken, ts, tabs)
+llms(rows, taken, ts, tabs)
+tools_llms(ts, tabs)

@@ -62,4 +62,1156 @@
       <description>pay2play — pay to play: a confirmed BTC payment IS the login. Modular LAN storefront over your own node: $50 complete-blockchain delivery (tip-attested at the data-initiation moment) · $99+$1 lifetime BANKON BTC WaaS membership. Wallet-signature auth (cryptossh concept, in-house for Bitcoin) · FireFTP/FireSSH lineage. cypherpunk4096.</description>
     </repository>
   </organization>
+  <organization login="eXcomm" host="github" url="https://github.com/eXcomm" status="frozen" repositories="406" original="8" forks="398" upstream-deleted="1" upstream-archived="79" blocked="0" first="2015-07-03T06:25:49Z" last="2022-01-17T13:25:45Z" page="eXcomm.html" created="2015-07-03" frozen-since="2022-01-17" map="https://github.com/cypherpunk4096/map">
+    <description>easy X communications machine</description>
+    <categories>
+      <category name="Bitcoin, wallets &amp; exchanges" repositories="73" />
+      <category name="Voice &amp; video calls" repositories="51" />
+      <category name="Chat &amp; teams" repositories="32" />
+      <category name="3D &amp; the visual interface" repositories="28" />
+      <category name="Encrypted messengers" repositories="27" />
+      <category name="Private networks" repositories="25" />
+      <category name="Keys, encryption &amp; sign-in" repositories="24" />
+      <category name="Off-the-record messaging" repositories="20" />
+      <category name="Realtime &amp; notifications" repositories="19" />
+      <category name="Android &amp; phones" repositories="19" />
+      <category name="Systems &amp; live Linux" repositories="19" />
+      <category name="Privacy &amp; hardening" repositories="18" />
+      <category name="Files, SSH &amp; sync" repositories="15" />
+      <category name="Mail" repositories="10" />
+      <category name="Web &amp; developer tools" repositories="10" />
+      <category name="Sound, sight &amp; learning" repositories="8" />
+      <category name="Network study &amp; forensics" repositories="8" />
+    </categories>
+    <repository name="android-webrtc" url="https://github.com/eXcomm/android-webrtc" category="Voice &amp; video calls" kind="fork" created="2016-03-16T08:51:45Z" upstream="jitsi/android-webrtc" upstream-url="https://github.com/jitsi/android-webrtc" upstream-archived="true" language="Java" />
+    <repository name="ari-examples" url="https://github.com/eXcomm/ari-examples" category="Voice &amp; video calls" kind="fork" created="2016-02-11T08:10:22Z" upstream="asterisk/ari-examples" upstream-url="https://github.com/asterisk/ari-examples" language="JavaScript">
+      <description>ARI examples in Python and JavaScript.</description>
+    </repository>
+    <repository name="asterisk" url="https://github.com/eXcomm/asterisk" category="Voice &amp; video calls" kind="fork" created="2016-02-11T06:48:47Z" upstream="asterisk/asterisk" upstream-url="https://github.com/asterisk/asterisk" language="C">
+      <description>Mirror of the Asterisk Project repository on https://gerrit.asterisk.org</description>
+    </repository>
+    <repository name="bbb-install" url="https://github.com/eXcomm/bbb-install" category="Voice &amp; video calls" kind="fork" created="2018-08-30T16:13:52Z" upstream="bigbluebutton/bbb-install" upstream-url="https://github.com/bigbluebutton/bbb-install" language="Shell">
+      <description>Easy to use install script for BigBlueButton 2.0 (install/setup BigBlueButton in 15 minutes)</description>
+    </repository>
+    <repository name="bigbluebutton" url="https://github.com/eXcomm/bigbluebutton" category="Voice &amp; video calls" kind="fork" created="2018-08-30T16:13:27Z" upstream="bigbluebutton/bigbluebutton" upstream-url="https://github.com/bigbluebutton/bigbluebutton" language="Java">
+      <description>Complete open source web conferencing system.</description>
+    </repository>
+    <repository name="bigbluebutton-api-js" url="https://github.com/eXcomm/bigbluebutton-api-js" category="Voice &amp; video calls" kind="fork" created="2018-08-30T16:18:35Z" upstream="javascriptit/bigbluebutton-api-js" upstream-url="https://github.com/javascriptit/bigbluebutton-api-js" language="CoffeeScript">
+      <description>A very simple Javascript library that generates links to all methods in BigBlueButton's API</description>
+    </repository>
+    <repository name="bigbluebutton-api-php" url="https://github.com/eXcomm/bigbluebutton-api-php" category="Voice &amp; video calls" kind="fork" created="2018-08-30T16:14:35Z" upstream="bigbluebutton/bigbluebutton-api-php" upstream-url="https://github.com/bigbluebutton/bigbluebutton-api-php" language="PHP">
+      <description>BigBlueButton PHP API</description>
+    </repository>
+    <repository name="dahdi-linux" url="https://github.com/eXcomm/dahdi-linux" category="Voice &amp; video calls" kind="fork" created="2016-02-11T06:52:07Z" upstream="asterisk/dahdi-linux" upstream-url="https://github.com/asterisk/dahdi-linux" language="C">
+      <description>Official mirror of git://git.asterisk.org/dahdi/linux</description>
+    </repository>
+    <repository name="docker" url="https://github.com/eXcomm/docker" category="Voice &amp; video calls" kind="fork" created="2018-08-30T16:14:59Z" upstream="bigbluebutton/docker" upstream-url="https://github.com/bigbluebutton/docker" language="Shell">
+      <description>Docker files for BigBluebutton</description>
+    </repository>
+    <repository name="embedded-jitsi" url="https://github.com/eXcomm/embedded-jitsi" category="Voice &amp; video calls" kind="fork" created="2021-04-19T05:19:49Z" upstream="aeternity/embedded-jitsi" upstream-url="https://github.com/aeternity/embedded-jitsi" upstream-archived="true" />
+    <repository name="greenlight" url="https://github.com/eXcomm/greenlight" category="Voice &amp; video calls" kind="fork" created="2018-08-30T16:14:16Z" upstream="bigbluebutton/greenlight" upstream-url="https://github.com/bigbluebutton/greenlight" language="Ruby">
+      <description>A really simple end-user interface for your BigBlueButton server.</description>
+    </repository>
+    <repository name="infrastructure" url="https://github.com/eXcomm/infrastructure" category="Voice &amp; video calls" kind="fork" created="2016-02-11T06:51:18Z" upstream="asterisk/infrastructure" upstream-url="https://github.com/asterisk/infrastructure" upstream-archived="true" language="Shell">
+      <description>Configuration for the Asterisk project Continuous Integration infrastructure</description>
+    </repository>
+    <repository name="jain-sip" url="https://github.com/eXcomm/jain-sip" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:27:06Z" upstream="jitsi/jain-sip" upstream-url="https://github.com/jitsi/jain-sip" language="Java">
+      <description>Mirror of http://code.google.com/p/jain-sip/. Disclaimer: The default repository is a git-svn mirror of the project found at http://java.net/projects/jsip whose original repository is developed collaboratively by the Advanced Networking Technologies Division at the National Institute of Standards and Technology (NIST) - an agency of the United States Department of Commerce and by a community of individual and enterprise contributors. TeleStax, Inc. will perform some productization work, new features experimentation branches, etc for its TelScale jSIP product that doesn't concern the community from the main repository hence this git repository.</description>
+    </repository>
+    <repository name="jicofo" url="https://github.com/eXcomm/jicofo" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:32:26Z" upstream="jitsi/jicofo" upstream-url="https://github.com/jitsi/jicofo" language="Java">
+      <description>JItsi COnference FOcus is a server side focus component used in Jitsi Meet conferences.</description>
+    </repository>
+    <repository name="jidesha" url="https://github.com/eXcomm/jidesha" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:33:03Z" upstream="jitsi/jidesha" upstream-url="https://github.com/jitsi/jidesha" language="JavaScript">
+      <description>A Chrome extension for Desktop Sharing in Jitsi Meet</description>
+    </repository>
+    <repository name="jigasi" url="https://github.com/eXcomm/jigasi" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:32:01Z" upstream="jitsi/jigasi" upstream-url="https://github.com/jitsi/jigasi" language="Java">
+      <description>JItsi GAteway to SIP : a server-side application that links allows regular SIP clients to join JitMeet conferences hosted by Jitsi Videobridge.</description>
+    </repository>
+    <repository name="jiloin" url="https://github.com/eXcomm/jiloin" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:29:14Z" upstream="jitsi/jiloin" upstream-url="https://github.com/jitsi/jiloin" upstream-archived="true" language="JavaScript">
+      <description>Jitsi Logging Interface</description>
+    </repository>
+    <repository name="jipopro" url="https://github.com/eXcomm/jipopro" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:29:26Z" upstream="jitsi/jipopro" upstream-url="https://github.com/jitsi/jipopro" upstream-archived="true" language="Java" />
+    <repository name="jirecon" url="https://github.com/eXcomm/jirecon" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:27:51Z" upstream="jitsi/jirecon" upstream-url="https://github.com/jitsi/jirecon" upstream-archived="true" language="Java">
+      <description>A Standalone recording container for Jitsi Videobridge conferences that would allow us to run a video recorder as a separat MUC participant.</description>
+    </repository>
+    <repository name="jitsi" url="https://github.com/eXcomm/jitsi" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:26:24Z" upstream="jitsi/jitsi" upstream-url="https://github.com/jitsi/jitsi" language="Java">
+      <description>Jitsi is an audio/video and chat communicator that supports protocols such as SIP, XMPP/Jabber, AIM/ICQ, IRC, Yahoo! and many other useful features.</description>
+    </repository>
+    <repository name="jitsi-1" url="https://github.com/eXcomm/jitsi-1" category="Voice &amp; video calls" kind="fork" created="2015-08-24T05:53:59Z" upstream="bankonme/jitsi" upstream-url="https://github.com/bankonme/jitsi" language="Shell">
+      <description>Open Source Video Calls and Chat</description>
+    </repository>
+    <repository name="jitsi-android" url="https://github.com/eXcomm/jitsi-android" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:32:53Z" upstream="jitsi/jitsi-android" upstream-url="https://github.com/jitsi/jitsi-android" upstream-archived="true" language="Java">
+      <description>Jitsi for Android is an Android port of the Jitsi project: The most feature-rich communicator with support for encrypted audio/video, chat and presence over SIP and XMPP</description>
+    </repository>
+    <repository name="jitsi-android-osgi" url="https://github.com/eXcomm/jitsi-android-osgi" category="Voice &amp; video calls" kind="fork" created="2016-03-16T08:50:45Z" upstream="jitsi/jitsi-android-osgi" upstream-url="https://github.com/jitsi/jitsi-android-osgi" language="Java" />
+    <repository name="jitsi-hammer" url="https://github.com/eXcomm/jitsi-hammer" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:30:08Z" upstream="jitsi/jitsi-hammer" upstream-url="https://github.com/jitsi/jitsi-hammer" upstream-archived="true" language="Java">
+      <description>A traffic generator for Jitsi Videobridge</description>
+    </repository>
+    <repository name="jitsi-lgpl-dependencies" url="https://github.com/eXcomm/jitsi-lgpl-dependencies" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:35:05Z" upstream="jitsi/jitsi-lgpl-dependencies" upstream-url="https://github.com/jitsi/jitsi-lgpl-dependencies" language="C" />
+    <repository name="jitsi-meet" url="https://github.com/eXcomm/jitsi-meet" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:26:45Z" upstream="jitsi/jitsi-meet" upstream-url="https://github.com/jitsi/jitsi-meet" language="JavaScript">
+      <description>Jitsi Videobridge meets WebRTC</description>
+    </repository>
+    <repository name="jitsi-meet-ios" url="https://github.com/eXcomm/jitsi-meet-ios" category="Voice &amp; video calls" kind="fork" created="2016-03-16T08:50:59Z" upstream="kosmosby/jitsi-meet-ios" upstream-url="https://github.com/kosmosby/jitsi-meet-ios">
+      <description>Jitsi Meet for iOS</description>
+    </repository>
+    <repository name="jitsi-meet-packaging" url="https://github.com/eXcomm/jitsi-meet-packaging" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:33:49Z" upstream="dardevelin/jitsi-meet-packaging" upstream-url="https://github.com/dardevelin/jitsi-meet-packaging">
+      <description>Packaging for Jitsi Meet</description>
+    </repository>
+    <repository name="jitsi-meet-torture" url="https://github.com/eXcomm/jitsi-meet-torture" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:30:33Z" upstream="jitsi/jitsi-meet-torture" upstream-url="https://github.com/jitsi/jitsi-meet-torture" language="Java" />
+    <repository name="jitsi-networking" url="https://github.com/eXcomm/jitsi-networking" category="Voice &amp; video calls" kind="fork" created="2021-04-19T05:20:09Z" upstream="aeternity/jitsi-networking" upstream-url="https://github.com/aeternity/jitsi-networking" upstream-archived="true" />
+    <repository name="jitsi-utils" url="https://github.com/eXcomm/jitsi-utils" category="Voice &amp; video calls" kind="fork" created="2015-08-24T05:55:14Z" upstream="hpi-m1-2014/jitsi-utils" upstream-url="https://github.com/hpi-m1-2014/jitsi-utils" language="JavaScript">
+      <description>Utility scripts and tools for use with jitsi, recorded audio and video</description>
+    </repository>
+    <repository name="jitsi-videobridge" url="https://github.com/eXcomm/jitsi-videobridge" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:28:03Z" upstream="jitsi/jitsi-videobridge" upstream-url="https://github.com/jitsi/jitsi-videobridge" language="Java">
+      <description>Jitsi Videobridge is an XMPP server component that allows for multiuser video communication. Unlike the expensive dedicated hardware videobridges, Jitsi Videobridge does not mix the video channels into a composite video stream, but only relays the received video channels to all call participants. Therefore, while it does need to run on a server with good network bandwidth, CPU horsepower is not that critical for performance.</description>
+    </repository>
+    <repository name="jitsi-videobridge-groovysh" url="https://github.com/eXcomm/jitsi-videobridge-groovysh" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:35:29Z" upstream="jitsi/jitsi-videobridge-groovysh" upstream-url="https://github.com/jitsi/jitsi-videobridge-groovysh" upstream-archived="true" language="Java">
+      <description>A Groovy Shell for the Jitsi Videobridge</description>
+    </repository>
+    <repository name="jitsi_js" url="https://github.com/eXcomm/jitsi_js" category="Voice &amp; video calls" kind="original" created="2015-08-24T05:54:27Z" language="JavaScript">
+      <description>Javascript library that interops with the jitsi_applet</description>
+    </repository>
+    <repository name="jsip-api" url="https://github.com/eXcomm/jsip-api" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:35:52Z" upstream="hassenemarnissi/jsip-api" upstream-url="https://github.com/hassenemarnissi/jsip-api">
+      <description>Java API for JAIN-SIP-1.2(JSR-32 maintenance release).</description>
+    </repository>
+    <repository name="libjitsi" url="https://github.com/eXcomm/libjitsi" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:31:06Z" upstream="jitsi/libjitsi" upstream-url="https://github.com/jitsi/libjitsi" language="Java">
+      <description>libjitsi is an advanced Java media library for secure real-time audio/video communication. It allows applications to capture, playback, stream, encode/decode and encrypt audio and video flows. It also allows for advanced features such as audio mixing, handling multiple streams, participation in audio and video conferences. Originally libjitsi was part of the Jitsi client source code but we decided to spin it off so that other projects can also use it. libjitsi is distributed under the terms of the LGPL.</description>
+    </repository>
+    <repository name="mumble" url="https://github.com/eXcomm/mumble" category="Voice &amp; video calls" kind="fork" created="2016-03-16T01:14:14Z" upstream="mumble-voip/mumble" upstream-url="https://github.com/mumble-voip/mumble" language="C++">
+      <description>Mumble VoIP Client/Server</description>
+    </repository>
+    <repository name="obs-studio" url="https://github.com/eXcomm/obs-studio" category="Voice &amp; video calls" kind="fork" created="2016-09-03T18:06:41Z" upstream="obsproject/obs-studio" upstream-url="https://github.com/obsproject/obs-studio" forked-from-gone="studio666/obs-studio" language="C">
+      <description>OBS</description>
+    </repository>
+    <repository name="ring-client-android" url="https://github.com/eXcomm/ring-client-android" category="Voice &amp; video calls" kind="fork" created="2016-02-14T21:59:07Z" upstream="savoirfairelinux/jami-client-android" upstream-url="https://github.com/savoirfairelinux/jami-client-android" language="Java">
+      <description>Mirror of Gerrit Ring Android Client</description>
+    </repository>
+    <repository name="ring-client-gnome" url="https://github.com/eXcomm/ring-client-gnome" category="Voice &amp; video calls" kind="fork" created="2016-02-14T21:57:49Z" upstream="savoirfairelinux/jami-client-gnome" upstream-url="https://github.com/savoirfairelinux/jami-client-gnome" upstream-archived="true" language="C++">
+      <description>Mirror of Gerrit Ring GNOME Client</description>
+    </repository>
+    <repository name="ring-client-macosx" url="https://github.com/eXcomm/ring-client-macosx" category="Voice &amp; video calls" kind="fork" created="2016-02-14T21:56:35Z" upstream="savoirfairelinux/jami-client-macos" upstream-url="https://github.com/savoirfairelinux/jami-client-macos" upstream-archived="true" language="Objective-C++">
+      <description>Mirror of Gerrit Ring MacOSX Client</description>
+    </repository>
+    <repository name="ring-daemon" url="https://github.com/eXcomm/ring-daemon" category="Voice &amp; video calls" kind="fork" created="2016-02-14T21:57:01Z" upstream="savoirfairelinux/jami-daemon" upstream-url="https://github.com/savoirfairelinux/jami-daemon" language="C++">
+      <description>Mirror of Gerrit Ring Core Library and Daemon</description>
+    </repository>
+    <repository name="ring-lrc" url="https://github.com/eXcomm/ring-lrc" category="Voice &amp; video calls" kind="fork" created="2016-02-14T21:57:26Z" upstream="savoirfairelinux/jami-libclient" upstream-url="https://github.com/savoirfairelinux/jami-libclient" upstream-archived="true" language="C++">
+      <description>Mirror of Gerrit Ring LRC Library</description>
+    </repository>
+    <repository name="ring-project" url="https://github.com/eXcomm/ring-project" category="Voice &amp; video calls" kind="fork" created="2016-04-15T09:17:06Z" upstream="savoirfairelinux/jami-project" upstream-url="https://github.com/savoirfairelinux/jami-project" language="Python">
+      <description>All-in-one Ring repository</description>
+    </repository>
+    <repository name="sdp-interop" url="https://github.com/eXcomm/sdp-interop" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:32:42Z" upstream="jitsi/sdp-interop" upstream-url="https://github.com/jitsi/sdp-interop" upstream-archived="true" language="JavaScript">
+      <description>An npm module that converts a Unified Plan SDP to Plan B and vice versa.</description>
+    </repository>
+    <repository name="sdp-simulcast" url="https://github.com/eXcomm/sdp-simulcast" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:33:31Z" upstream="jitsi/sdp-simulcast" upstream-url="https://github.com/jitsi/sdp-simulcast" upstream-archived="true" language="JavaScript">
+      <description>An npm module that enables the native WebRTC simulcast support in Chrome</description>
+    </repository>
+    <repository name="SimpleRTC" url="https://github.com/eXcomm/SimpleRTC" category="Voice &amp; video calls" kind="fork" created="2016-09-05T23:01:44Z" upstream="pubnub/SimpleRTC" upstream-url="https://github.com/pubnub/SimpleRTC" language="JavaScript">
+      <description>A simple WebRTC Video and Voice App</description>
+    </repository>
+    <repository name="Telephone" url="https://github.com/eXcomm/Telephone" category="Voice &amp; video calls" kind="fork" created="2015-12-30T15:16:15Z" upstream="64characters/Telephone" upstream-url="https://github.com/64characters/Telephone" language="Objective-C">
+      <description>SIP softphone for Mac</description>
+    </repository>
+    <repository name="turnserver" url="https://github.com/eXcomm/turnserver" category="Voice &amp; video calls" kind="fork" created="2015-07-03T06:34:17Z" upstream="jitsi/turnserver" upstream-url="https://github.com/jitsi/turnserver" upstream-archived="true" language="Java">
+      <description>Open-source TURN server implementation.</description>
+    </repository>
+    <repository name="voiceconfmanager" url="https://github.com/eXcomm/voiceconfmanager" category="Voice &amp; video calls" kind="fork" created="2018-08-30T16:15:48Z" upstream="bigbluebutton/voiceconfmanager" upstream-url="https://github.com/bigbluebutton/voiceconfmanager" upstream-archived="true" language="Go">
+      <description>BigBlueButton Voice Conference Manager</description>
+    </repository>
+    <repository name="webrtc-chat" url="https://github.com/eXcomm/webrtc-chat" category="Voice &amp; video calls" kind="fork" created="2016-09-05T23:05:40Z" upstream="pubnub/webrtc-chat" upstream-url="https://github.com/pubnub/webrtc-chat" language="JavaScript">
+      <description>A simple webrtc chatting application.</description>
+    </repository>
+    <repository name="3dchat" url="https://github.com/eXcomm/3dchat" category="Chat &amp; teams" kind="original" created="2015-07-03T06:25:49Z">
+      <description>The foundation for a communications interface to faciliate private audio and video conversations in both 2 and 3 dimensions.</description>
+    </repository>
+    <repository name="android-BluetoothChat" url="https://github.com/eXcomm/android-BluetoothChat" category="Chat &amp; teams" kind="fork" created="2017-04-15T20:37:26Z" upstream="googlearchive/android-BluetoothChat" upstream-url="https://github.com/googlearchive/android-BluetoothChat" upstream-archived="true" language="Java" />
+    <repository name="calleth.me" url="https://github.com/eXcomm/calleth.me" category="Chat &amp; teams" kind="fork" created="2021-04-03T23:57:14Z" upstream="CryptoverseCC/calleth.me" upstream-url="https://github.com/CryptoverseCC/calleth.me">
+      <description>Communication platform for Ethereum community</description>
+    </repository>
+    <repository name="chat-example" url="https://github.com/eXcomm/chat-example" category="Chat &amp; teams" kind="fork" created="2018-12-22T07:18:02Z" upstream="socketio/chat-example" upstream-url="https://github.com/socketio/chat-example" language="HTML" />
+    <repository name="cryptopurr" url="https://github.com/eXcomm/cryptopurr" category="Chat &amp; teams" kind="fork" created="2021-04-03T23:55:30Z" upstream="CryptoverseCC/cryptopurr" upstream-url="https://github.com/CryptoverseCC/cryptopurr">
+      <description>CryptoPurr - Purrbook, Facebook For CryptoKitties</description>
+    </repository>
+    <repository name="discourse-openid-connect" url="https://github.com/eXcomm/discourse-openid-connect" category="Chat &amp; teams" kind="fork" created="2021-04-03T23:58:00Z" upstream="CryptoverseCC/discourse-openid-connect" upstream-url="https://github.com/CryptoverseCC/discourse-openid-connect">
+      <description>Log in to Discourse with Ethereum Wallet</description>
+    </repository>
+    <repository name="emojione" url="https://github.com/eXcomm/emojione" category="Chat &amp; teams" kind="fork" created="2016-06-27T23:31:37Z" upstream="RocketChat/emojione" upstream-url="https://github.com/RocketChat/emojione" language="HTML">
+      <description>EmojiOne™ is the open emoji standard. #iwantemojione</description>
+    </repository>
+    <repository name="etherpad-lite" url="https://github.com/eXcomm/etherpad-lite" category="Chat &amp; teams" kind="fork" created="2015-09-18T02:32:34Z" upstream="ether/etherpad" upstream-url="https://github.com/ether/etherpad" language="JavaScript">
+      <description>Etherpad: Really real-time collaborative document editing</description>
+    </repository>
+    <repository name="firechat" url="https://github.com/eXcomm/firechat" category="Chat &amp; teams" kind="fork" created="2016-04-13T05:28:05Z" upstream="FirebaseExtended/firechat" upstream-url="https://github.com/FirebaseExtended/firechat" upstream-archived="true" language="JavaScript">
+      <description>Real-time Chat powered by Firebase</description>
+    </repository>
+    <repository name="friendlychat-web" url="https://github.com/eXcomm/friendlychat-web" category="Chat &amp; teams" kind="fork" created="2018-09-29T09:15:13Z" upstream="firebase/codelab-friendlychat-web" upstream-url="https://github.com/firebase/codelab-friendlychat-web" language="JavaScript">
+      <description>The source for the Firebase codelab for building a cross-platform chat app</description>
+    </repository>
+    <repository name="gnu-social" url="https://github.com/eXcomm/gnu-social" category="Chat &amp; teams" kind="fork" created="2015-08-24T05:46:12Z" upstream="bankonme/gnu-social" upstream-url="https://github.com/bankonme/gnu-social" language="PHP">
+      <description>GNU social is social communication software for both public and private communications.</description>
+    </repository>
+    <repository name="hack.chat" url="https://github.com/eXcomm/hack.chat" category="Chat &amp; teams" kind="fork" created="2015-09-16T19:46:32Z" upstream="AndrewBelt/hack.chat" upstream-url="https://github.com/AndrewBelt/hack.chat" upstream-archived="true" language="JavaScript" />
+    <repository name="iphone-sms" url="https://github.com/eXcomm/iphone-sms" category="Chat &amp; teams" kind="fork" created="2015-07-03T06:50:33Z" upstream="dajulia3/iphone-sms" upstream-url="https://github.com/dajulia3/iphone-sms" language="Ruby">
+      <description>Ruby project for pulling the SMS convo records off of iPhone. Implemented using ActiveRecord</description>
+    </repository>
+    <repository name="playSMS" url="https://github.com/eXcomm/playSMS" category="Chat &amp; teams" kind="fork" created="2016-03-21T15:21:44Z" upstream="playsms/playsms" upstream-url="https://github.com/playsms/playsms" language="PHP">
+      <description>playSMS is a flexible Web-based Mobile Portal System that it can be made to fit to various services such as an SMS gateway, personal messaging systems, corporate and group communication tools</description>
+    </repository>
+    <repository name="purple-facebook" url="https://github.com/eXcomm/purple-facebook" category="Chat &amp; teams" kind="fork" created="2016-02-19T00:29:26Z" upstream="dequis/purple-facebook" upstream-url="https://github.com/dequis/purple-facebook" language="C">
+      <description>Facebook protocol plugin for libpurple</description>
+    </repository>
+    <repository name="rambox" url="https://github.com/eXcomm/rambox" category="Chat &amp; teams" kind="fork" created="2017-03-14T05:02:43Z" upstream="ramboxapp/community-edition" upstream-url="https://github.com/ramboxapp/community-edition" upstream-archived="true" language="JavaScript">
+      <description>Free and Open Source messaging and emailing app that combines common web applications into one.</description>
+    </repository>
+    <repository name="Rocket.Chat" url="https://github.com/eXcomm/Rocket.Chat" category="Chat &amp; teams" kind="fork" created="2016-06-27T22:32:45Z" upstream="RocketChat/Rocket.Chat" upstream-url="https://github.com/RocketChat/Rocket.Chat" language="JavaScript">
+      <description>Have your own Slack like online chat, built with Meteor.</description>
+    </repository>
+    <repository name="Rocket.Chat.Android" url="https://github.com/eXcomm/Rocket.Chat.Android" category="Chat &amp; teams" kind="fork" created="2016-06-27T23:33:02Z" upstream="d-test/Rocket.Chat.Android" upstream-url="https://github.com/d-test/Rocket.Chat.Android" language="Java">
+      <description>Rocket.Chat Native Android Application</description>
+    </repository>
+    <repository name="Rocket.Chat.Audit" url="https://github.com/eXcomm/Rocket.Chat.Audit" category="Chat &amp; teams" kind="fork" created="2018-01-29T22:43:04Z" upstream="RocketChat/Rocket.Chat.Audit" upstream-url="https://github.com/RocketChat/Rocket.Chat.Audit" language="Python">
+      <description>Audits Rocket.Chat communications for compliance</description>
+    </repository>
+    <repository name="Rocket.Chat.Docs" url="https://github.com/eXcomm/Rocket.Chat.Docs" category="Chat &amp; teams" kind="fork" created="2016-07-05T03:04:56Z" upstream="RocketChat/docs-old" upstream-url="https://github.com/RocketChat/docs-old" upstream-archived="true" language="Ruby" />
+    <repository name="Rocket.Chat.Docs.Generator" url="https://github.com/eXcomm/Rocket.Chat.Docs.Generator" category="Chat &amp; teams" kind="fork" created="2016-06-27T23:37:22Z" upstream="RocketChat/Rocket.Chat.Docs.Generator" upstream-url="https://github.com/RocketChat/Rocket.Chat.Docs.Generator" upstream-archived="true" language="CSS">
+      <description>Static pages generator for https://rocket.chat/docs</description>
+    </repository>
+    <repository name="Rocket.Chat.Federation" url="https://github.com/eXcomm/Rocket.Chat.Federation" category="Chat &amp; teams" kind="fork" created="2016-06-27T23:32:36Z" upstream="RocketChat/Rocket.Chat.Federation" upstream-url="https://github.com/RocketChat/Rocket.Chat.Federation" upstream-archived="true" language="JavaScript">
+      <description>Chat servers. United.</description>
+    </repository>
+    <repository name="Rocket.Chat.iOS" url="https://github.com/eXcomm/Rocket.Chat.iOS" category="Chat &amp; teams" kind="fork" created="2016-06-27T23:32:51Z" upstream="RocketChat/Rocket.Chat.iOS" upstream-url="https://github.com/RocketChat/Rocket.Chat.iOS" upstream-archived="true" language="Swift">
+      <description>Rocket.Chat Native iOS Application</description>
+    </repository>
+    <repository name="Rocket.Chat.Ops" url="https://github.com/eXcomm/Rocket.Chat.Ops" category="Chat &amp; teams" kind="fork" created="2016-06-27T23:33:16Z" upstream="RocketChat/Rocket.Chat.Ops" upstream-url="https://github.com/RocketChat/Rocket.Chat.Ops" upstream-archived="true" language="JavaScript">
+      <description>Integrate your apps to Rocket.Chat ! Powered by Hubot.</description>
+    </repository>
+    <repository name="ssh-chat" url="https://github.com/eXcomm/ssh-chat" category="Chat &amp; teams" kind="fork" created="2017-06-10T19:02:22Z" upstream="shazow/ssh-chat" upstream-url="https://github.com/shazow/ssh-chat" language="Go">
+      <description>Chat over SSH.</description>
+    </repository>
+    <repository name="talkcoin-wallet" url="https://github.com/eXcomm/talkcoin-wallet" category="Chat &amp; teams" kind="fork" created="2015-08-24T06:48:46Z" upstream="talkcoin/talkcoin-wallet" upstream-url="https://github.com/talkcoin/talkcoin-wallet" language="C++">
+      <description>The first cryptocurrency with decentralized chat</description>
+    </repository>
+    <repository name="unstoppable-chat" url="https://github.com/eXcomm/unstoppable-chat" category="Chat &amp; teams" kind="fork" created="2021-04-02T05:54:03Z" upstream="unstoppabledomains/unstoppable-chat" upstream-url="https://github.com/unstoppabledomains/unstoppable-chat" upstream-archived="true">
+      <description>Decentralized chat library with GunDB</description>
+    </repository>
+    <repository name="WordPressPlugin" url="https://github.com/eXcomm/WordPressPlugin" category="Chat &amp; teams" kind="fork" created="2016-06-27T23:30:55Z" upstream="RocketChat/WordPressPlugin" upstream-url="https://github.com/RocketChat/WordPressPlugin" language="PHP">
+      <description>Live chat plug-in for WordPress</description>
+    </repository>
+    <repository name="zulip" url="https://github.com/eXcomm/zulip" category="Chat &amp; teams" kind="fork" created="2015-10-06T03:42:26Z" upstream="zulip/zulip" upstream-url="https://github.com/zulip/zulip" language="Python">
+      <description>Zulip server - powerful open source group chat</description>
+    </repository>
+    <repository name="zulip-android" url="https://github.com/eXcomm/zulip-android" category="Chat &amp; teams" kind="fork" created="2015-10-06T03:42:42Z" upstream="zulip/zulip-android-legacy" upstream-url="https://github.com/zulip/zulip-android-legacy" upstream-archived="true" language="Java">
+      <description>Zulip Android app</description>
+    </repository>
+    <repository name="zulip-desktop" url="https://github.com/eXcomm/zulip-desktop" category="Chat &amp; teams" kind="fork" created="2015-10-06T03:42:33Z" upstream="zulip/zulip-desktop-legacy" upstream-url="https://github.com/zulip/zulip-desktop-legacy" upstream-archived="true" language="C++">
+      <description>Zulip desktop app</description>
+    </repository>
+    <repository name="zulip-ios" url="https://github.com/eXcomm/zulip-ios" category="Chat &amp; teams" kind="fork" created="2015-10-06T03:42:38Z" upstream="zulip/zulip-ios-legacy" upstream-url="https://github.com/zulip/zulip-ios-legacy" upstream-archived="true" language="Objective-C">
+      <description>Zulip iOS app</description>
+    </repository>
+    <repository name="android-CustomNotifications" url="https://github.com/eXcomm/android-CustomNotifications" category="Realtime &amp; notifications" kind="fork" created="2017-04-15T20:38:13Z" upstream="googlearchive/android-CustomNotifications" upstream-url="https://github.com/googlearchive/android-CustomNotifications" upstream-archived="true" language="Java" />
+    <repository name="android-NotificationChannels" url="https://github.com/eXcomm/android-NotificationChannels" category="Realtime &amp; notifications" kind="fork" created="2017-04-15T20:34:22Z" upstream="googlearchive/android-NotificationChannels" upstream-url="https://github.com/googlearchive/android-NotificationChannels" upstream-archived="true" language="Java" />
+    <repository name="android-Notifications" url="https://github.com/eXcomm/android-Notifications" category="Realtime &amp; notifications" kind="fork" created="2017-04-15T20:36:05Z" upstream="FreeDao/android-Notifications" upstream-url="https://github.com/FreeDao/android-Notifications" language="Java" />
+    <repository name="angular-meteor" url="https://github.com/eXcomm/angular-meteor" category="Realtime &amp; notifications" kind="fork" created="2016-06-27T20:42:01Z" upstream="javascriptit/angular-meteor" upstream-url="https://github.com/javascriptit/angular-meteor" language="JavaScript">
+      <description>Combining the simplicity and power of AngularJS and Meteor</description>
+    </repository>
+    <repository name="calendar" url="https://github.com/eXcomm/calendar" category="Realtime &amp; notifications" kind="fork" created="2015-08-24T17:08:27Z" upstream="DemocracyOS/calendar" upstream-url="https://github.com/DemocracyOS/calendar" language="JavaScript">
+      <description>Calendar UI component</description>
+    </repository>
+    <repository name="firetube" url="https://github.com/eXcomm/firetube" category="Realtime &amp; notifications" kind="fork" created="2016-04-13T06:05:15Z" upstream="eranation/firetube" upstream-url="https://github.com/eranation/firetube" language="HTML">
+      <description>A simple example of using Firebase security rules to secure a YouTube-like comment system.</description>
+    </repository>
+    <repository name="gateway" url="https://github.com/eXcomm/gateway" category="Realtime &amp; notifications" kind="fork" created="2015-08-24T06:07:30Z" upstream="darkwallet/gateway" upstream-url="https://github.com/darkwallet/gateway" language="Python">
+      <description>Websockets Server Gateway for wallets</description>
+    </repository>
+    <repository name="growl4j" url="https://github.com/eXcomm/growl4j" category="Realtime &amp; notifications" kind="fork" created="2015-07-03T06:34:40Z" upstream="jitsi/growl4j" upstream-url="https://github.com/jitsi/growl4j" language="Objective-C">
+      <description>the OpenSource Java Solution for using Growl</description>
+    </repository>
+    <repository name="guide" url="https://github.com/eXcomm/guide" category="Realtime &amp; notifications" kind="fork" created="2016-07-05T03:07:15Z" upstream="meteor/guide" upstream-url="https://github.com/meteor/guide" upstream-archived="true" language="HTML">
+      <description>:book: Articles about Meteor best practices</description>
+    </repository>
+    <repository name="meteor" url="https://github.com/eXcomm/meteor" category="Realtime &amp; notifications" kind="fork" created="2016-06-27T23:32:03Z" upstream="RocketChat/meteor" upstream-url="https://github.com/RocketChat/meteor" language="JavaScript">
+      <description>Meteor, the JavaScript App Platform</description>
+    </repository>
+    <repository name="msgpack-lite" url="https://github.com/eXcomm/msgpack-lite" category="Realtime &amp; notifications" kind="fork" created="2021-04-19T05:23:45Z" upstream="javascriptit/msgpack-lite" upstream-url="https://github.com/javascriptit/msgpack-lite">
+      <description>Fast Pure JavaScript MessagePack Encoder and Decoder / msgpack.org[JavaScript]</description>
+    </repository>
+    <repository name="notify-demo" url="https://github.com/eXcomm/notify-demo" category="Realtime &amp; notifications" kind="original" created="2015-09-19T23:59:41Z" language="Go">
+      <description>Simplest broadcast written in Go.</description>
+    </repository>
+    <repository name="quill" url="https://github.com/eXcomm/quill" category="Realtime &amp; notifications" kind="fork" created="2015-08-24T17:07:50Z" upstream="DemocracyOS/quill" upstream-url="https://github.com/DemocracyOS/quill" upstream-archived="true" language="JavaScript">
+      <description>A cross browser rich text editor with an API</description>
+    </repository>
+    <repository name="socket.io" url="https://github.com/eXcomm/socket.io" category="Realtime &amp; notifications" kind="fork" created="2018-12-22T07:16:24Z" upstream="socketio/socket.io" upstream-url="https://github.com/socketio/socket.io" language="JavaScript">
+      <description>Realtime application framework (Node.JS server)</description>
+    </repository>
+    <repository name="socket.io-compression-demo" url="https://github.com/eXcomm/socket.io-compression-demo" category="Realtime &amp; notifications" kind="fork" created="2018-12-22T07:18:23Z" upstream="socketio/socket.io-compression-demo" upstream-url="https://github.com/socketio/socket.io-compression-demo" language="JavaScript" />
+    <repository name="socket.io-p2p" url="https://github.com/eXcomm/socket.io-p2p" category="Realtime &amp; notifications" kind="fork" created="2018-12-22T07:19:03Z" upstream="socketio/socket.io-p2p" upstream-url="https://github.com/socketio/socket.io-p2p" language="JavaScript" />
+    <repository name="todos" url="https://github.com/eXcomm/todos" category="Realtime &amp; notifications" kind="fork" created="2016-07-05T03:06:59Z" upstream="meteor/todos" upstream-url="https://github.com/meteor/todos" upstream-archived="true" language="JavaScript">
+      <description>The example app "Todos", written following the Meteor Guide</description>
+    </repository>
+    <repository name="tornado" url="https://github.com/eXcomm/tornado" category="Realtime &amp; notifications" kind="fork" created="2015-08-24T05:18:48Z" upstream="tornadoweb/tornado" upstream-url="https://github.com/tornadoweb/tornado" language="Python">
+      <description>Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed.</description>
+    </repository>
+    <repository name="Websocket-Server" url="https://github.com/eXcomm/Websocket-Server" category="Realtime &amp; notifications" kind="fork" created="2015-08-24T05:50:09Z" upstream="nickolanack/Websocket-Server" upstream-url="https://github.com/nickolanack/Websocket-Server" language="JavaScript">
+      <description>A WebSocket server written in Node JS, allows a client to stream captured audio video to a server where it will be recombined into web friendly formats and served privately to the client or published elsewhere, or made into a broadcast stream for live communication</description>
+    </repository>
+    <repository name="disposable-mailbox" url="https://github.com/eXcomm/disposable-mailbox" category="Mail" kind="fork" created="2018-01-29T22:42:38Z" upstream="synox/disposable-mailbox" upstream-url="https://github.com/synox/disposable-mailbox" upstream-archived="true" language="PHP">
+      <description>self-hosted simple disposable email system (php+js) using catch-all and imap</description>
+    </repository>
+    <repository name="email" url="https://github.com/eXcomm/email" category="Mail" kind="fork" created="2015-07-06T00:12:10Z" upstream="nodejs/email" upstream-url="https://github.com/nodejs/email" language="JavaScript">
+      <description>MX server management for iojs.org (and eventually nodejs.org)</description>
+    </repository>
+    <repository name="ethmail.cc" url="https://github.com/eXcomm/ethmail.cc" category="Mail" kind="fork" created="2021-04-03T23:57:48Z" upstream="CryptoverseCC/ethmail.cc" upstream-url="https://github.com/CryptoverseCC/ethmail.cc">
+      <description>ETHMail.cc</description>
+    </repository>
+    <repository name="GPGMail" url="https://github.com/eXcomm/GPGMail" category="Mail" kind="fork" created="2015-09-18T02:19:35Z" upstream="GPGTools/GPGMail" upstream-url="https://github.com/GPGTools/GPGMail" language="Objective-C">
+      <description>GPG plugin for Apple Mail</description>
+    </repository>
+    <repository name="mailinabox.email" url="https://github.com/eXcomm/mailinabox.email" category="Mail" kind="fork" created="2015-09-18T02:16:46Z" upstream="mail-in-a-box/mailinabox.email" upstream-url="https://github.com/mail-in-a-box/mailinabox.email" language="HTML">
+      <description>The website at mailinabox.email.</description>
+    </repository>
+    <repository name="pecl-mail-mailparse" url="https://github.com/eXcomm/pecl-mail-mailparse" category="Mail" kind="fork" created="2015-08-24T01:30:27Z" upstream="php/pecl-mail-mailparse" upstream-url="https://github.com/php/pecl-mail-mailparse" language="C">
+      <description>Email message manipulation</description>
+    </repository>
+    <repository name="roundcube-majordomo" url="https://github.com/eXcomm/roundcube-majordomo" category="Mail" kind="fork" created="2015-12-04T10:22:38Z" upstream="dyne/roundcube-majordomo" upstream-url="https://github.com/dyne/roundcube-majordomo" language="Shell">
+      <description>Roundcube webmail server-side whitelist helper</description>
+    </repository>
+    <repository name="tutanota" url="https://github.com/eXcomm/tutanota" category="Mail" kind="fork" created="2015-07-05T22:54:35Z" upstream="tutao/tutanota" upstream-url="https://github.com/tutao/tutanota" language="JavaScript">
+      <description>Tutanota is the end-to-end encrypted mail client that enables you to communicate securely with anyone.</description>
+    </repository>
+    <repository name="WebClient" url="https://github.com/eXcomm/WebClient" category="Mail" kind="fork" created="2015-08-17T07:29:22Z" upstream="mallocnode/WebClient" upstream-url="https://github.com/mallocnode/WebClient" language="JavaScript">
+      <description>Official AngularJS Web Client for ProtonMail</description>
+    </repository>
+    <repository name="wmail" url="https://github.com/eXcomm/wmail" category="Mail" kind="fork" created="2016-11-14T07:09:29Z" upstream="Thomas101/wmail" upstream-url="https://github.com/Thomas101/wmail" upstream-archived="true" language="JavaScript">
+      <description>The missing desktop client for Gmail &amp; Google Inbox</description>
+    </repository>
+    <repository name="crypto-emscripten" url="https://github.com/eXcomm/crypto-emscripten" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:41:30Z" upstream="mnaamani/crypto-emscripten" upstream-url="https://github.com/mnaamani/crypto-emscripten" language="HTML">
+      <description>GNU libgcrypt and (OTR) Off-the-Record Messaging compiled to javascript using Emscripten</description>
+    </repository>
+    <repository name="docker-weechat-otr" url="https://github.com/eXcomm/docker-weechat-otr" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:45:30Z" upstream="fstab/docker-weechat-otr" upstream-url="https://github.com/fstab/docker-weechat-otr">
+      <description>Run the weechat IRC client with Off-the-Record (OTR) encryption.</description>
+    </repository>
+    <repository name="kurotr-js" url="https://github.com/eXcomm/kurotr-js" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:46:46Z" upstream="captainkuro/kurotr-js" upstream-url="https://github.com/captainkuro/kurotr-js" language="JavaScript">
+      <description>JavaScript OTR (Off the Record) Library</description>
+    </repository>
+    <repository name="mpenc_doc" url="https://github.com/eXcomm/mpenc_doc" category="Off-the-record messaging" kind="fork" created="2017-11-27T09:37:26Z" upstream="meganz/mpenc_doc" upstream-url="https://github.com/meganz/mpenc_doc" language="Python">
+      <description>mpENC Multi-Party Encrypted Messaging Protocol Documentation</description>
+    </repository>
+    <repository name="mpenc_js" url="https://github.com/eXcomm/mpenc_js" category="Off-the-record messaging" kind="fork" created="2017-11-27T09:36:59Z" upstream="javascriptit/mpenc_js" upstream-url="https://github.com/javascriptit/mpenc_js" language="JavaScript">
+      <description>mpENC Multi-Party Encrypted Messaging Protocol Implementation (JavaScript)</description>
+    </repository>
+    <repository name="mpOTR" url="https://github.com/eXcomm/mpOTR" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:39:26Z" upstream="ioerror/mpOTR" upstream-url="https://github.com/ioerror/mpOTR">
+      <description>mpOTR: Multi-party Off-the-Record Messaging</description>
+    </repository>
+    <repository name="np1sec" url="https://github.com/eXcomm/np1sec" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:40:16Z" upstream="equalitie/np1sec" upstream-url="https://github.com/equalitie/np1sec" language="C++">
+      <description>A library for off-the-record (deniable authenticated forward secure confidential) multiparty messaging</description>
+    </repository>
+    <repository name="off-the-record" url="https://github.com/eXcomm/off-the-record" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:37:52Z" upstream="adminion/off-the-record" upstream-url="https://github.com/adminion/off-the-record" language="JavaScript">
+      <description>Chat for the paranoid..</description>
+    </repository>
+    <repository name="otr" url="https://github.com/eXcomm/otr" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:38:22Z" upstream="arlolra/otr" upstream-url="https://github.com/arlolra/otr" language="JavaScript">
+      <description>Off-the-Record Messaging Protocol implemented in JavaScript</description>
+    </repository>
+    <repository name="otr-1" url="https://github.com/eXcomm/otr-1" category="Off-the-record messaging" kind="original" created="2015-07-03T06:42:48Z" language="C#">
+      <description>Off-the-Record Messaging (.NET)</description>
+    </repository>
+    <repository name="otr-2" url="https://github.com/eXcomm/otr-2" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:45:51Z" upstream="brahms/otr" upstream-url="https://github.com/brahms/otr" language="Go">
+      <description>Off the record protocol written in golang.</description>
+    </repository>
+    <repository name="otr-anywhere" url="https://github.com/eXcomm/otr-anywhere" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:42:33Z" upstream="arlolra/otr-anywhere" upstream-url="https://github.com/arlolra/otr-anywhere" language="JavaScript">
+      <description>Use Off-the-Record (OTR) Messaging Anywhere.</description>
+    </repository>
+    <repository name="otr-for-facebook" url="https://github.com/eXcomm/otr-for-facebook" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:43:39Z" upstream="liamja/otr-for-facebook" upstream-url="https://github.com/liamja/otr-for-facebook" upstream-archived="true" language="JavaScript">
+      <description>Encrypt Facebook chat with off-the-record messaging.</description>
+    </repository>
+    <repository name="otr4j" url="https://github.com/eXcomm/otr4j" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:33:21Z" upstream="ibauersachs/otr4j" upstream-url="https://github.com/ibauersachs/otr4j" upstream-archived="true" language="Java">
+      <description>Off-the-Record messaging library for Java</description>
+    </repository>
+    <repository name="otrcat" url="https://github.com/eXcomm/otrcat" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:50:14Z" upstream="andrewclausen/otrcat" upstream-url="https://github.com/andrewclausen/otrcat" language="Go">
+      <description>Otrcat is a general purpose tool for communicating using the Off-The-Record protocol.</description>
+    </repository>
+    <repository name="OTRKit" url="https://github.com/eXcomm/OTRKit" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:36:49Z" upstream="ChatSecure/OTRKit" upstream-url="https://github.com/ChatSecure/OTRKit" language="Objective-C">
+      <description>An Objective-C Off-the-Record library for iOS.</description>
+    </repository>
+    <repository name="php-cryptoxi" url="https://github.com/eXcomm/php-cryptoxi" category="Off-the-record messaging" kind="original" created="2015-07-03T06:50:57Z" language="PHP">
+      <description>Safe Off The Record Chat via PHP, MySQL and jQuery</description>
+    </repository>
+    <repository name="pure-python-otr" url="https://github.com/eXcomm/pure-python-otr" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:37:16Z" upstream="python-otr/pure-python-otr" upstream-url="https://github.com/python-otr/pure-python-otr" language="Python">
+      <description>Off-The-Record Protocol Implementation in Python</description>
+    </repository>
+    <repository name="Skype-OTR" url="https://github.com/eXcomm/Skype-OTR" category="Off-the-record messaging" kind="original" created="2015-07-03T06:49:50Z">
+      <description>Skype off-the-record communications using the legacy Skype4COMLib</description>
+    </repository>
+    <repository name="yapyotr" url="https://github.com/eXcomm/yapyotr" category="Off-the-record messaging" kind="fork" created="2015-07-03T06:44:50Z" upstream="ejconlon/yapyotr" upstream-url="https://github.com/ejconlon/yapyotr" language="Python">
+      <description>yet another python binding for Off-the-Record (OTR) Messaging</description>
+    </repository>
+    <repository name="cryptocat" url="https://github.com/eXcomm/cryptocat" category="Encrypted messengers" kind="fork" created="2016-02-19T00:24:24Z" upstream="glamrock/cryptocat" upstream-url="https://github.com/glamrock/cryptocat" language="JavaScript">
+      <description>Easy to use encrypted instant messaging built on modern web technologies.</description>
+    </repository>
+    <repository name="cryptocat-android" url="https://github.com/eXcomm/cryptocat-android" category="Encrypted messengers" kind="fork" created="2016-02-19T00:25:28Z" upstream="rom1v/cryptocat-android" upstream-url="https://github.com/rom1v/cryptocat-android" language="Java">
+      <description>Cryptocat for Android. Easy to use encrypted instant messaging.</description>
+    </repository>
+    <repository name="cryptocat-ios" url="https://github.com/eXcomm/cryptocat-ios" category="Encrypted messengers" kind="fork" created="2016-02-19T00:25:12Z" upstream="hesaul/cryptocat-ios" upstream-url="https://github.com/hesaul/cryptocat-ios" language="Objective-C">
+      <description>Cryptocat for iOS. Easy to use encrypted instant messaging.</description>
+    </repository>
+    <repository name="cryptocat-meta" url="https://github.com/eXcomm/cryptocat-meta" category="Encrypted messengers" kind="fork" created="2016-02-19T00:25:44Z" upstream="glamrock/cryptocat-meta" upstream-url="https://github.com/glamrock/cryptocat-meta" language="TeX">
+      <description>Storage for Cryptocat project metadata, such as websites, drafts...</description>
+    </repository>
+    <repository name="elgamal-for-private-comm" url="https://github.com/eXcomm/elgamal-for-private-comm" category="Encrypted messengers" kind="fork" created="2015-08-24T05:47:52Z" upstream="phpsource/elgamal-for-private-comm" upstream-url="https://github.com/phpsource/elgamal-for-private-comm" language="PHP">
+      <description>Proof of concept implementation of a private network communication protocol using ElGamal</description>
+    </repository>
+    <repository name="janus-method-chat" url="https://github.com/eXcomm/janus-method-chat" category="Encrypted messengers" kind="fork" created="2015-08-24T05:48:45Z" upstream="timschwartz/janus-method-chat" upstream-url="https://github.com/timschwartz/janus-method-chat" language="JavaScript">
+      <description>Adds 'method' message for private communication.</description>
+    </repository>
+    <repository name="mobius" url="https://github.com/eXcomm/mobius" category="Encrypted messengers" kind="fork" created="2015-08-24T05:47:22Z" upstream="zhengm09/mobius" upstream-url="https://github.com/zhengm09/mobius" language="Groff">
+      <description>a private anonymous communication system</description>
+    </repository>
+    <repository name="PyBitmessage" url="https://github.com/eXcomm/PyBitmessage" category="Encrypted messengers" kind="fork" created="2016-08-07T23:12:27Z" upstream="Bitmessage/PyBitmessage" upstream-url="https://github.com/Bitmessage/PyBitmessage" language="Python">
+      <description>Reference client for Bitmessage: a P2P encrypted decentralised communication protocol:</description>
+    </repository>
+    <repository name="PyTox" url="https://github.com/eXcomm/PyTox" category="Encrypted messengers" kind="fork" created="2016-09-01T19:33:08Z" upstream="GrayHatter/PyTox" upstream-url="https://github.com/GrayHatter/PyTox" language="C">
+      <description>Python binding for Project-Tox the skype replacement.</description>
+    </repository>
+    <repository name="qTox" url="https://github.com/eXcomm/qTox" category="Encrypted messengers" kind="fork" created="2016-09-01T19:10:02Z" upstream="TokTok/qTox" upstream-url="https://github.com/TokTok/qTox" language="C++">
+      <description>Powerful Tox chat client that follows the Tox design guidelines.</description>
+    </repository>
+    <repository name="qTox-Website" url="https://github.com/eXcomm/qTox-Website" category="Encrypted messengers" kind="fork" created="2016-09-01T19:10:54Z" upstream="qTox/qTox-Website" upstream-url="https://github.com/qTox/qTox-Website" language="HTML">
+      <description>qTox website source</description>
+    </repository>
+    <repository name="secure-chat" url="https://github.com/eXcomm/secure-chat" category="Encrypted messengers" kind="fork" created="2015-08-24T05:49:10Z" upstream="dhs3000/secure-chat" upstream-url="https://github.com/dhs3000/secure-chat" upstream-archived="true" language="JavaScript">
+      <description>Secure chat. Uses public/private key encryption for communication between client (browser) and server.</description>
+    </repository>
+    <repository name="subrosa-client" url="https://github.com/eXcomm/subrosa-client" category="Encrypted messengers" kind="fork" created="2015-08-24T05:52:05Z" upstream="bankonme/subrosa-client" upstream-url="https://github.com/bankonme/subrosa-client" language="JavaScript">
+      <description>Secure, end to end encrypted messaging, voice and video chats.</description>
+    </repository>
+    <repository name="subrosa-server" url="https://github.com/eXcomm/subrosa-server" category="Encrypted messengers" kind="fork" created="2015-08-24T05:51:33Z" upstream="bankonme/subrosa-server" upstream-url="https://github.com/bankonme/subrosa-server" language="JavaScript">
+      <description>Server for Subrosa</description>
+    </repository>
+    <repository name="TorChat" url="https://github.com/eXcomm/TorChat" category="Encrypted messengers" kind="fork" created="2015-08-24T05:18:19Z" upstream="prof7bit/TorChat" upstream-url="https://github.com/prof7bit/TorChat" language="Pascal">
+      <description>Decentralized anonymous instant messenger on top of Tor Hidden Services</description>
+    </repository>
+    <repository name="TorChat-Android" url="https://github.com/eXcomm/TorChat-Android" category="Encrypted messengers" kind="fork" created="2016-01-18T21:31:46Z" upstream="prof7bit/TorChat-Android" upstream-url="https://github.com/prof7bit/TorChat-Android" language="Java">
+      <description>TorChat implementation for Android</description>
+    </repository>
+    <repository name="Tox-Client-Standard" url="https://github.com/eXcomm/Tox-Client-Standard" category="Encrypted messengers" kind="fork" created="2016-09-01T19:33:03Z" upstream="GrayHatter/Tox-Client-Standard" upstream-url="https://github.com/GrayHatter/Tox-Client-Standard">
+      <description>A standard for Tox client interoperability and security</description>
+    </repository>
+    <repository name="tox-dns" url="https://github.com/eXcomm/tox-dns" category="Encrypted messengers" kind="fork" created="2016-09-01T19:33:16Z" upstream="GrayHatter/tox-dns" upstream-url="https://github.com/GrayHatter/tox-dns" language="C">
+      <description>tox dns server</description>
+    </repository>
+    <repository name="Tox-Sounds" url="https://github.com/eXcomm/Tox-Sounds" category="Encrypted messengers" kind="fork" created="2016-09-01T19:32:59Z" upstream="GrayHatter/Tox-Sounds" upstream-url="https://github.com/GrayHatter/Tox-Sounds">
+      <description>Sounds that Tox client developers may use freely in their software</description>
+    </repository>
+    <repository name="toxcore" url="https://github.com/eXcomm/toxcore" category="Encrypted messengers" kind="fork" created="2016-09-01T19:09:35Z" upstream="TokTok/c-toxcore" upstream-url="https://github.com/TokTok/c-toxcore" language="C">
+      <description>The future of online communications.</description>
+    </repository>
+    <repository name="toxcrawler" url="https://github.com/eXcomm/toxcrawler" category="Encrypted messengers" kind="fork" created="2016-09-01T19:32:55Z" upstream="GrayHatter/toxcrawler" upstream-url="https://github.com/GrayHatter/toxcrawler" language="C">
+      <description>A Tox DHT network crawler and stats generator</description>
+    </repository>
+    <repository name="toxme" url="https://github.com/eXcomm/toxme" category="Encrypted messengers" kind="fork" created="2016-09-02T04:59:04Z" upstream="LittleVulpix/toxme" upstream-url="https://github.com/LittleVulpix/toxme" language="Python">
+      <description>Backend for toxme</description>
+    </repository>
+    <repository name="toxvpn" url="https://github.com/eXcomm/toxvpn" category="Encrypted messengers" kind="fork" created="2016-09-01T19:33:12Z" upstream="GrayHatter/toxvpn" upstream-url="https://github.com/GrayHatter/toxvpn" language="C++" />
+    <repository name="uTox" url="https://github.com/eXcomm/uTox" category="Encrypted messengers" kind="fork" created="2016-09-01T19:18:29Z" upstream="uTox/uTox" upstream-url="https://github.com/uTox/uTox" language="C">
+      <description>µTox the lightest and fluffiest Tox client</description>
+    </repository>
+    <repository name="wire-desktop" url="https://github.com/eXcomm/wire-desktop" category="Encrypted messengers" kind="fork" created="2016-10-12T04:16:37Z" upstream="wireapp/wire-desktop" upstream-url="https://github.com/wireapp/wire-desktop" language="JavaScript">
+      <description>:computer: Wire for Desktop</description>
+    </repository>
+    <repository name="wire-webapp" url="https://github.com/eXcomm/wire-webapp" category="Encrypted messengers" kind="fork" created="2016-10-12T04:16:10Z" upstream="wireapp/wire-webapp" upstream-url="https://github.com/wireapp/wire-webapp" language="CoffeeScript">
+      <description>👽 Wire for Web — Modern communication. Full privacy.</description>
+    </repository>
+    <repository name="wire-webapp-cryptobox" url="https://github.com/eXcomm/wire-webapp-cryptobox" category="Encrypted messengers" kind="fork" created="2016-10-12T04:17:12Z" upstream="phpsource/wire-webapp-cryptobox" upstream-url="https://github.com/phpsource/wire-webapp-cryptobox" language="JavaScript">
+      <description>High-level API with persistent storage for Proteus</description>
+    </repository>
+    <repository name="ahmia" url="https://github.com/eXcomm/ahmia" category="Private networks" kind="fork" created="2015-10-03T14:52:39Z" upstream="juhanurmi/ahmia" upstream-url="https://github.com/juhanurmi/ahmia" forked-from-gone="studio666/ahmia" language="HTML">
+      <description>Ahmia hidden service search engine</description>
+    </repository>
+    <repository name="cjdns" url="https://github.com/eXcomm/cjdns" category="Private networks" kind="fork" created="2015-08-24T05:10:48Z" upstream="bitpay/cjdns" upstream-url="https://github.com/bitpay/cjdns" language="Assembly" />
+    <repository name="cjdns-openwrt" url="https://github.com/eXcomm/cjdns-openwrt" category="Private networks" kind="fork" created="2015-08-25T20:33:58Z" upstream="xakep666/cjdns-openwrt" upstream-url="https://github.com/xakep666/cjdns-openwrt" />
+    <repository name="cjdnsmap" url="https://github.com/eXcomm/cjdnsmap" category="Private networks" kind="fork" created="2015-08-25T20:35:25Z" upstream="cjdelisle/cjdnsmap" upstream-url="https://github.com/cjdelisle/cjdnsmap" language="Python">
+      <description>Shows the routing table of a cjdns node as a nice map</description>
+    </repository>
+    <repository name="Convergence" url="https://github.com/eXcomm/Convergence" category="Private networks" kind="fork" created="2015-08-25T20:37:43Z" upstream="namecoin/Convergence" upstream-url="https://github.com/namecoin/Convergence" language="JavaScript">
+      <description>Secure peer-to-peer DNS resolution and HTTPS authentication for Firefox, without certificate authorities, using the Namecoin blockchain</description>
+    </repository>
+    <repository name="dnscrypt-proxy" url="https://github.com/eXcomm/dnscrypt-proxy" category="Private networks" kind="fork" created="2015-09-18T02:31:48Z" upstream="ginhom/dnscrypt-proxy" upstream-url="https://github.com/ginhom/dnscrypt-proxy" language="C">
+      <description>A tool for securing communications between a client and a DNS resolver</description>
+    </repository>
+    <repository name="dnscrypt-server-docker" url="https://github.com/eXcomm/dnscrypt-server-docker" category="Private networks" kind="fork" created="2015-09-18T02:24:53Z" upstream="DNSCrypt/dnscrypt-server-docker" upstream-url="https://github.com/DNSCrypt/dnscrypt-server-docker" language="Shell">
+      <description>A Docker image for a non-censoring, non-logging, DNSSEC-capable, DNSCrypt-enabled DNS resolver</description>
+    </repository>
+    <repository name="docker-tor" url="https://github.com/eXcomm/docker-tor" category="Private networks" kind="fork" created="2019-12-06T18:12:39Z" upstream="sekure/docker-tor" upstream-url="https://github.com/sekure/docker-tor">
+      <description>A docker'ized internal-only tor relay.</description>
+    </repository>
+    <repository name="docs-1" url="https://github.com/eXcomm/docs-1" category="Private networks" kind="fork" created="2015-08-24T05:17:00Z" upstream="hyperboria/docs" upstream-url="https://github.com/hyperboria/docs" forked-from-gone="studio666/docs-1" language="JavaScript">
+      <description>Documentation for cjdns and Hyperboria</description>
+    </repository>
+    <repository name="foxtrot" url="https://github.com/eXcomm/foxtrot" category="Private networks" kind="fork" created="2015-08-24T05:07:30Z" upstream="bitpay/foxtrot" upstream-url="https://github.com/bitpay/foxtrot" forked-from-gone="studio666/foxtrot" language="JavaScript">
+      <description>Simple and secure routing based on Bitcoin cryptography.</description>
+    </repository>
+    <repository name="i2p.i2p" url="https://github.com/eXcomm/i2p.i2p" category="Private networks" kind="fork" created="2015-10-14T21:22:12Z" upstream="bankonme/i2p.i2p" upstream-url="https://github.com/bankonme/i2p.i2p" language="Java">
+      <description>I2P is an anonymizing network, offering a simple layer that identity-sensitive applications can use to securely communicate. All data is wrapped with several layers of encryption, and the network is both distributed and dynamic, with no trusted parties.</description>
+    </repository>
+    <repository name="i2pd" url="https://github.com/eXcomm/i2pd" category="Private networks" kind="fork" created="2016-06-11T04:56:02Z" upstream="PurpleI2P/i2pd" upstream-url="https://github.com/PurpleI2P/i2pd" language="C++">
+      <description>Full C++ implementation of I2P client</description>
+    </repository>
+    <repository name="iOS-OnionBrowser" url="https://github.com/eXcomm/iOS-OnionBrowser" category="Private networks" kind="fork" created="2015-08-24T05:33:46Z" upstream="OnionBrowser/OnionBrowser" upstream-url="https://github.com/OnionBrowser/OnionBrowser" forked-from-gone="studio666/iOS-OnionBrowser" language="Objective-C">
+      <description>An open-source, privacy-enhancing web browser for iOS, utilizing the Tor anonymity network</description>
+    </repository>
+    <repository name="meshbox" url="https://github.com/eXcomm/meshbox" category="Private networks" kind="fork" created="2015-08-25T20:32:53Z" upstream="SeattleMeshnet/meshbox" upstream-url="https://github.com/SeattleMeshnet/meshbox" language="Lua">
+      <description>OpenWrt integration and UI for cjdns</description>
+    </repository>
+    <repository name="node-Tor" url="https://github.com/eXcomm/node-Tor" category="Private networks" kind="fork" created="2015-08-24T05:19:11Z" upstream="Ayms/node-Tor" upstream-url="https://github.com/Ayms/node-Tor" forked-from-gone="studio666/node-Tor" language="JavaScript">
+      <description>Javascript implementation of the Tor (or Tor like) anonymizer project (The Onion Router)</description>
+    </repository>
+    <repository name="onionshare" url="https://github.com/eXcomm/onionshare" category="Private networks" kind="fork" created="2015-11-25T23:49:45Z" upstream="cryptocurrent/onionshare" upstream-url="https://github.com/cryptocurrent/onionshare" language="Python">
+      <description>Securely and anonymously share a file of any size</description>
+    </repository>
+    <repository name="packages" url="https://github.com/eXcomm/packages" category="Private networks" kind="fork" created="2015-08-25T20:31:36Z" upstream="openwrt/routing" upstream-url="https://github.com/openwrt/routing" language="Shell">
+      <description>OpenWrt Routing Packages</description>
+    </repository>
+    <repository name="python-cjdns" url="https://github.com/eXcomm/python-cjdns" category="Private networks" kind="fork" created="2015-08-24T05:17:28Z" upstream="bankonme/python-cjdns" upstream-url="https://github.com/bankonme/python-cjdns" language="Python">
+      <description>A python cjdns admin library, with Python 2 and Python 3 support</description>
+    </repository>
+    <repository name="tor-hidden-service-setup" url="https://github.com/eXcomm/tor-hidden-service-setup" category="Private networks" kind="fork" created="2015-08-24T05:29:40Z" upstream="whackashoe/tor-hidden-service-setup" upstream-url="https://github.com/whackashoe/tor-hidden-service-setup" forked-from-gone="studio666/tor-hidden-service-setup" language="Shell">
+      <description>Create your own TOR hidden service, and keep it secure. A guide on how to create a virtual machine that runs a tor hidden service website.</description>
+    </repository>
+    <repository name="tor-ios" url="https://github.com/eXcomm/tor-ios" category="Private networks" kind="fork" created="2015-08-24T05:30:07Z" upstream="cocoaplayground/tor-ios" upstream-url="https://github.com/cocoaplayground/tor-ios" language="Objective-C">
+      <description>Tor for iOS 9+</description>
+    </repository>
+    <repository name="tor-relay-bootstrap" url="https://github.com/eXcomm/tor-relay-bootstrap" category="Private networks" kind="fork" created="2015-08-24T05:24:30Z" upstream="bankonme/tor-relay-bootstrap" upstream-url="https://github.com/bankonme/tor-relay-bootstrap" language="Shell">
+      <description>Script to bootstrap a debian server to be a set-and-forget Tor relay</description>
+    </repository>
+    <repository name="Tor2web" url="https://github.com/eXcomm/Tor2web" category="Private networks" kind="fork" created="2015-08-24T05:19:34Z" upstream="bankonme/Tor2web" upstream-url="https://github.com/bankonme/Tor2web" language="Python">
+      <description>Tor2web is an HTTP proxy software that enables access to Tor Hidden Services by mean of common web browsers</description>
+    </repository>
+    <repository name="Tori" url="https://github.com/eXcomm/Tori" category="Private networks" kind="fork" created="2021-04-03T23:58:39Z" upstream="CryptoverseCC/Tori" upstream-url="https://github.com/CryptoverseCC/Tori">
+      <description>:globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Ethereum blockchain enabled websites.</description>
+    </repository>
+    <repository name="TorStatus" url="https://github.com/eXcomm/TorStatus" category="Private networks" kind="fork" created="2015-08-24T05:34:27Z" upstream="hellais/TorStatus" upstream-url="https://github.com/hellais/TorStatus" forked-from-gone="studio666/TorStatus" language="JavaScript" />
+    <repository name="ZeroNet" url="https://github.com/eXcomm/ZeroNet" category="Private networks" kind="fork" created="2016-07-05T04:38:29Z" upstream="HelloZeroNet/ZeroNet" upstream-url="https://github.com/HelloZeroNet/ZeroNet" language="Python">
+      <description>ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network</description>
+    </repository>
+    <repository name="3D-Password" url="https://github.com/eXcomm/3D-Password" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-07-03T06:53:41Z" upstream="nithinputhenveettil/3D-Password" upstream-url="https://github.com/nithinputhenveettil/3D-Password" language="PHP">
+      <description>An application of 3D password crested by using WebGL and PHP</description>
+    </repository>
+    <repository name="apps-script-oauth2" url="https://github.com/eXcomm/apps-script-oauth2" category="Keys, encryption &amp; sign-in" kind="fork" created="2017-04-15T20:35:25Z" upstream="googleworkspace/apps-script-oauth2" upstream-url="https://github.com/googleworkspace/apps-script-oauth2" language="JavaScript">
+      <description>An OAuth2 library for Google Apps Script.</description>
+    </repository>
+    <repository name="AuthService" url="https://github.com/eXcomm/AuthService" category="Keys, encryption &amp; sign-in" kind="fork" created="2021-04-03T23:58:17Z" upstream="CryptoverseCC/AuthService" upstream-url="https://github.com/CryptoverseCC/AuthService">
+      <description>Authentication Service</description>
+    </repository>
+    <repository name="bccontrib" url="https://github.com/eXcomm/bccontrib" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-07-03T06:36:17Z" upstream="jitsi/bccontrib" upstream-url="https://github.com/jitsi/bccontrib" upstream-archived="true" language="Java">
+      <description>Skein/Threefish/Fortuna implementations for ZRTP4J used by Jitsi</description>
+    </repository>
+    <repository name="bitauth" url="https://github.com/eXcomm/bitauth" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-08-24T05:05:19Z" upstream="bitpay/bitauth" upstream-url="https://github.com/bitpay/bitauth" forked-from-gone="studio666/bitauth" language="JavaScript">
+      <description>Authenticate with web services utilizing the same strategy as Bitcoin.</description>
+    </repository>
+    <repository name="bitid" url="https://github.com/eXcomm/bitid" category="Keys, encryption &amp; sign-in" kind="fork" created="2016-04-12T20:57:37Z" upstream="bitid/bitid" upstream-url="https://github.com/bitid/bitid" forked-from-gone="bankonmeOS/bitid">
+      <description>Bitcoin Authentication Open Protocol</description>
+    </repository>
+    <repository name="cryptoauth.io" url="https://github.com/eXcomm/cryptoauth.io" category="Keys, encryption &amp; sign-in" kind="fork" created="2021-04-03T23:57:26Z" upstream="CryptoverseCC/cryptoauth.io" upstream-url="https://github.com/CryptoverseCC/cryptoauth.io">
+      <description>Cryptoauth.io (a.k.a. Cryptoverse Auth) website</description>
+    </repository>
+    <repository name="dropbear" url="https://github.com/eXcomm/dropbear" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-09-10T17:56:15Z" upstream="mkj/dropbear" upstream-url="https://github.com/mkj/dropbear" forked-from-gone="studio666/dropbear" language="C">
+      <description>Official read-only git mirror of the Dropbear mercurial repository</description>
+    </repository>
+    <repository name="FinalCrypt" url="https://github.com/eXcomm/FinalCrypt" category="Keys, encryption &amp; sign-in" kind="fork" created="2019-02-19T00:54:44Z" upstream="ron-from-nl/FinalCrypt" upstream-url="https://github.com/ron-from-nl/FinalCrypt" language="Java">
+      <description>Free File Encryption - The highest protection with One-Time Pad Encryption</description>
+    </repository>
+    <repository name="github" url="https://github.com/eXcomm/github" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-08-24T01:56:18Z" upstream="opauth/github" upstream-url="https://github.com/opauth/github" language="PHP">
+      <description>GitHub authentication strategy for Opauth</description>
+    </repository>
+    <repository name="gpg4usb" url="https://github.com/eXcomm/gpg4usb" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-09-18T02:18:16Z" upstream="bankonme/gpg4usb" upstream-url="https://github.com/bankonme/gpg4usb" language="C++">
+      <description>gpg4usb is an easy to use portable editor to encrypt and decrypt with gnupg. Homepage: http://www.gpg4usb.org</description>
+    </repository>
+    <repository name="identity-toolkit-android" url="https://github.com/eXcomm/identity-toolkit-android" category="Keys, encryption &amp; sign-in" kind="fork" created="2017-04-15T20:39:39Z" upstream="googlearchive/identity-toolkit-android" upstream-url="https://github.com/googlearchive/identity-toolkit-android" upstream-archived="true" language="Java" />
+    <repository name="identity-toolkit-php" url="https://github.com/eXcomm/identity-toolkit-php" category="Keys, encryption &amp; sign-in" kind="fork" created="2017-04-15T20:39:30Z" upstream="googlesamples/identity-toolkit-php" upstream-url="https://github.com/googlesamples/identity-toolkit-php" upstream-archived="true" language="PHP" />
+    <repository name="javascript-crypto-library" url="https://github.com/eXcomm/javascript-crypto-library" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-08-24T05:59:41Z" upstream="clipperz/javascript-crypto-library" upstream-url="https://github.com/clipperz/javascript-crypto-library" forked-from-gone="studio666/javascript-crypto-library" language="JavaScript">
+      <description>The JavaScript Crypto Library provides web developers with an extensive and efficient set of cryptographic functions. The library aims to obtain maximum execution speed while preserving modularity and reusability. The library is released as open source under a BDS license.</description>
+    </repository>
+    <repository name="letsencrypt" url="https://github.com/eXcomm/letsencrypt" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-12-06T07:16:46Z" upstream="bankonme/letsencrypt" upstream-url="https://github.com/bankonme/letsencrypt" language="Python">
+      <description>This Let's Encrypt repo is an ACME client that can obtain certs and extensibly update server configurations (currently supports Apache on .deb based systems, nginx support coming soon)</description>
+    </repository>
+    <repository name="node-pgp-search" url="https://github.com/eXcomm/node-pgp-search" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-08-24T05:37:54Z" upstream="xdamman/node-pgp-search" upstream-url="https://github.com/xdamman/node-pgp-search" forked-from-gone="studio666/node-pgp-search" language="JavaScript">
+      <description>Search for a PGP key by email address using SKS Key Servers</description>
+    </repository>
+    <repository name="nodegui-password-generator" url="https://github.com/eXcomm/nodegui-password-generator" category="Keys, encryption &amp; sign-in" kind="fork" created="2019-10-05T07:27:41Z" upstream="javascriptit/nodegui-password-generator" upstream-url="https://github.com/javascriptit/nodegui-password-generator">
+      <description>A simple password generator</description>
+    </repository>
+    <repository name="onetimepass" url="https://github.com/eXcomm/onetimepass" category="Keys, encryption &amp; sign-in" kind="fork" created="2016-09-01T19:32:44Z" upstream="GrayHatter/onetimepass" upstream-url="https://github.com/GrayHatter/onetimepass" language="Python">
+      <description>One-time password library for HMAC-based (HOTP) and time-based (TOTP) passwords</description>
+    </repository>
+    <repository name="openpgpjs" url="https://github.com/eXcomm/openpgpjs" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-12-10T05:39:33Z" upstream="javascriptit/openpgpjs" upstream-url="https://github.com/javascriptit/openpgpjs" language="JavaScript">
+      <description>OpenPGP implementation for JavaScript</description>
+    </repository>
+    <repository name="openssl" url="https://github.com/eXcomm/openssl" category="Keys, encryption &amp; sign-in" kind="fork" created="2016-04-16T01:12:00Z" upstream="openssl/openssl" upstream-url="https://github.com/openssl/openssl" forked-from-gone="bankonmeOS/openssl" language="C">
+      <description>TLS/SSL and crypto library</description>
+    </repository>
+    <repository name="password-manager" url="https://github.com/eXcomm/password-manager" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-08-24T05:59:05Z" upstream="clipperz/password-manager" upstream-url="https://github.com/clipperz/password-manager" forked-from-gone="studio666/password-manager" language="JavaScript">
+      <description>Clipperz is an online vault and password manager that knows nothing about you and your data. Everything you submit is locally encrypted by your browser before being uploaded to Clipperz. The encryption key is a passphrase known only to you and Clipperz could never access your data. Clipperz is built upon open proven and trusted encryption algorithms.</description>
+    </repository>
+    <repository name="php-login-minimal" url="https://github.com/eXcomm/php-login-minimal" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-08-24T05:39:41Z" upstream="panique/php-login-minimal" upstream-url="https://github.com/panique/php-login-minimal" language="PHP">
+      <description>A super-simple user authentication ("login") script in basic PHP, using the most correct password hashing implementation possible. Useful for very basic projects. Comes with typical basic functions such a script needs: register, login, logout</description>
+    </repository>
+    <repository name="Tomb" url="https://github.com/eXcomm/Tomb" category="Keys, encryption &amp; sign-in" kind="fork" created="2015-12-04T10:17:35Z" upstream="dyne/tomb" upstream-url="https://github.com/dyne/tomb" language="Shell">
+      <description>the Crypto Undertaker</description>
+    </repository>
+    <repository name="urs" url="https://github.com/eXcomm/urs" category="Keys, encryption &amp; sign-in" kind="fork" created="2016-02-07T08:47:38Z" upstream="meling/urs" upstream-url="https://github.com/meling/urs" language="Go">
+      <description>Unique Ring Signatures to sign messages anonymously</description>
+    </repository>
+    <repository name="adblockplus" url="https://github.com/eXcomm/adblockplus" category="Privacy &amp; hardening" kind="fork" created="2015-08-23T22:03:05Z" upstream="adblockplus/backup-adblockplus" upstream-url="https://github.com/adblockplus/backup-adblockplus" language="JavaScript">
+      <description>Adblock Plus extension for Firefox and other Gecko-based browsers</description>
+    </repository>
+    <repository name="adblockpluscore" url="https://github.com/eXcomm/adblockpluscore" category="Privacy &amp; hardening" kind="fork" created="2015-08-23T22:01:03Z" upstream="adblockplus/adblockpluscore" upstream-url="https://github.com/adblockplus/adblockpluscore" language="JavaScript">
+      <description>Shared Adblock Plus source code</description>
+    </repository>
+    <repository name="android-google-accounts" url="https://github.com/eXcomm/android-google-accounts" category="Privacy &amp; hardening" kind="fork" created="2017-04-15T20:40:16Z" upstream="googlearchive/android-google-accounts" upstream-url="https://github.com/googlearchive/android-google-accounts" upstream-archived="true" language="Java" />
+    <repository name="domain-list" url="https://github.com/eXcomm/domain-list" category="Privacy &amp; hardening" kind="fork" created="2015-12-04T10:21:16Z" upstream="dyne/domain-list" upstream-url="https://github.com/dyne/domain-list" language="Shell">
+      <description>A list of domains (including CDN hosts) belonging to ICT company silos, i.e. FB, GOOG, AMZN etc.</description>
+    </repository>
+    <repository name="How-To-Secure-A-Linux-Server" url="https://github.com/eXcomm/How-To-Secure-A-Linux-Server" category="Privacy &amp; hardening" kind="fork" created="2019-02-16T02:05:45Z" upstream="imthenachoman/How-To-Secure-A-Linux-Server" upstream-url="https://github.com/imthenachoman/How-To-Secure-A-Linux-Server" forked-from-gone="miningrig/How-To-Secure-A-Linux-Server">
+      <description>An evolving how-to guide for securing a Linux server.</description>
+    </repository>
+    <repository name="MozDef" url="https://github.com/eXcomm/MozDef" category="Privacy &amp; hardening" kind="fork" created="2015-09-19T14:30:23Z" upstream="mozilla/MozDef" upstream-url="https://github.com/mozilla/MozDef" upstream-archived="true" language="JavaScript">
+      <description>MozDef: The Mozilla Defense Platform</description>
+    </repository>
+    <repository name="prey-android-client" url="https://github.com/eXcomm/prey-android-client" category="Privacy &amp; hardening" kind="fork" created="2015-09-19T23:59:24Z" upstream="prey/prey-android-client" upstream-url="https://github.com/prey/prey-android-client" language="Java">
+      <description>Android client for the Prey anti-theft software.</description>
+    </repository>
+    <repository name="prey-bash-client" url="https://github.com/eXcomm/prey-bash-client" category="Privacy &amp; hardening" kind="fork" created="2015-09-19T23:59:51Z" upstream="prey/prey-bash-client" upstream-url="https://github.com/prey/prey-bash-client" upstream-archived="true" language="Shell">
+      <description>Bash client for the Prey anti-theft software (Mac, Windows, Linux). The original.</description>
+    </repository>
+    <repository name="prey-cookbooks" url="https://github.com/eXcomm/prey-cookbooks" category="Privacy &amp; hardening" kind="fork" created="2015-09-20T00:00:21Z" upstream="prey/prey-cookbooks" upstream-url="https://github.com/prey/prey-cookbooks" language="Ruby" />
+    <repository name="prey-ios-client" url="https://github.com/eXcomm/prey-ios-client" category="Privacy &amp; hardening" kind="fork" created="2015-09-20T00:00:14Z" upstream="prey/prey-ios-client" upstream-url="https://github.com/prey/prey-ios-client" language="Objective-C">
+      <description>iOS client for the Prey anti-theft software.</description>
+    </repository>
+    <repository name="prey-node-client" url="https://github.com/eXcomm/prey-node-client" category="Privacy &amp; hardening" kind="fork" created="2015-09-19T23:59:07Z" upstream="prey/prey-node-client" upstream-url="https://github.com/prey/prey-node-client" language="JavaScript">
+      <description>Node.js client for the Prey anti-theft software.</description>
+    </repository>
+    <repository name="prey-standalone-control-panel" url="https://github.com/eXcomm/prey-standalone-control-panel" category="Privacy &amp; hardening" kind="fork" created="2015-09-20T00:00:51Z" upstream="stephenjudge/prey-standalone-control-panel" upstream-url="https://github.com/stephenjudge/prey-standalone-control-panel" language="Ruby">
+      <description>Simple app to trigger reports for Prey Standalone users.</description>
+    </repository>
+    <repository name="prey-support" url="https://github.com/eXcomm/prey-support" category="Privacy &amp; hardening" kind="fork" created="2015-09-20T00:00:05Z" upstream="kissmetrics/km-support" upstream-url="https://github.com/kissmetrics/km-support" language="HTML">
+      <description>KISSmetrics documentation</description>
+    </repository>
+    <repository name="prey.github.io" url="https://github.com/eXcomm/prey.github.io" category="Privacy &amp; hardening" kind="fork" created="2015-09-20T00:00:36Z" upstream="prey/prey.github.io" upstream-url="https://github.com/prey/prey.github.io" language="CSS" />
+    <repository name="privacytools.io" url="https://github.com/eXcomm/privacytools.io" category="Privacy &amp; hardening" kind="fork" created="2015-09-18T02:26:40Z" upstream="bankonme/privacytools.io" upstream-url="https://github.com/bankonme/privacytools.io" language="HTML">
+      <description>encryption against global mass surveillance</description>
+    </repository>
+    <repository name="security-cheatsheets" url="https://github.com/eXcomm/security-cheatsheets" category="Privacy &amp; hardening" kind="fork" created="2015-09-05T21:22:54Z" upstream="Snifer/security-cheatsheets" upstream-url="https://github.com/Snifer/security-cheatsheets">
+      <description>A collection of cheatsheets for various infosec tools and topics.</description>
+    </repository>
+    <repository name="sniffly" url="https://github.com/eXcomm/sniffly" category="Privacy &amp; hardening" kind="fork" created="2015-11-30T18:28:52Z" upstream="diracdeltas/sniffly" upstream-url="https://github.com/diracdeltas/sniffly" language="JavaScript">
+      <description>Sniffing browser history using HSTS + CSP.</description>
+    </repository>
+    <repository name="usbkill" url="https://github.com/eXcomm/usbkill" category="Privacy &amp; hardening" kind="fork" created="2015-09-16T19:06:35Z" upstream="hephaest0s/usbkill" upstream-url="https://github.com/hephaest0s/usbkill" forked-from-gone="studio666/usbkill" language="Python">
+      <description>« usbkill » is an anti-forensic kill-switch that waits for a change on your USB ports and then immediately shuts down your computer.</description>
+    </repository>
+    <repository name="autosshfs" url="https://github.com/eXcomm/autosshfs" category="Files, SSH &amp; sync" kind="fork" created="2015-12-04T10:24:17Z" upstream="dyne/autosshfs" upstream-url="https://github.com/dyne/autosshfs" forked-from-gone="studio666/autosshfs" language="Shell">
+      <description>Per user SSHFS automount using user's SSH configuration</description>
+    </repository>
+    <repository name="chrome-connect" url="https://github.com/eXcomm/chrome-connect" category="Files, SSH &amp; sync" kind="fork" created="2015-08-24T05:37:05Z" upstream="taalmahret/chrome-connect" upstream-url="https://github.com/taalmahret/chrome-connect" forked-from-gone="studio666/chrome-connect">
+      <description>Chrome FTP/SSH Extension based on FireFTP and FireSSH</description>
+    </repository>
+    <repository name="fireftp" url="https://github.com/eXcomm/fireftp" category="Files, SSH &amp; sync" kind="fork" created="2015-08-24T05:35:57Z" upstream="mimecuvalo/fireftp" upstream-url="https://github.com/mimecuvalo/fireftp" forked-from-gone="studio666/fireftp" language="JavaScript">
+      <description>free, secure, cross-platform FTP/SFTP client for Mozilla Firefox</description>
+    </repository>
+    <repository name="firessh" url="https://github.com/eXcomm/firessh" category="Files, SSH &amp; sync" kind="fork" created="2015-08-24T05:36:36Z" upstream="bankonme/firessh" upstream-url="https://github.com/bankonme/firessh" language="JavaScript">
+      <description>free, cross-platform SSH terminal client for Firefox and Chrome</description>
+    </repository>
+    <repository name="GitTorrent" url="https://github.com/eXcomm/GitTorrent" category="Files, SSH &amp; sync" kind="fork" created="2015-08-24T05:22:47Z" upstream="cjb/GitTorrent" upstream-url="https://github.com/cjb/GitTorrent" forked-from-gone="studio666/GitTorrent" language="JavaScript">
+      <description>A decentralization of GitHub using BitTorrent and Bitcoin</description>
+    </repository>
+    <repository name="jade-server" url="https://github.com/eXcomm/jade-server" category="Files, SSH &amp; sync" kind="fork" created="2015-09-16T20:02:29Z" upstream="bankonme/jade-server" upstream-url="https://github.com/bankonme/jade-server" language="JavaScript">
+      <description>a basic file server for jade</description>
+    </repository>
+    <repository name="magic-wormhole" url="https://github.com/eXcomm/magic-wormhole" category="Files, SSH &amp; sync" kind="fork" created="2017-07-31T16:15:38Z" upstream="sekure/magic-wormhole" upstream-url="https://github.com/sekure/magic-wormhole" language="Python">
+      <description>get things from one computer to another, safely</description>
+    </repository>
+    <repository name="MEGAsync" url="https://github.com/eXcomm/MEGAsync" category="Files, SSH &amp; sync" kind="fork" created="2018-01-18T08:49:02Z" upstream="cryptocurrent/MEGAsync" upstream-url="https://github.com/cryptocurrent/MEGAsync" language="C++">
+      <description>Easy automated syncing between your computers and your MEGA Cloud Drive</description>
+    </repository>
+    <repository name="node-torrent" url="https://github.com/eXcomm/node-torrent" category="Files, SSH &amp; sync" kind="fork" created="2015-08-24T05:33:17Z" upstream="fent/node-torrent" upstream-url="https://github.com/fent/node-torrent" forked-from-gone="studio666/node-torrent" language="JavaScript">
+      <description>Fully featured torrent reader, writer, and hash checker for node.</description>
+    </repository>
+    <repository name="send" url="https://github.com/eXcomm/send" category="Files, SSH &amp; sync" kind="fork" created="2019-04-14T04:15:05Z" upstream="mozilla/send" upstream-url="https://github.com/mozilla/send" upstream-archived="true" forked-from-gone="paymentsystems/send" language="JavaScript">
+      <description>Simple, private file sharing from the makers of Firefox</description>
+    </repository>
+    <repository name="ssh-container" url="https://github.com/eXcomm/ssh-container" category="Files, SSH &amp; sync" kind="fork" created="2016-06-27T23:33:35Z" upstream="RocketChat/ssh-container" upstream-url="https://github.com/RocketChat/ssh-container" upstream-archived="true" language="Shell">
+      <description>Alpine Linux Docker Image with SSH support</description>
+    </repository>
+    <repository name="torrent" url="https://github.com/eXcomm/torrent" category="Files, SSH &amp; sync" kind="fork" created="2015-08-24T05:21:31Z" upstream="max-mapper/torrent" upstream-url="https://github.com/max-mapper/torrent" language="JavaScript">
+      <description>download torrents with node from the CLI</description>
+    </repository>
+    <repository name="torrent-docker" url="https://github.com/eXcomm/torrent-docker" category="Files, SSH &amp; sync" kind="fork" created="2015-08-24T05:32:27Z" upstream="mafintosh/torrent-docker" upstream-url="https://github.com/mafintosh/torrent-docker" forked-from-gone="studio666/torrent-docker" language="JavaScript">
+      <description>MAD SCIENCE realtime boot of remote docker images using bittorrent</description>
+    </repository>
+    <repository name="TorrenTV" url="https://github.com/eXcomm/TorrenTV" category="Files, SSH &amp; sync" kind="fork" created="2015-08-24T05:21:05Z" upstream="guerrerocarlos/TorrenTV" upstream-url="https://github.com/guerrerocarlos/TorrenTV" language="JavaScript">
+      <description>TorrenTV node-webkit source code</description>
+    </repository>
+    <repository name="weupnp" url="https://github.com/eXcomm/weupnp" category="Files, SSH &amp; sync" kind="fork" created="2015-07-03T06:30:48Z" upstream="jitsi/weupnp" upstream-url="https://github.com/jitsi/weupnp" language="Java">
+      <description>A tiny UPnP (Universal Plug and Play) client library written in Java</description>
+    </repository>
+    <repository name="angular-bitcore-wallet-client" url="https://github.com/eXcomm/angular-bitcore-wallet-client" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:51:36Z" upstream="bitpay/angular-bitcore-wallet-client" upstream-url="https://github.com/bitpay/angular-bitcore-wallet-client" forked-from-gone="studio666/angular-bitcore-wallet-client" language="JavaScript">
+      <description>angular module for bitcore-wallet-client</description>
+    </repository>
+    <repository name="api-v1-client-php" url="https://github.com/eXcomm/api-v1-client-php" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-08-15T16:17:40Z" upstream="gatomalo/api-v1-client-php" upstream-url="https://github.com/gatomalo/api-v1-client-php" forked-from-gone="studio666/api-v1-client-php" language="PHP" />
+    <repository name="bitaddress.org" url="https://github.com/eXcomm/bitaddress.org" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:45:57Z" upstream="pointbiz/bitaddress.org" upstream-url="https://github.com/pointbiz/bitaddress.org" language="HTML">
+      <description>JavaScript Client-Side Bitcoin Wallet Generator</description>
+    </repository>
+    <repository name="Bitcoin-Gateway-Paid-Memberships-Pro" url="https://github.com/eXcomm/Bitcoin-Gateway-Paid-Memberships-Pro" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-08-09T17:53:50Z" upstream="cryptoapi/Bitcoin-Gateway-Paid-Memberships-Pro" upstream-url="https://github.com/cryptoapi/Bitcoin-Gateway-Paid-Memberships-Pro" language="PHP">
+      <description>Provides a Bitcoin/Altcoins Payment Gateway for Paid Memberships Pro 1.8+. Direct Integration on your website, no external payment pages opens. Accept Bitcoin, Litecoin, Dogecoin, Paycoin, Reddcoin, Speedcoin, Darkcoin, Potcoin, Feathercoin, Vertcoin, Vericoin payments online. You will see the bitcoin/altcoin payment statistics in one common table on your website. No Chargebacks, Global, Secure. All in automatic mode.</description>
+    </repository>
+    <repository name="bitcoin-price-ticker" url="https://github.com/eXcomm/bitcoin-price-ticker" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-12-28T07:08:17Z" upstream="cryptocurrent/bitcoin-price-ticker" upstream-url="https://github.com/cryptocurrent/bitcoin-price-ticker" language="JavaScript">
+      <description>Bitcoin Price Ticker Firefox Addon with multiple price sources and configuration options</description>
+    </repository>
+    <repository name="BitcoinArmory" url="https://github.com/eXcomm/BitcoinArmory" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-12-07T08:28:20Z" upstream="sekure/BitcoinArmory" upstream-url="https://github.com/sekure/BitcoinArmory" language="C++">
+      <description>Adding Namecoin support to the Armory Bitcoin client</description>
+    </repository>
+    <repository name="bitcoind-rpc" url="https://github.com/eXcomm/bitcoind-rpc" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:54:47Z" upstream="bitpay/bitcoind-rpc" upstream-url="https://github.com/bitpay/bitcoind-rpc" forked-from-gone="studio666/bitcoind-rpc" language="JavaScript">
+      <description>A client library to connect to Bitcoin Core RPC in JavaScript.</description>
+    </repository>
+    <repository name="bitcoind.js" url="https://github.com/eXcomm/bitcoind.js" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:53:41Z" upstream="bitpay/bitcoind.js" upstream-url="https://github.com/bitpay/bitcoind.js" forked-from-gone="studio666/bitcoind.js" language="JavaScript">
+      <description>bitcoind linked to node.js</description>
+    </repository>
+    <repository name="bitcoinjs-lib" url="https://github.com/eXcomm/bitcoinjs-lib" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:44:12Z" upstream="bitcoinjs/bitcoinjs-lib" upstream-url="https://github.com/bitcoinjs/bitcoinjs-lib" language="JavaScript">
+      <description>Bitcoin-related functions implemented in pure JavaScript</description>
+    </repository>
+    <repository name="bitcore" url="https://github.com/eXcomm/bitcore" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-07-31T23:40:21Z" upstream="bitpay/bitcore" upstream-url="https://github.com/bitpay/bitcore" language="JavaScript">
+      <description>A pure and powerful JavaScript Bitcoin library</description>
+    </repository>
+    <repository name="bitcore-channel" url="https://github.com/eXcomm/bitcore-channel" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:50:14Z" upstream="bitpay/bitcore-channel" upstream-url="https://github.com/bitpay/bitcore-channel" forked-from-gone="studio666/bitcore-channel" language="JavaScript">
+      <description>Payment channels smart contract support for bitcore.</description>
+    </repository>
+    <repository name="bitcore-ecies" url="https://github.com/eXcomm/bitcore-ecies" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:48:42Z" upstream="bitpay/bitcore-ecies" upstream-url="https://github.com/bitpay/bitcore-ecies" forked-from-gone="studio666/bitcore-ecies" language="JavaScript">
+      <description>A module for bitcore that implements the Elliptic Curve Integrated Encryption Scheme (ECIES).</description>
+    </repository>
+    <repository name="bitcore-message" url="https://github.com/eXcomm/bitcore-message" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:49:48Z" upstream="bitpay/bitcore-message" upstream-url="https://github.com/bitpay/bitcore-message" forked-from-gone="studio666/bitcore-message" language="JavaScript">
+      <description>Bitcoin Message Verification and Signing for Bitcore</description>
+    </repository>
+    <repository name="bitcore-mnemonic" url="https://github.com/eXcomm/bitcore-mnemonic" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-06-12T01:54:25Z" upstream="bankonca/bitcore-mnemonic" upstream-url="https://github.com/bankonca/bitcore-mnemonic" language="JavaScript">
+      <description>BIP39 Mnemonics implemented for Bitcore</description>
+    </repository>
+    <repository name="bitcore-p2p" url="https://github.com/eXcomm/bitcore-p2p" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:49:23Z" upstream="bitpay/bitcore-p2p" upstream-url="https://github.com/bitpay/bitcore-p2p" forked-from-gone="studio666/bitcore-p2p" language="JavaScript">
+      <description>Interface to the bitcoin P2P network for bitcore</description>
+    </repository>
+    <repository name="bitcore-stealth" url="https://github.com/eXcomm/bitcore-stealth" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:06:34Z" upstream="bitpay/bitcore-stealth" upstream-url="https://github.com/bitpay/bitcore-stealth" forked-from-gone="studio666/bitcore-stealth" language="JavaScript">
+      <description>Stealth Addresses implemented for Bitcore</description>
+    </repository>
+    <repository name="bitcore-wallet" url="https://github.com/eXcomm/bitcore-wallet" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:00:09Z" upstream="bitpay/bitcore-wallet" upstream-url="https://github.com/bitpay/bitcore-wallet" upstream-archived="true" forked-from-gone="studio666/bitcore-wallet" language="JavaScript">
+      <description>A command line interface Multisig HD Wallet, based on `bitcore-wallet-service`.</description>
+    </repository>
+    <repository name="bitcore-wallet-utils" url="https://github.com/eXcomm/bitcore-wallet-utils" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:50:31Z" upstream="matiaspando/bitcore-wallet-utils" upstream-url="https://github.com/matiaspando/bitcore-wallet-utils" language="JavaScript">
+      <description>Common Library for bitcore wallet service and client.</description>
+    </repository>
+    <repository name="bitmonero" url="https://github.com/eXcomm/bitmonero" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-02-07T08:44:47Z" upstream="monero-project/monero" upstream-url="https://github.com/monero-project/monero" language="C++">
+      <description>Monero: the secure, private, untraceable cryptocurrency</description>
+    </repository>
+    <repository name="bitpay-c-keyutils" url="https://github.com/eXcomm/bitpay-c-keyutils" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:55:28Z" upstream="bankonme/bitpay-c-keyutils" upstream-url="https://github.com/bankonme/bitpay-c-keyutils" language="C">
+      <description>Provides required cryptographic functions to use the BitPay 2.0 API</description>
+    </repository>
+    <repository name="bitpay-python" url="https://github.com/eXcomm/bitpay-python" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:56:30Z" upstream="bitpay/bitpay-python" upstream-url="https://github.com/bitpay/bitpay-python" upstream-archived="true" forked-from-gone="studio666/bitpay-python" language="Python">
+      <description>Powerful, flexible, lightweight SDK for the BitPay Bitcoin Payment Gateway API.</description>
+    </repository>
+    <repository name="bitsquare" url="https://github.com/eXcomm/bitsquare" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-06-19T20:47:01Z" upstream="bankonme/bitsquare" upstream-url="https://github.com/bankonme/bitsquare" language="Java">
+      <description>The decentralized bitcoin exchange</description>
+    </repository>
+    <repository name="buttercoin" url="https://github.com/eXcomm/buttercoin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-09-20T16:17:05Z" upstream="bankonme/buttercoin" upstream-url="https://github.com/bankonme/buttercoin" language="CoffeeScript">
+      <description>Opensource Bitcoin Exchange Software</description>
+    </repository>
+    <repository name="cannabiscoin420" url="https://github.com/eXcomm/cannabiscoin420" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-25T18:12:02Z" upstream="cannabiscoindev/cannabiscoin420" upstream-url="https://github.com/cannabiscoindev/cannabiscoin420" language="C++">
+      <description>CannabisCoin X11 Wallet</description>
+    </repository>
+    <repository name="coinjoin.js" url="https://github.com/eXcomm/coinjoin.js" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:08:04Z" upstream="darkwallet/coinjoin.js" upstream-url="https://github.com/darkwallet/coinjoin.js" forked-from-gone="studio666/coinjoin.js" language="JavaScript">
+      <description>Javascript module with coinjoin implementation compatible with bitcoinjs-lib</description>
+    </repository>
+    <repository name="coinpunk" url="https://github.com/eXcomm/coinpunk" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:12:44Z" upstream="bitpay/coinpunk" upstream-url="https://github.com/bitpay/coinpunk" language="JavaScript">
+      <description>Open source, self-hosted DIY Bitcoin wallet service</description>
+    </repository>
+    <repository name="coretools" url="https://github.com/eXcomm/coretools" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:14:39Z" upstream="jgarzik/coretools" upstream-url="https://github.com/jgarzik/coretools" upstream-archived="true" forked-from-gone="studio666/coretools" language="JavaScript">
+      <description>Bitcoin tools for bitcore</description>
+    </repository>
+    <repository name="cosign-old" url="https://github.com/eXcomm/cosign-old" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:13:06Z" upstream="bankonme/cosign-old" upstream-url="https://github.com/bankonme/cosign-old" language="JavaScript">
+      <description>A secure command-line tool for advanced bitcoin transactions</description>
+    </repository>
+    <repository name="cryptonotewallet" url="https://github.com/eXcomm/cryptonotewallet" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-09-01T08:10:16Z" upstream="cryptonotefoundation/cryptonotewallet" upstream-url="https://github.com/cryptonotefoundation/cryptonotewallet" forked-from-gone="studio666/cryptonotewallet" language="C++" />
+    <repository name="dashcoin" url="https://github.com/eXcomm/dashcoin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-07-08T18:45:39Z" upstream="dashcoin/dashcoin" upstream-url="https://github.com/dashcoin/dashcoin" language="C++">
+      <description>Automated anonymous cryptocurrency</description>
+    </repository>
+    <repository name="DyName" url="https://github.com/eXcomm/DyName" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-12-28T06:24:58Z" upstream="JeremyRand/DyName" upstream-url="https://github.com/JeremyRand/DyName" forked-from-gone="bankonmeOS/DyName" language="Python">
+      <description>VECLabs DyName: Namecoin Dynamic DNS Client</description>
+    </repository>
+    <repository name="easy-digital-downloads" url="https://github.com/eXcomm/easy-digital-downloads" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-07-27T02:00:59Z" upstream="wordpressPHP/easy-digital-downloads" upstream-url="https://github.com/wordpressPHP/easy-digital-downloads" language="PHP">
+      <description>Sell digital downloads through WordPress</description>
+    </repository>
+    <repository name="ecwid-plugin" url="https://github.com/eXcomm/ecwid-plugin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:03:59Z" upstream="phpsource/ecwid-plugin" upstream-url="https://github.com/phpsource/ecwid-plugin" language="PHP">
+      <description>plugin for connecting ecwid with bitpay.com</description>
+    </repository>
+    <repository name="electrum-server" url="https://github.com/eXcomm/electrum-server" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-07-31T23:46:19Z" upstream="spesmilo/electrum-server" upstream-url="https://github.com/spesmilo/electrum-server" upstream-archived="true" language="Python">
+      <description>Electrum server</description>
+    </repository>
+    <repository name="electrum-xvg-i2p" url="https://github.com/eXcomm/electrum-xvg-i2p" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2018-02-25T02:21:46Z" upstream="vergecurrency/electrum-xvg-i2p" upstream-url="https://github.com/vergecurrency/electrum-xvg-i2p" language="Python">
+      <description>XVG i2P Electrum client for connecting to the VERGE i2p Electrum Server</description>
+    </repository>
+    <repository name="freecoin" url="https://github.com/eXcomm/freecoin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T16:39:51Z" upstream="Commonfare-net/macao-social-wallet" upstream-url="https://github.com/Commonfare-net/macao-social-wallet" forked-from-gone="bankonmeOS/freecoin" language="Clojure">
+      <description>Complementary currency toolkit</description>
+    </repository>
+    <repository name="gratipay.com" url="https://github.com/eXcomm/gratipay.com" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-09-29T16:21:26Z" upstream="gratipay/gratipay.com" upstream-url="https://github.com/gratipay/gratipay.com" upstream-archived="true" forked-from-gone="studio666/gratipay.com" language="Python">
+      <description>Voluntary Payments and Payroll for Open Work</description>
+    </repository>
+    <repository name="i-made-this" url="https://github.com/eXcomm/i-made-this" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-06-12T01:51:13Z" upstream="bankonca/i-made-this" upstream-url="https://github.com/bankonca/i-made-this" language="JavaScript">
+      <description>Timestamp your work in the Bitcoin blockchain.</description>
+    </repository>
+    <repository name="insight-api" url="https://github.com/eXcomm/insight-api" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:50:56Z" upstream="bitpay/insight-api" upstream-url="https://github.com/bitpay/insight-api" forked-from-gone="studio666/insight-api" language="JavaScript">
+      <description>A bitcoin blockchain API for web wallets</description>
+    </repository>
+    <repository name="LibertyCoin" url="https://github.com/eXcomm/LibertyCoin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-27T21:21:36Z" upstream="CryptoRepairCrew/LibertyCoin" upstream-url="https://github.com/CryptoRepairCrew/LibertyCoin" language="C++">
+      <description>100% Proof of Stake Cryptocurrency</description>
+    </repository>
+    <repository name="libzerocoin" url="https://github.com/eXcomm/libzerocoin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-09-20T16:05:49Z" upstream="bankonme/libzerocoin" upstream-url="https://github.com/bankonme/libzerocoin" language="C++">
+      <description>Zerocoin: C++ lib for anonymous extension to bitcoin</description>
+    </repository>
+    <repository name="litecoin" url="https://github.com/eXcomm/litecoin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-07-07T00:00:49Z" upstream="litecoin-project/litecoin" upstream-url="https://github.com/litecoin-project/litecoin" language="C++">
+      <description>Litecoin source tree</description>
+    </repository>
+    <repository name="multipaper" url="https://github.com/eXcomm/multipaper" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:12:09Z" upstream="bitpay/multipaper" upstream-url="https://github.com/bitpay/multipaper" language="HTML">
+      <description>Multi-signature address (P2SH) paper wallet using bitcore</description>
+    </repository>
+    <repository name="namecoin" url="https://github.com/eXcomm/namecoin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-04T21:53:15Z" upstream="namecoin/namecoin-legacy" upstream-url="https://github.com/namecoin/namecoin-legacy" language="C++">
+      <description>Official Namecoin tree. Note the release branch! - Official website:</description>
+    </repository>
+    <repository name="namecoin-graphics" url="https://github.com/eXcomm/namecoin-graphics" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-25T20:39:42Z" upstream="namecoin/namecoin-graphics" upstream-url="https://github.com/namecoin/namecoin-graphics">
+      <description>Collateral (designer speak for graphics, logos, etc.) for Namecoin.</description>
+    </repository>
+    <repository name="nmcontrol" url="https://github.com/eXcomm/nmcontrol" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-25T20:40:14Z" upstream="namecoin/nmcontrol" upstream-url="https://github.com/namecoin/nmcontrol" language="Python">
+      <description>Namecoin Control. Pull requests for dns plugin/service please use the dns-dev branch. End users and everyone else please use the master branch.</description>
+    </repository>
+    <repository name="node-bitpay-client" url="https://github.com/eXcomm/node-bitpay-client" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:00:42Z" upstream="bitpay/node-bitpay-client" upstream-url="https://github.com/bitpay/node-bitpay-client" upstream-archived="true" forked-from-gone="studio666/node-bitpay-client" language="JavaScript">
+      <description>A Node.js module and command line client for interacting with BitPay's Cryptographically Secure API</description>
+    </repository>
+    <repository name="node-open-mining-portal" url="https://github.com/eXcomm/node-open-mining-portal" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:29:29Z" upstream="dashpay/node-open-mining-portal" upstream-url="https://github.com/dashpay/node-open-mining-portal" upstream-archived="true" language="JavaScript">
+      <description>An extremely efficient, highly scalable, all-in-one, easy to setup cryptocurrency mining pool and portal written entirely in Node.js.</description>
+    </repository>
+    <repository name="OfflineWallet" url="https://github.com/eXcomm/OfflineWallet" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-28T05:53:00Z" upstream="visvirial/OfflineWallet" upstream-url="https://github.com/visvirial/OfflineWallet" language="JavaScript">
+      <description>Browser (Javascript) base cryptocurrency wallet app</description>
+    </repository>
+    <repository name="OpenBazaar" url="https://github.com/eXcomm/OpenBazaar" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:10:57Z" upstream="gone or private: OpenBazaar/OpenBazaar" language="Python">
+      <description>Test Drive at http://seed.openbazaar.org:8888</description>
+    </repository>
+    <repository name="OpenBazaar-Client" url="https://github.com/eXcomm/OpenBazaar-Client" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:20:02Z" upstream="bankonme/OpenBazaar-Client" upstream-url="https://github.com/bankonme/OpenBazaar-Client" language="HTML">
+      <description>Front-end Electron application for talking with the OpenBazaar-Server daemon</description>
+    </repository>
+    <repository name="openbazaar-connector" url="https://github.com/eXcomm/openbazaar-connector" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:21:36Z" upstream="bankonme/openbazaar-connector" upstream-url="https://github.com/bankonme/openbazaar-connector" language="JavaScript">
+      <description>Official SDK for connecting to the openbazaar websocket.</description>
+    </repository>
+    <repository name="OpenBazaar-Design" url="https://github.com/eXcomm/OpenBazaar-Design" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:20:38Z" upstream="bankonme/OpenBazaar-Design" upstream-url="https://github.com/bankonme/OpenBazaar-Design" language="JavaScript">
+      <description>Prototype repository for design/development of new UI features and capabilities</description>
+    </repository>
+    <repository name="OpenBazaar-Installer" url="https://github.com/eXcomm/OpenBazaar-Installer" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:21:01Z" upstream="bankonme/OpenBazaar-Installer" upstream-url="https://github.com/bankonme/OpenBazaar-Installer">
+      <description>Process for building the OpenBazaar executables on OSX, Linux and Windows</description>
+    </repository>
+    <repository name="OpenBazaar-Server" url="https://github.com/eXcomm/OpenBazaar-Server" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:19:34Z" upstream="bankonme/OpenBazaar-Server" upstream-url="https://github.com/bankonme/OpenBazaar-Server" language="Python">
+      <description>Server daemon for communication between client and OpenBazaar network</description>
+    </repository>
+    <repository name="opencart-plugin" url="https://github.com/eXcomm/opencart-plugin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:55:56Z" upstream="phpsource/opencart-plugin" upstream-url="https://github.com/phpsource/opencart-plugin" language="PHP">
+      <description>Opencart payment plugin for Bitpay.com</description>
+    </repository>
+    <repository name="OpenExchange" url="https://github.com/eXcomm/OpenExchange" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-11-24T19:52:43Z" upstream="bankonme/OpenExchange" upstream-url="https://github.com/bankonme/OpenExchange" language="Python">
+      <description>Open source cryptocurrency exchange</description>
+    </repository>
+    <repository name="oscommerce-plugin" url="https://github.com/eXcomm/oscommerce-plugin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:03:28Z" upstream="phpsource/oscommerce-plugin" upstream-url="https://github.com/phpsource/oscommerce-plugin" language="PHP">
+      <description>Plugin for connecting osCommerce with Bitpay.com</description>
+    </repository>
+    <repository name="p2pool" url="https://github.com/eXcomm/p2pool" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-09-20T15:41:12Z" upstream="p2pool/p2pool" upstream-url="https://github.com/p2pool/p2pool" language="Python">
+      <description>Peer-to-peer Bitcoin mining pool</description>
+    </repository>
+    <repository name="payment-gateway-template" url="https://github.com/eXcomm/payment-gateway-template" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2022-01-17T13:25:45Z" upstream="Ecwid/payment-gateway-template" upstream-url="https://github.com/Ecwid/payment-gateway-template" forked-from-gone="paymentsystems/payment-gateway-template">
+      <description>Template for new payment gateway integrations</description>
+    </repository>
+    <repository name="php-bitpay-client" url="https://github.com/eXcomm/php-bitpay-client" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:54:05Z" upstream="phpsource/php-bitpay-client" upstream-url="https://github.com/phpsource/php-bitpay-client" language="PHP">
+      <description>PHP implementation for the BitPay cryptographically secure RESTful API</description>
+    </repository>
+    <repository name="php-mpos" url="https://github.com/eXcomm/php-mpos" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-04-14T05:08:13Z" upstream="MPOS/php-mpos" upstream-url="https://github.com/MPOS/php-mpos" language="PHP">
+      <description>MPOS stands for Mining Portal Open Source. A unified mining interface for various Scrypt and SHA256d Crypto-currencies!</description>
+    </repository>
+    <repository name="satoshi-fire-alarm" url="https://github.com/eXcomm/satoshi-fire-alarm" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-06-12T01:50:39Z" upstream="javascriptit/satoshi-fire-alarm" upstream-url="https://github.com/javascriptit/satoshi-fire-alarm" language="JavaScript" />
+    <repository name="shapeshift-lens" url="https://github.com/eXcomm/shapeshift-lens" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-11-30T18:51:05Z" upstream="cryptocurrent/shapeshift-lens" upstream-url="https://github.com/cryptocurrent/shapeshift-lens" language="JavaScript" />
+    <repository name="ShapeShift-Skeleton" url="https://github.com/eXcomm/ShapeShift-Skeleton" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-11-30T18:45:16Z" upstream="cryptocurrent/ShapeShift-Skeleton" upstream-url="https://github.com/cryptocurrent/ShapeShift-Skeleton" language="JavaScript" />
+    <repository name="Shifty" url="https://github.com/eXcomm/Shifty" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-10-10T05:52:06Z" upstream="bankonmecoin/Shifty" upstream-url="https://github.com/bankonmecoin/Shifty" language="JavaScript">
+      <description>The Shifty Button is for website owners that want to easily accept altcoins on their site.</description>
+    </repository>
+    <repository name="stealth.js" url="https://github.com/eXcomm/stealth.js" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T06:08:26Z" upstream="bankonme/stealth.js" upstream-url="https://github.com/bankonme/stealth.js" language="JavaScript">
+      <description>Javascript module with stealth implementation compatible with bitcoinjs-lib</description>
+    </repository>
+    <repository name="wallet-key-tool" url="https://github.com/eXcomm/wallet-key-tool" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2016-11-08T04:23:43Z" upstream="sekure/wallet-key-tool" upstream-url="https://github.com/sekure/wallet-key-tool" language="Xtend">
+      <description>edit the contents of bitcoin wallet files (add/remove keys, import/export in different formats, move keys between different wallets)</description>
+    </repository>
+    <repository name="wally" url="https://github.com/eXcomm/wally" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:13:57Z" upstream="kyledrake/wally" upstream-url="https://github.com/kyledrake/wally" forked-from-gone="studio666/wally" language="JavaScript">
+      <description>Bitcoin SPV wallet client</description>
+    </repository>
+    <repository name="wiki" url="https://github.com/eXcomm/wiki" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-25T20:39:02Z" upstream="namecoin/wiki" upstream-url="https://github.com/namecoin/wiki">
+      <description>Namecoin Wiki "Git" - The Namecoin wiki has moved to:</description>
+    </repository>
+    <repository name="wpmembership-plugin" url="https://github.com/eXcomm/wpmembership-plugin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T04:51:19Z" upstream="phpsource/wpmembership-plugin" upstream-url="https://github.com/phpsource/wpmembership-plugin" language="PHP">
+      <description>Payment gateway plugin for WPMU Membership</description>
+    </repository>
+    <repository name="zencart-plugin" url="https://github.com/eXcomm/zencart-plugin" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2015-08-24T05:01:58Z" upstream="phpsource/zencart-plugin" upstream-url="https://github.com/phpsource/zencart-plugin" language="PHP">
+      <description>Zencart payment plugin for Bitpay.com</description>
+    </repository>
+    <repository name="zns" url="https://github.com/eXcomm/zns" category="Bitcoin, wallets &amp; exchanges" kind="fork" created="2021-04-02T05:55:13Z" upstream="cnxtech/zns" upstream-url="https://github.com/cnxtech/zns" forked-from-gone="bank2bank/zns">
+      <description>Zilliqa Naming Service</description>
+    </repository>
+    <repository name="3D-CSS-Solar-System" url="https://github.com/eXcomm/3D-CSS-Solar-System" category="3D &amp; the visual interface" kind="fork" created="2015-08-24T06:30:28Z" upstream="juliangarnier/3D-CSS-Solar-System" upstream-url="https://github.com/juliangarnier/3D-CSS-Solar-System" language="CSS">
+      <description>Solar System data visualisation done in HTML/CSS and a bit of Javascript.</description>
+    </repository>
+    <repository name="3d-image-generator" url="https://github.com/eXcomm/3d-image-generator" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:53:17Z" upstream="cranklin/3d-image-generator" upstream-url="https://github.com/cranklin/3d-image-generator" language="PHP">
+      <description>3D image generator using PHP and GD.</description>
+    </repository>
+    <repository name="3D-PHP-Class" url="https://github.com/eXcomm/3D-PHP-Class" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:52:53Z" upstream="Leeios/3D-PHP-Class" upstream-url="https://github.com/Leeios/3D-PHP-Class" language="PHP">
+      <description>j06 PISC WEB</description>
+    </repository>
+    <repository name="3dcarousel" url="https://github.com/eXcomm/3dcarousel" category="3D &amp; the visual interface" kind="fork" created="2015-08-24T06:31:47Z" upstream="dacorvo/3dcarousel" upstream-url="https://github.com/dacorvo/3dcarousel" language="JavaScript">
+      <description>An all-purpose pure CSS 3D carousel.</description>
+    </repository>
+    <repository name="3dfi-api-php" url="https://github.com/eXcomm/3dfi-api-php" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:54:08Z" upstream="nViso/3dfi-api-php" upstream-url="https://github.com/nViso/3dfi-api-php" language="PHP">
+      <description>nViso 3D Facial Imaging API - This repository contains the open source PHP SDK that allows you to access the nViso Developer Platform from your PHP application.</description>
+    </repository>
+    <repository name="3dtransforms" url="https://github.com/eXcomm/3dtransforms" category="3D &amp; the visual interface" kind="fork" created="2015-08-24T06:30:09Z" upstream="desandro/3dtransforms" upstream-url="https://github.com/desandro/3dtransforms" language="HTML">
+      <description>Introduction to CSS 3D transforms</description>
+    </repository>
+    <repository name="Aleph3DSuite" url="https://github.com/eXcomm/Aleph3DSuite" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:58:31Z" upstream="aleph3d/Aleph3DSuite" upstream-url="https://github.com/aleph3d/Aleph3DSuite" language="JavaScript">
+      <description>The Aleph3D Suite of 3D Web Software is written in PHP and JavaScript using MySQLi, HTML5 DHTML, CSS3, WebSockets and WebGL</description>
+    </repository>
+    <repository name="alive" url="https://github.com/eXcomm/alive" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:57:33Z" upstream="dionyziz/alive" upstream-url="https://github.com/dionyziz/alive" language="PHP">
+      <description>Old, slow, simple 3D rendering engine in PHP</description>
+    </repository>
+    <repository name="captcha3d" url="https://github.com/eXcomm/captcha3d" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:56:04Z" upstream="GeorgeChan/captcha3d" upstream-url="https://github.com/GeorgeChan/captcha3d" language="PHP">
+      <description>Generate PHP 3D captcha images</description>
+    </repository>
+    <repository name="csscube" url="https://github.com/eXcomm/csscube" category="3D &amp; the visual interface" kind="fork" created="2015-08-24T06:31:31Z" upstream="codepo8/csscube" upstream-url="https://github.com/codepo8/csscube" language="CSS">
+      <description>A 3D cube in CSS - cleaned up to be simple to read</description>
+    </repository>
+    <repository name="divsugar" url="https://github.com/eXcomm/divsugar" category="3D &amp; the visual interface" kind="fork" created="2015-08-24T06:31:12Z" upstream="kitao/divsugar" upstream-url="https://github.com/kitao/divsugar" language="JavaScript">
+      <description>A CSS-based 3D graphics library</description>
+    </repository>
+    <repository name="Framework5" url="https://github.com/eXcomm/Framework5" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:58:11Z" upstream="aleph3d/Framework5" upstream-url="https://github.com/aleph3d/Framework5" language="JavaScript">
+      <description>Framework5 is an HTML5 (Web 2.0) Framework coded in JavaScript and PHP using WebGL, Canvas (2D and 3D), HTML5, CSS3 and WebSocket technologies.</description>
+    </repository>
+    <repository name="KinectLinux" url="https://github.com/eXcomm/KinectLinux" category="3D &amp; the visual interface" kind="fork" created="2016-02-11T08:19:52Z" upstream="Malek44/KinectLinux" upstream-url="https://github.com/Malek44/KinectLinux" forked-from-gone="studio666/KinectLinux">
+      <description>A shell script for installing and setting up Kinect for Ubuntu machines (including Raspberry Pi)</description>
+    </repository>
+    <repository name="libvector3d" url="https://github.com/eXcomm/libvector3d" category="3D &amp; the visual interface" kind="original" created="2015-07-03T06:55:19Z" language="PHP">
+      <description>3d vector lib in PHP.</description>
+    </repository>
+    <repository name="opensim-php-3D-virtual-world-web-front-end" url="https://github.com/eXcomm/opensim-php-3D-virtual-world-web-front-end" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:55:45Z" upstream="zheliu/opensim-php-3D-virtual-world-web-front-end" upstream-url="https://github.com/zheliu/opensim-php-3D-virtual-world-web-front-end">
+      <description>php based web 3D virtual world front end for opensim</description>
+    </repository>
+    <repository name="pecl-multimedia-xmp" url="https://github.com/eXcomm/pecl-multimedia-xmp" category="3D &amp; the visual interface" kind="fork" created="2015-08-24T01:26:48Z" upstream="phpsource/pecl-multimedia-xmp" upstream-url="https://github.com/phpsource/pecl-multimedia-xmp" language="C">
+      <description>xmp module file</description>
+    </repository>
+    <repository name="php-Minecraft-3D-skin" url="https://github.com/eXcomm/php-Minecraft-3D-skin" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:52:29Z" upstream="supermamie/php-Minecraft-3D-skin" upstream-url="https://github.com/supermamie/php-Minecraft-3D-skin" language="PHP">
+      <description>render a 3D view of a skin as a svg or png image</description>
+    </repository>
+    <repository name="phpxengine" url="https://github.com/eXcomm/phpxengine" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:54:59Z" upstream="engineworks/phpxengine" upstream-url="https://github.com/engineworks/phpxengine">
+      <description>A 3D Web Engine Based on OpenGL and the Three.js Libraries</description>
+    </repository>
+    <repository name="Shmup" url="https://github.com/eXcomm/Shmup" category="3D &amp; the visual interface" kind="fork" created="2015-07-03T06:51:49Z" upstream="fabiensanglard/Shmup" upstream-url="https://github.com/fabiensanglard/Shmup" language="C">
+      <description>3D Shoot'em Up written with OpenGL ES 1.1/2.0 running on iOS, Android, Windows and MacOS X.</description>
+    </repository>
+    <repository name="simple-css3-sphere-3d" url="https://github.com/eXcomm/simple-css3-sphere-3d" category="3D &amp; the visual interface" kind="fork" created="2015-08-24T06:32:17Z" upstream="jaydson/simple-css3-sphere-3d" upstream-url="https://github.com/jaydson/simple-css3-sphere-3d" language="CSS">
+      <description>Simple CSS3 3D Sphere</description>
+    </repository>
+    <repository name="Surround360" url="https://github.com/eXcomm/Surround360" category="3D &amp; the visual interface" kind="fork" created="2016-07-27T01:21:40Z" upstream="facebookarchive/Surround360" upstream-url="https://github.com/facebookarchive/Surround360" upstream-archived="true" forked-from-gone="studio666/Surround360" language="C++">
+      <description>Surround360 is Facebook's open source hardware and software for capturing stereoscopic 3D 360 video for VR. The repo contains hardware designs, as well as software for camera control and rendering.</description>
+    </repository>
+    <repository name="three.js" url="https://github.com/eXcomm/three.js" category="3D &amp; the visual interface" kind="fork" created="2016-02-11T08:23:48Z" upstream="javascriptit/three.js" upstream-url="https://github.com/javascriptit/three.js" language="JavaScript">
+      <description>JavaScript 3D library.</description>
+    </repository>
+    <repository name="transform" url="https://github.com/eXcomm/transform" category="3D &amp; the visual interface" kind="fork" created="2016-01-22T20:26:54Z" upstream="meta/transform360" upstream-url="https://github.com/meta/transform360" forked-from-gone="studio666/transform" language="C">
+      <description>A equirectangular to cubemap transform for video</description>
+    </repository>
+    <repository name="visual" url="https://github.com/eXcomm/visual" category="3D &amp; the visual interface" kind="fork" created="2015-08-23T21:48:22Z" upstream="vpython/visual" upstream-url="https://github.com/vpython/visual" language="Python">
+      <description>Visual is a 3D graphics module for Python with a friendly API. The source repository has moved to https://github.com/BruceSherwood/vpython-wx. Also see</description>
+    </repository>
+    <repository name="visual.obsolete" url="https://github.com/eXcomm/visual.obsolete" category="3D &amp; the visual interface" kind="fork" created="2015-08-23T21:49:04Z" upstream="vpython/visual.obsolete" upstream-url="https://github.com/vpython/visual.obsolete" language="Python">
+      <description>Archived history of the old CVS repository for Visual. The source repository has moved to https://github.com/BruceSherwood/vpython-wx. Also see</description>
+    </repository>
+    <repository name="vpython.docs" url="https://github.com/eXcomm/vpython.docs" category="3D &amp; the visual interface" kind="fork" created="2015-08-23T21:48:45Z" upstream="vpython/vpython.docs" upstream-url="https://github.com/vpython/vpython.docs" language="HTML">
+      <description>The source repository has moved to https://github.com/BruceSherwood/vpython-wx. Also see</description>
+    </repository>
+    <repository name="webgl-examples" url="https://github.com/eXcomm/webgl-examples" category="3D &amp; the visual interface" kind="fork" created="2016-04-29T04:15:44Z" upstream="mdn/webgl-examples" upstream-url="https://github.com/mdn/webgl-examples" upstream-archived="true" forked-from-gone="studio666/webgl-examples" language="JavaScript">
+      <description>https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API</description>
+    </repository>
+    <repository name="z-index" url="https://github.com/eXcomm/z-index" category="3D &amp; the visual interface" kind="fork" created="2015-08-24T06:33:11Z" upstream="kdoh/z-index" upstream-url="https://github.com/kdoh/z-index" language="CSS">
+      <description>Dead simple CSS z-index utilities.</description>
+    </repository>
+    <repository name="audiostream" url="https://github.com/eXcomm/audiostream" category="Sound, sight &amp; learning" kind="fork" created="2018-02-04T09:16:01Z" upstream="kivy/audiostream" upstream-url="https://github.com/kivy/audiostream" forked-from-gone="xchangecoin/audiostream" language="Python">
+      <description>Audio API for streaming raw data to speakers</description>
+    </repository>
+    <repository name="cartographer" url="https://github.com/eXcomm/cartographer" category="Sound, sight &amp; learning" kind="fork" created="2016-10-06T16:24:34Z" upstream="cartographer-project/cartographer" upstream-url="https://github.com/cartographer-project/cartographer" language="C++">
+      <description>Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations.</description>
+    </repository>
+    <repository name="CNTK" url="https://github.com/eXcomm/CNTK" category="Sound, sight &amp; learning" kind="fork" created="2016-10-27T18:00:40Z" upstream="microsoft/CNTK" upstream-url="https://github.com/microsoft/CNTK" upstream-archived="true" language="C++">
+      <description>Microsoft Cognition Toolkit (CNTK)</description>
+    </repository>
+    <repository name="models" url="https://github.com/eXcomm/models" category="Sound, sight &amp; learning" kind="fork" created="2016-09-24T02:44:42Z" upstream="tensorflow/models" upstream-url="https://github.com/tensorflow/models" language="Python">
+      <description>Models built with TensorFlow</description>
+    </repository>
+    <repository name="motion-1" url="https://github.com/eXcomm/motion-1" category="Sound, sight &amp; learning" kind="fork" created="2016-09-07T19:55:20Z" upstream="sekure/motion-1" upstream-url="https://github.com/sekure/motion-1" language="C">
+      <description>Motion, a software motion detector</description>
+    </repository>
+    <repository name="motion-notify" url="https://github.com/eXcomm/motion-notify" category="Sound, sight &amp; learning" kind="fork" created="2015-12-06T19:52:48Z" upstream="amdean/motion-notify" upstream-url="https://github.com/amdean/motion-notify" forked-from-gone="studio666/motion-notify" language="Python">
+      <description>Notification system for Linux Motion providing upload to Google Drive and email notificaiton</description>
+    </repository>
+    <repository name="openface" url="https://github.com/eXcomm/openface" category="Sound, sight &amp; learning" kind="fork" created="2015-10-27T08:03:50Z" upstream="cmusatyalab/openface" upstream-url="https://github.com/cmusatyalab/openface" language="Lua">
+      <description>Face recognition with Google's FaceNet deep neural network.</description>
+    </repository>
+    <repository name="web-audio-api" url="https://github.com/eXcomm/web-audio-api" category="Sound, sight &amp; learning" kind="fork" created="2016-09-06T03:59:38Z" upstream="WebAudio/web-audio-api" upstream-url="https://github.com/WebAudio/web-audio-api" forked-from-gone="studio666/web-audio-api" language="HTML">
+      <description>The Web Audio API, developed by the W3C Audio WG</description>
+    </repository>
+    <repository name="android-BasicGestureDetect" url="https://github.com/eXcomm/android-BasicGestureDetect" category="Android &amp; phones" kind="fork" created="2017-04-15T20:38:58Z" upstream="googlearchive/android-BasicGestureDetect" upstream-url="https://github.com/googlearchive/android-BasicGestureDetect" upstream-archived="true" language="Java" />
+    <repository name="android-BasicManagedProfile" url="https://github.com/eXcomm/android-BasicManagedProfile" category="Android &amp; phones" kind="fork" created="2017-04-15T20:38:50Z" upstream="googlearchive/android-BasicManagedProfile" upstream-url="https://github.com/googlearchive/android-BasicManagedProfile" upstream-archived="true" language="Java" />
+    <repository name="android-BasicMediaDecoder" url="https://github.com/eXcomm/android-BasicMediaDecoder" category="Android &amp; phones" kind="fork" created="2017-04-15T20:38:41Z" upstream="googlearchive/android-BasicMediaDecoder" upstream-url="https://github.com/googlearchive/android-BasicMediaDecoder" upstream-archived="true" language="Java" />
+    <repository name="android-BasicMediaRouter" url="https://github.com/eXcomm/android-BasicMediaRouter" category="Android &amp; phones" kind="fork" created="2017-04-15T20:38:34Z" upstream="googlearchive/android-BasicMediaRouter" upstream-url="https://github.com/googlearchive/android-BasicMediaRouter" upstream-archived="true" language="Java" />
+    <repository name="android-BasicNetworking" url="https://github.com/eXcomm/android-BasicNetworking" category="Android &amp; phones" kind="fork" created="2017-04-15T20:38:27Z" upstream="googlearchive/android-BasicNetworking" upstream-url="https://github.com/googlearchive/android-BasicNetworking" upstream-archived="true" language="Java" />
+    <repository name="android-Camera2Basic" url="https://github.com/eXcomm/android-Camera2Basic" category="Android &amp; phones" kind="fork" created="2017-04-15T20:35:34Z" upstream="googlearchive/android-Camera2Basic" upstream-url="https://github.com/googlearchive/android-Camera2Basic" upstream-archived="true" language="Java" />
+    <repository name="android-DragAndDropAcrossApps" url="https://github.com/eXcomm/android-DragAndDropAcrossApps" category="Android &amp; phones" kind="fork" created="2017-04-15T20:37:12Z" upstream="googlearchive/android-DragAndDropAcrossApps" upstream-url="https://github.com/googlearchive/android-DragAndDropAcrossApps" upstream-archived="true" language="Java" />
+    <repository name="android-Flashlight" url="https://github.com/eXcomm/android-Flashlight" category="Android &amp; phones" kind="fork" created="2017-04-15T20:37:03Z" upstream="googlearchive/android-Flashlight" upstream-url="https://github.com/googlearchive/android-Flashlight" upstream-archived="true" language="Java">
+      <description>Deprecated - commit 380bf35a77fa18f557d5ec4f8f9af3e512f17a91</description>
+    </repository>
+    <repository name="android-NetworkConnect" url="https://github.com/eXcomm/android-NetworkConnect" category="Android &amp; phones" kind="fork" created="2017-04-15T20:36:47Z" upstream="googlearchive/android-NetworkConnect" upstream-url="https://github.com/googlearchive/android-NetworkConnect" upstream-archived="true" language="Java" />
+    <repository name="android-PermissionRequest" url="https://github.com/eXcomm/android-PermissionRequest" category="Android &amp; phones" kind="fork" created="2017-04-15T20:36:40Z" upstream="googlesamples/android-PermissionRequest" upstream-url="https://github.com/googlesamples/android-PermissionRequest" upstream-archived="true" language="Java" />
+    <repository name="android-RuntimePermissions" url="https://github.com/eXcomm/android-RuntimePermissions" category="Android &amp; phones" kind="fork" created="2017-04-15T20:35:52Z" upstream="googlearchive/android-RuntimePermissions" upstream-url="https://github.com/googlearchive/android-RuntimePermissions" upstream-archived="true" language="Java" />
+    <repository name="android-UniversalMusicPlayer" url="https://github.com/eXcomm/android-UniversalMusicPlayer" category="Android &amp; phones" kind="fork" created="2017-04-15T20:34:46Z" upstream="android/uamp" upstream-url="https://github.com/android/uamp" upstream-archived="true" language="Java">
+      <description>This sample shows how to implement an audio media app that works across multiple form factors and provide a consistent user experience on Android phones, tablets, Auto, Wear and Cast devices</description>
+    </repository>
+    <repository name="android-vision" url="https://github.com/eXcomm/android-vision" category="Android &amp; phones" kind="fork" created="2017-04-15T20:36:17Z" upstream="googlesamples/android-vision" upstream-url="https://github.com/googlesamples/android-vision" upstream-archived="true" language="Java">
+      <description>Sample code for the Android Mobile Vision API.</description>
+    </repository>
+    <repository name="easypermissions" url="https://github.com/eXcomm/easypermissions" category="Android &amp; phones" kind="fork" created="2017-04-15T20:35:09Z" upstream="googlesamples/easypermissions" upstream-url="https://github.com/googlesamples/easypermissions" upstream-archived="true" language="Java">
+      <description>Simplify Android M system permissions</description>
+    </repository>
+    <repository name="facebook-php-sdk-v4" url="https://github.com/eXcomm/facebook-php-sdk-v4" category="Android &amp; phones" kind="fork" created="2016-02-26T09:16:00Z" upstream="facebookarchive/php-graph-sdk" upstream-url="https://github.com/facebookarchive/php-graph-sdk" upstream-archived="true" language="PHP">
+      <description>The Facebook SDK for PHP provides a native interface to the Graph API and Facebook Login. https://developers.facebook.com/docs/php</description>
+    </repository>
+    <repository name="google-services" url="https://github.com/eXcomm/google-services" category="Android &amp; phones" kind="fork" created="2017-04-15T20:34:59Z" upstream="googlesamples/google-services" upstream-url="https://github.com/googlesamples/google-services" upstream-archived="true" language="Java">
+      <description>A collection of quickstart samples demonstrating the Google APIs for Android and iOS</description>
+    </repository>
+    <repository name="PressKit" url="https://github.com/eXcomm/PressKit" category="Android &amp; phones" kind="fork" created="2015-08-24T06:21:56Z" upstream="OpenBazaar/PressKit" upstream-url="https://github.com/OpenBazaar/PressKit">
+      <description>This repository contains information for the media about the OpenBazaar project.</description>
+    </repository>
+    <repository name="weave-ledflasher-web" url="https://github.com/eXcomm/weave-ledflasher-web" category="Android &amp; phones" kind="fork" created="2017-04-15T20:39:51Z" upstream="kleopatra999/weave-ledflasher-web" upstream-url="https://github.com/kleopatra999/weave-ledflasher-web" language="JavaScript">
+      <description>Weave LEDFlasher controller for the web</description>
+    </repository>
+    <repository name="Xiaomi_Kernel_OpenSource" url="https://github.com/eXcomm/Xiaomi_Kernel_OpenSource" category="Android &amp; phones" kind="fork" created="2019-02-24T00:31:48Z" upstream="MiCode/Xiaomi_Kernel_OpenSource" upstream-url="https://github.com/MiCode/Xiaomi_Kernel_OpenSource" forked-from-gone="codewhorehouse/Xiaomi_Kernel_OpenSource">
+      <description>Xiaomi Mobile Phone Kernel OpenSource</description>
+    </repository>
+    <repository name="awesome" url="https://github.com/eXcomm/awesome" category="Systems &amp; live Linux" kind="fork" created="2017-03-28T01:18:04Z" upstream="sekure/awesome" upstream-url="https://github.com/sekure/awesome" language="Lua">
+      <description>awesome window manager</description>
+    </repository>
+    <repository name="Broth" url="https://github.com/eXcomm/Broth" category="Systems &amp; live Linux" kind="fork" created="2016-03-20T04:39:36Z" upstream="cryptocurrent/Broth" upstream-url="https://github.com/cryptocurrent/Broth" forked-from-gone="studio666/Broth" language="Shell">
+      <description>Script to cook a live-cd based on Debian and Ubuntu</description>
+    </repository>
+    <repository name="CHIP-SDK" url="https://github.com/eXcomm/CHIP-SDK" category="Systems &amp; live Linux" kind="fork" created="2015-08-17T15:48:59Z" upstream="bankonme/CHIP-SDK" upstream-url="https://github.com/bankonme/CHIP-SDK" language="Ruby" />
+    <repository name="CustomDebian" url="https://github.com/eXcomm/CustomDebian" category="Systems &amp; live Linux" kind="fork" created="2015-08-24T02:05:26Z" upstream="phpsource/CustomDebian" upstream-url="https://github.com/phpsource/CustomDebian" language="Shell">
+      <description>script to build your custom live Debian</description>
+    </repository>
+    <repository name="debian-live-with-luks" url="https://github.com/eXcomm/debian-live-with-luks" category="Systems &amp; live Linux" kind="fork" created="2015-08-24T04:38:52Z" upstream="F-Hauri/debian-live-with-luks" upstream-url="https://github.com/F-Hauri/debian-live-with-luks" forked-from-gone="studio666/debian-live-with-luks" language="Shell">
+      <description>Bash script for Debian live-helper installation on USB and creation of crypted 2nd *persistance* partition</description>
+    </repository>
+    <repository name="dynebolic" url="https://github.com/eXcomm/dynebolic" category="Systems &amp; live Linux" kind="fork" created="2016-03-20T04:38:25Z" upstream="dyne/dynebolic-upstream" upstream-url="https://github.com/dyne/dynebolic-upstream" language="Shell">
+      <description>dyne:bolic is a nomadic operating system, 100% Free, based on GNU/Linux</description>
+    </repository>
+    <repository name="env-switcher" url="https://github.com/eXcomm/env-switcher" category="Systems &amp; live Linux" kind="fork" created="2015-09-20T00:01:21Z" upstream="prey/env-switcher" upstream-url="https://github.com/prey/env-switcher" language="Objective-C">
+      <description>Small OSX app that allows quick environment switch in Prey config files.</description>
+    </repository>
+    <repository name="f.lux-indicator-applet" url="https://github.com/eXcomm/f.lux-indicator-applet" category="Systems &amp; live Linux" kind="fork" created="2016-07-27T05:50:49Z" upstream="Kilian/f.lux-indicator-applet" upstream-url="https://github.com/Kilian/f.lux-indicator-applet" language="Python">
+      <description>This repository is unmaintained. Visit:</description>
+    </repository>
+    <repository name="hacker-laptop" url="https://github.com/eXcomm/hacker-laptop" category="Systems &amp; live Linux" kind="fork" created="2015-08-24T02:15:20Z" upstream="david415/hacker-laptop" upstream-url="https://github.com/david415/hacker-laptop" forked-from-gone="studio666/hacker-laptop" language="Shell">
+      <description>Debian-live setup for hacker laptops</description>
+    </repository>
+    <repository name="hostkeeper" url="https://github.com/eXcomm/hostkeeper" category="Systems &amp; live Linux" kind="fork" created="2017-04-29T01:54:20Z" upstream="frdmn/hostkeeper" upstream-url="https://github.com/frdmn/hostkeeper" language="JavaScript">
+      <description>:computer: Vagrant box that comes with a DNS server and a web interface to manage LAN-wide /etc/hosts-modifications</description>
+    </repository>
+    <repository name="katoolin" url="https://github.com/eXcomm/katoolin" category="Systems &amp; live Linux" kind="fork" created="2015-09-01T14:49:13Z" upstream="LionSec/katoolin" upstream-url="https://github.com/LionSec/katoolin" language="Python">
+      <description>Automatically install all Kali linux tools</description>
+    </repository>
+    <repository name="khacker" url="https://github.com/eXcomm/khacker" category="Systems &amp; live Linux" kind="fork" created="2015-08-25T20:32:18Z" upstream="cjdelisle/khacker" upstream-url="https://github.com/cjdelisle/khacker" upstream-archived="true" language="Shell">
+      <description>Kernel development environment</description>
+    </repository>
+    <repository name="live-installer-1" url="https://github.com/eXcomm/live-installer-1" category="Systems &amp; live Linux" kind="fork" created="2015-08-24T04:37:11Z" upstream="bankonme/live-installer-1" upstream-url="https://github.com/bankonme/live-installer-1" language="HTML">
+      <description>Debian Live Installer</description>
+    </repository>
+    <repository name="openswr-mesa" url="https://github.com/eXcomm/openswr-mesa" category="Systems &amp; live Linux" kind="fork" created="2015-10-21T14:12:54Z" upstream="bssrdf/openswr-mesa" upstream-url="https://github.com/bssrdf/openswr-mesa" language="C" />
+    <repository name="rootfs-overlay" url="https://github.com/eXcomm/rootfs-overlay" category="Systems &amp; live Linux" kind="fork" created="2018-09-23T01:03:35Z" upstream="headslive/rootfs-overlay" upstream-url="https://github.com/headslive/rootfs-overlay" forked-from-gone="bank2bank/rootfs-overlay" language="Shell">
+      <description>heads' rootfs overlay</description>
+    </repository>
+    <repository name="unetbootin" url="https://github.com/eXcomm/unetbootin" category="Systems &amp; live Linux" kind="fork" created="2016-09-07T05:48:33Z" upstream="unetbootin/unetbootin" upstream-url="https://github.com/unetbootin/unetbootin" forked-from-gone="studio666/unetbootin" language="C++">
+      <description>UNetbootin installs Linux/BSD distributions to a partition or USB drive</description>
+    </repository>
+    <repository name="xf86-video-nouveau" url="https://github.com/eXcomm/xf86-video-nouveau" category="Systems &amp; live Linux" kind="fork" created="2016-02-11T08:29:03Z" upstream="Plombo/xf86-video-nouveau" upstream-url="https://github.com/Plombo/xf86-video-nouveau" language="C">
+      <description>DDX component of the Nouveau graphics driver, a reverse-engineered FOSS driver for Nvidia GPUs</description>
+    </repository>
+    <repository name="xflux-gui" url="https://github.com/eXcomm/xflux-gui" category="Systems &amp; live Linux" kind="fork" created="2016-07-27T05:51:03Z" upstream="xflux-gui/fluxgui" upstream-url="https://github.com/xflux-gui/fluxgui" language="Python">
+      <description>Better lighting for Linux. Open source GUI for xflux</description>
+    </repository>
+    <repository name="zfs" url="https://github.com/eXcomm/zfs" category="Systems &amp; live Linux" kind="fork" created="2018-09-29T09:23:27Z" upstream="cryptocurrent/zfs" upstream-url="https://github.com/cryptocurrent/zfs" language="C">
+      <description>ZFS on Linux - the official OpenZFS implementation for Linux.</description>
+    </repository>
+    <repository name="autopsy" url="https://github.com/eXcomm/autopsy" category="Network study &amp; forensics" kind="fork" created="2015-09-19T14:49:11Z" upstream="sleuthkit/autopsy" upstream-url="https://github.com/sleuthkit/autopsy" language="Java">
+      <description>Autopsy® is a digital forensics platform and graphical interface to The Sleuth Kit® and other digital forensics tools. It can be used by law enforcement, military, and corporate examiners to investigate what happened on a computer. You can even use it to recover photos from your camera's memory card. Installers can be found at: http://www.sf.net/projects/autopsy/files/autopsy</description>
+    </repository>
+    <repository name="FlameGraph" url="https://github.com/eXcomm/FlameGraph" category="Network study &amp; forensics" kind="fork" created="2015-09-11T21:19:21Z" upstream="brendangregg/FlameGraph" upstream-url="https://github.com/brendangregg/FlameGraph" forked-from-gone="studio666/FlameGraph" language="HTML">
+      <description>stack trace visualizer</description>
+    </repository>
+    <repository name="IMSI-catcher" url="https://github.com/eXcomm/IMSI-catcher" category="Network study &amp; forensics" kind="fork" created="2018-11-17T03:39:23Z" upstream="Oros42/IMSI-catcher" upstream-url="https://github.com/Oros42/IMSI-catcher" language="Python">
+      <description>This program show you IMSI numbers of cellphones around you.</description>
+    </repository>
+    <repository name="passivedns" url="https://github.com/eXcomm/passivedns" category="Network study &amp; forensics" kind="fork" created="2015-09-19T14:27:58Z" upstream="gamelinux/passivedns" upstream-url="https://github.com/gamelinux/passivedns" language="C">
+      <description>A network sniffer that logs all DNS server replies for use in a passive DNS setup</description>
+    </repository>
+    <repository name="sleuthkit" url="https://github.com/eXcomm/sleuthkit" category="Network study &amp; forensics" kind="fork" created="2015-09-19T14:28:53Z" upstream="sleuthkit/sleuthkit" upstream-url="https://github.com/sleuthkit/sleuthkit" language="C">
+      <description>The Sleuth Kit® (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. The library can be incorporated into larger digital forensics tools and the command line tools can be directly used to find evidence.</description>
+    </repository>
+    <repository name="Snoopy" url="https://github.com/eXcomm/Snoopy" category="Network study &amp; forensics" kind="fork" created="2016-04-15T21:47:28Z" upstream="sensepost/Snoopy" upstream-url="https://github.com/sensepost/Snoopy" language="Python">
+      <description>Snoopy: A distributed tracking and data interception framework</description>
+    </repository>
+    <repository name="treetracert" url="https://github.com/eXcomm/treetracert" category="Network study &amp; forensics" kind="fork" created="2015-08-25T20:32:26Z" upstream="cjdelisle/treetracert" upstream-url="https://github.com/cjdelisle/treetracert" upstream-archived="true" language="JavaScript">
+      <description>A tool for building graphical depictions of traceroutes from many source locations to a single destination.</description>
+    </repository>
+    <repository name="wifite" url="https://github.com/eXcomm/wifite" category="Network study &amp; forensics" kind="fork" created="2016-08-31T04:09:48Z" upstream="derv82/wifite" upstream-url="https://github.com/derv82/wifite" language="Python" />
+    <repository name="artatus" url="https://github.com/eXcomm/artatus" category="Web &amp; developer tools" kind="original" created="2015-07-03T06:57:15Z" language="PHP">
+      <description>A (classic) PHP library for packing (virtual) 3D things into a compressed space.</description>
+    </repository>
+    <repository name="developer.github.com" url="https://github.com/eXcomm/developer.github.com" category="Web &amp; developer tools" kind="fork" created="2015-09-20T07:01:00Z" upstream="github/developer.github.com" upstream-url="https://github.com/github/developer.github.com" upstream-archived="true" forked-from-gone="studio666/developer.github.com" language="Ruby">
+      <description>GitHub Developer site</description>
+    </repository>
+    <repository name="django-contrib-comments" url="https://github.com/eXcomm/django-contrib-comments" category="Web &amp; developer tools" kind="fork" created="2015-09-20T00:01:13Z" upstream="prey/django-contrib-comments" upstream-url="https://github.com/prey/django-contrib-comments" language="Python" />
+    <repository name="firebase-tools" url="https://github.com/eXcomm/firebase-tools" category="Web &amp; developer tools" kind="fork" created="2016-04-13T06:04:07Z" upstream="firebase/firebase-tools" upstream-url="https://github.com/firebase/firebase-tools" language="JavaScript">
+      <description>The Firebase Command Line Tools</description>
+    </repository>
+    <repository name="gomysql" url="https://github.com/eXcomm/gomysql" category="Web &amp; developer tools" kind="fork" created="2015-09-20T00:00:57Z" upstream="prey/gomysql" upstream-url="https://github.com/prey/gomysql" language="Go">
+      <description>Go-MySQL-Driver is a lightweight and fast MySQL-Driver for Go's (golang) database/sql package</description>
+    </repository>
+    <repository name="libsrc" url="https://github.com/eXcomm/libsrc" category="Web &amp; developer tools" kind="fork" created="2015-07-03T06:28:24Z" upstream="jitsi/libsrc" upstream-url="https://github.com/jitsi/libsrc" upstream-archived="true">
+      <description>Source code snapshots for all external dependencies and libraries used by Jitsi.</description>
+    </repository>
+    <repository name="octopus" url="https://github.com/eXcomm/octopus" category="Web &amp; developer tools" kind="fork" created="2015-09-20T00:01:04Z" upstream="prey/octopus" upstream-url="https://github.com/prey/octopus" language="Ruby">
+      <description>Database Sharding for ActiveRecord</description>
+    </repository>
+    <repository name="pecl-caching-apc" url="https://github.com/eXcomm/pecl-caching-apc" category="Web &amp; developer tools" kind="fork" created="2015-08-24T01:27:28Z" upstream="phpsource/pecl-caching-apc" upstream-url="https://github.com/phpsource/pecl-caching-apc" language="PHP">
+      <description>Alternative PHP Cache</description>
+    </repository>
+    <repository name="tips" url="https://github.com/eXcomm/tips" category="Web &amp; developer tools" kind="fork" created="2017-08-26T21:01:15Z" upstream="git-tips/tips" upstream-url="https://github.com/git-tips/tips" forked-from-gone="codewhorehouse/tips" language="JavaScript">
+      <description>Most commonly used git tips and tricks.</description>
+    </repository>
+    <repository name="viewmaster" url="https://github.com/eXcomm/viewmaster" category="Web &amp; developer tools" kind="fork" created="2015-09-20T00:00:27Z" upstream="prey/viewmaster" upstream-url="https://github.com/prey/viewmaster" upstream-archived="true" language="Ruby">
+      <description>The layout version switcher for Rails.</description>
+    </repository>
+  </organization>
 </cypherpunk4096>

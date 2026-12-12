@@ -1,0 +1,150 @@
+{
+  "org": "eXcomm",
+  "status": "frozen",
+  "layout": "board",
+  "summary": "Communication tools reference: the easy X communications machine. Voice, video, chat, mail, encryption, private networks and file transfer, gathered from 2015 to 2022.",
+  "intro": "The communication tools reference of cypherpunk4096: <a href=\"https://github.com/eXcomm\">github.com/eXcomm</a>, the easy X communications machine, all its public repositories in order. Open a tab, open a shelf, and drag the tools you want into your kit.",
+  "footer": "Source: <a href=\"https://github.com/eXcomm\">github.com/eXcomm</a>. These are historical copies. For encryption and anything that faces a network, use the upstream project's current release, not the copy.",
+  "source": "https://github.com/cypherpunk4096/map",
+  "notes": [
+    "The communication tools reference of cypherpunk4096",
+    "Historical copies: for encryption and anything that faces a network, use the upstream project's current release"
+  ],
+  "default_category": "Other",
+  "categories": [
+    {
+      "name": "Voice & video calls",
+      "group": "Talk",
+      "pattern": "jitsi|^jicofo|^jidesha|^jigasi|^jiloin|^jipopro|^jirecon|^sdp-|bigbluebutton|^bbb-|voiceconf|^greenlight|^mumble|asterisk|^dahdi|^ari-|^ring-|^telephone$|sip|^turnserver|webrtc|simplertc",
+      "describe": false,
+      "repos": [
+        "docker",
+        "infrastructure",
+        "obs-studio"
+      ]
+    },
+    {
+      "name": "Chat & teams",
+      "group": "Talk",
+      "pattern": "rocket\\.chat|^zulip|hack\\.chat|^chat-|^firechat|friendlychat|bluetoothchat|^rambox|^gnu-social|^discourse|etherpad|playsms|purple-facebook|emojione|ssh-chat|unstoppable|talkcoin|3dchat",
+      "describe": false,
+      "repos": [
+        "WordPressPlugin",
+        "calleth.me",
+        "cryptopurr",
+        "iphone-sms"
+      ]
+    },
+    {
+      "name": "Realtime & notifications",
+      "group": "Talk",
+      "pattern": "socket\\.io|websocket|^notify|^growl|notification|^meteor|^tornado|^gateway$|msgpack|^quill",
+      "describe": false,
+      "repos": [
+        "todos",
+        "guide",
+        "angular-meteor",
+        "calendar",
+        "firetube"
+      ]
+    },
+    {
+      "name": "Mail",
+      "group": "Talk",
+      "pattern": "mail|^wmail|^webclient$|roundcube",
+      "describe": false,
+      "repos": [
+        "email",
+        "tutanota"
+      ]
+    },
+    {
+      "name": "Off-the-record messaging",
+      "group": "Protect",
+      "pattern": "otr|off-the-record|np1sec|mpenc|cryptoxi|crypto-emscripten",
+      "describe": false
+    },
+    {
+      "name": "Encrypted messengers",
+      "group": "Protect",
+      "pattern": "^cryptocat|tox|^subrosa|^wire-|bitmessage|^torchat|secure-chat|^mobius|elgamal-for|janus-method",
+      "describe": false
+    },
+    {
+      "name": "Private networks",
+      "group": "Protect",
+      "pattern": "^tor-|-tor-|docker-tor|^tor2|-tor$|^tori$|torstatus|onion|i2p|cjdns|meshbox|dnscrypt|^ahmia|convergence|foxtrot|^docs-1$|^packages$|^zeronet",
+      "describe": false
+    },
+    {
+      "name": "Keys, encryption & sign-in",
+      "group": "Protect",
+      "pattern": "pgp|gpg|crypt|^tomb$|password|letsencrypt|^openssl|^dropbear|bitid|bitauth|^urs$|onetimepass|auth|^php-login|identity-toolkit|^bccontrib",
+      "describe": false,
+      "repos": [
+        "github"
+      ]
+    },
+    {
+      "name": "Privacy & hardening",
+      "group": "Protect",
+      "pattern": "adblock|privacytools|usbkill|^prey|secure-a-linux|security-cheat|mozdef|^sniffly|domain-list|android-google-accounts",
+      "describe": false
+    },
+    {
+      "name": "Files, SSH & sync",
+      "group": "Move",
+      "pattern": "fireftp|firessh|chrome-connect|wormhole|^send$|megasync|autosshfs|ssh-container|torrent|jade-server|^weupnp|^alive-x$",
+      "describe": false
+    },
+    {
+      "name": "Bitcoin, wallets & exchanges",
+      "group": "Pay",
+      "pattern": "bitco|bitcoin|wallet|coin|bitpay|monero|bitsquare|bitaddress|electrum|openbazaar|openexchange|shapeshift|shifty|insight|coretools|cosign|multipaper|namecoin|nmcontrol|dyname|p2pool|mpos|mining|zerocoin|stealth|wally|dash|^zns$|satoshi|i-made-this|api-v1|payment|gratipay|paid-member|-plugin$|^wiki$|digital-downloads",
+      "describe": false,
+      "repos": [
+        "cryptonotewallet",
+        "electrum-xvg-i2p"
+      ]
+    },
+    {
+      "name": "3D & the visual interface",
+      "group": "Build",
+      "pattern": "3d|three\\.js|webgl|csscube|divsugar|visual|vpython|surround360|^transform$|xmp|phpxengine|^shmup|captcha3d|framework5|z-index|kinect",
+      "describe": false,
+      "repos": [
+        "alive"
+      ]
+    },
+    {
+      "name": "Sound, sight & learning",
+      "group": "Build",
+      "pattern": "audio|^motion|openface|^cntk$|^models$|cartographer",
+      "describe": false
+    },
+    {
+      "name": "Android & phones",
+      "group": "Build",
+      "pattern": "^android|easypermissions|xiaomi|google-services|facebook-php|presskit|weave",
+      "describe": false
+    },
+    {
+      "name": "Systems & live Linux",
+      "group": "Build",
+      "pattern": "live|^broth$|dynebolic|debian|hacker-laptop|unetbootin|^chip-sdk|rootfs|^zfs$|nouveau|mesa|^awesome$|f\\.lux|xflux|khacker|env-switcher|hostkeeper|katoolin",
+      "describe": false
+    },
+    {
+      "name": "Network study & forensics",
+      "group": "Build",
+      "pattern": "autopsy|sleuthkit|passivedns|treetracert|imsi|snoopy|wifite|flamegraph",
+      "describe": false
+    },
+    {
+      "name": "Web & developer tools",
+      "group": "Build",
+      "pattern": "php|firebase|apps-script|django|octopus|gomysql|pecl|developer\\.github|^tips$|viewmaster|^artatus|^libsrc",
+      "describe": false
+    }
+  ]
+}

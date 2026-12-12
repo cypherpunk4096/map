@@ -1,7 +1,7 @@
 {
   "title": "cypherpunk4096",
   "intro": "The organization's own map, kept inside it. 4096 is a number and a date: the next power of two, and the year LIQlocker is dated to.",
-  "llms_summary": "The map of the cypherpunk4096 GitHub organization, kept inside it and listing itself. 4096 is a number (2^12, the next power of two after cypherpunk2048) and a date (the year LIQlocker, the ownerless timelock, is dated to).",
+  "llms_summary": "The map of the cypherpunk4096 GitHub organization, kept inside it and listing itself. 4096 is a number (2^12, the next power of two after cypherpunk2048) and a date (the year LIQlocker, the ownerless timelock, is dated to). eXcomm, the second account here, is its communication tools reference.",
   "xml": "cypherpunk4096.xml",
   "xml_root": "cypherpunk4096",
   "theme": "theme.css",
@@ -9,6 +9,7 @@
   "snapshots": "snapshots",
   "out": "site",
   "orgs": [
-    "cypherpunk4096/repomapper.json"
+    "cypherpunk4096/repomapper.json",
+    "eXcomm/repomapper.json"
   ]
 }

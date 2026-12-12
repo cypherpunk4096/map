@@ -37,6 +37,10 @@ Fast read for agents: every public repository of https://github.com/cypherpunk40
 - [coinpunkwallet](https://raw.githubusercontent.com/cypherpunk4096/coinpunkwallet/HEAD/README.md): Self-hosted bitcoin wallet, installed by a script you can read
 - [pay2play](https://raw.githubusercontent.com/cypherpunk4096/pay2play/HEAD/README.md): pay2play — pay to play: a confirmed BTC payment IS the login
 
+## Communication tools reference
+
+- [eXcomm](https://raw.githubusercontent.com/cypherpunk4096/map/main/eXcomm/llms.txt): 406 tools, one line each with the upstream link. Talk: Voice & video calls; Chat & teams; Realtime & notifications; Mail. Protect: Off-the-record messaging; Encrypted messengers; Private networks; Keys, encryption & sign-in; Privacy & hardening. Move: Files, SSH & sync. Pay: Bitcoin, wallets & exchanges. Build: 3D & the visual interface; Sound, sight & learning; Android & phones; Systems & live Linux; Network study & forensics; Web & developer tools.
+
 ## Thanks
 
 To the 100,000 developers and the million man-hours that made this possible. At an assumed 100 W a workstation: 0.1 kW each, 10,000 kW (10 MW) all at once, 100,000 kWh (100 MWh) over the million hours.

@@ -1,0 +1,462 @@
+# eXcomm: communication tools reference
+
+> 406 repositories gathered from 2015 to 2022 by eXcomm, the easy X communications machine, sorted by what they do. Each link is the upstream project where it is still there, otherwise the copy.
+
+These are historical copies. For encryption and anything that faces a network, use the upstream project's current release.
+
+## Talk: Voice & video calls
+
+- [android-webrtc](https://github.com/jitsi/android-webrtc) (upstream archived)
+- [ari-examples](https://github.com/asterisk/ari-examples): ARI examples in Python and JavaScript
+- [asterisk](https://github.com/asterisk/asterisk): Mirror of the Asterisk Project repository on https://gerrit.asterisk.org
+- [bbb-install](https://github.com/bigbluebutton/bbb-install): Easy to use install script for BigBlueButton 2.0 (install/setup BigBlueButton in 15 minutes)
+- [bigbluebutton](https://github.com/bigbluebutton/bigbluebutton): Complete open source web conferencing system
+- [bigbluebutton-api-js](https://github.com/javascriptit/bigbluebutton-api-js): A very simple Javascript library that generates links to all methods in BigBlueButton's API
+- [bigbluebutton-api-php](https://github.com/bigbluebutton/bigbluebutton-api-php): BigBlueButton PHP API
+- [dahdi-linux](https://github.com/asterisk/dahdi-linux): Official mirror of git://git.asterisk.org/dahdi/linux
+- [docker](https://github.com/bigbluebutton/docker): Docker files for BigBluebutton
+- [embedded-jitsi](https://github.com/aeternity/embedded-jitsi) (upstream archived)
+- [greenlight](https://github.com/bigbluebutton/greenlight): A really simple end-user interface for your BigBlueButton server
+- [infrastructure](https://github.com/asterisk/infrastructure): Configuration for the Asterisk project Continuous Integration infrastructure (upstream archived)
+- [jain-sip](https://github.com/jitsi/jain-sip): Mirror of http://code.google.com/p/jain-sip/
+- [jicofo](https://github.com/jitsi/jicofo): JItsi COnference FOcus is a server side focus component used in Jitsi Meet conferences
+- [jidesha](https://github.com/jitsi/jidesha): A Chrome extension for Desktop Sharing in Jitsi Meet
+- [jigasi](https://github.com/jitsi/jigasi): JItsi GAteway to SIP : a server-side application that links allows regular SIP clients to join JitMeet conferences hosted by Jitsi Videobridge
+- [jiloin](https://github.com/jitsi/jiloin): Jitsi Logging Interface (upstream archived)
+- [jipopro](https://github.com/jitsi/jipopro) (upstream archived)
+- [jirecon](https://github.com/jitsi/jirecon): A Standalone recording container for Jitsi Videobridge conferences that would allow us to run a video recorder as a separat MUC participant (upstream archived)
+- [jitsi](https://github.com/jitsi/jitsi): Jitsi is an audio/video and chat communicator that supports protocols such as SIP, XMPP/Jabber, AIM/ICQ, IRC, Yahoo! and many other useful features
+- [jitsi-1](https://github.com/bankonme/jitsi): Open Source Video Calls and Chat
+- [jitsi-android](https://github.com/jitsi/jitsi-android): Jitsi for Android is an Android port of the Jitsi project: The most feature-rich communicator with support for encrypted audio/video, chat and presence over SIP and XMPP (upstream archived)
+- [jitsi-android-osgi](https://github.com/jitsi/jitsi-android-osgi)
+- [jitsi-hammer](https://github.com/jitsi/jitsi-hammer): A traffic generator for Jitsi Videobridge (upstream archived)
+- [jitsi-lgpl-dependencies](https://github.com/jitsi/jitsi-lgpl-dependencies)
+- [jitsi-meet](https://github.com/jitsi/jitsi-meet): Jitsi Videobridge meets WebRTC
+- [jitsi-meet-ios](https://github.com/kosmosby/jitsi-meet-ios): Jitsi Meet for iOS
+- [jitsi-meet-packaging](https://github.com/dardevelin/jitsi-meet-packaging): Packaging for Jitsi Meet
+- [jitsi-meet-torture](https://github.com/jitsi/jitsi-meet-torture)
+- [jitsi-networking](https://github.com/aeternity/jitsi-networking) (upstream archived)
+- [jitsi-utils](https://github.com/hpi-m1-2014/jitsi-utils): Utility scripts and tools for use with jitsi, recorded audio and video
+- [jitsi-videobridge](https://github.com/jitsi/jitsi-videobridge): Jitsi Videobridge is an XMPP server component that allows for multiuser video communication
+- [jitsi-videobridge-groovysh](https://github.com/jitsi/jitsi-videobridge-groovysh): A Groovy Shell for the Jitsi Videobridge (upstream archived)
+- [jitsi_js](https://github.com/eXcomm/jitsi_js): Javascript library that interops with the jitsi_applet
+- [jsip-api](https://github.com/hassenemarnissi/jsip-api): Java API for JAIN-SIP-1.2(JSR-32 maintenance release)
+- [libjitsi](https://github.com/jitsi/libjitsi): libjitsi is an advanced Java media library for secure real-time audio/video communication
+- [mumble](https://github.com/mumble-voip/mumble): Mumble VoIP Client/Server
+- [obs-studio](https://github.com/obsproject/obs-studio): OBS
+- [ring-client-android](https://github.com/savoirfairelinux/jami-client-android): Mirror of Gerrit Ring Android Client
+- [ring-client-gnome](https://github.com/savoirfairelinux/jami-client-gnome): Mirror of Gerrit Ring GNOME Client (upstream archived)
+- [ring-client-macosx](https://github.com/savoirfairelinux/jami-client-macos): Mirror of Gerrit Ring MacOSX Client (upstream archived)
+- [ring-daemon](https://github.com/savoirfairelinux/jami-daemon): Mirror of Gerrit Ring Core Library and Daemon
+- [ring-lrc](https://github.com/savoirfairelinux/jami-libclient): Mirror of Gerrit Ring LRC Library (upstream archived)
+- [ring-project](https://github.com/savoirfairelinux/jami-project): All-in-one Ring repository
+- [sdp-interop](https://github.com/jitsi/sdp-interop): An npm module that converts a Unified Plan SDP to Plan B and vice versa (upstream archived)
+- [sdp-simulcast](https://github.com/jitsi/sdp-simulcast): An npm module that enables the native WebRTC simulcast support in Chrome (upstream archived)
+- [SimpleRTC](https://github.com/pubnub/SimpleRTC): A simple WebRTC Video and Voice App
+- [Telephone](https://github.com/64characters/Telephone): SIP softphone for Mac
+- [turnserver](https://github.com/jitsi/turnserver): Open-source TURN server implementation (upstream archived)
+- [voiceconfmanager](https://github.com/bigbluebutton/voiceconfmanager): BigBlueButton Voice Conference Manager (upstream archived)
+- [webrtc-chat](https://github.com/pubnub/webrtc-chat): A simple webrtc chatting application
+
+## Talk: Chat & teams
+
+- [3dchat](https://github.com/eXcomm/3dchat): The foundation for a communications interface to faciliate private audio and video conversations in both 2 and 3 dimensions
+- [android-BluetoothChat](https://github.com/googlearchive/android-BluetoothChat) (upstream archived)
+- [calleth.me](https://github.com/CryptoverseCC/calleth.me): Communication platform for Ethereum community
+- [chat-example](https://github.com/socketio/chat-example)
+- [cryptopurr](https://github.com/CryptoverseCC/cryptopurr): CryptoPurr - Purrbook, Facebook For CryptoKitties
+- [discourse-openid-connect](https://github.com/CryptoverseCC/discourse-openid-connect): Log in to Discourse with Ethereum Wallet
+- [emojione](https://github.com/RocketChat/emojione): EmojiOne™ is the open emoji standard
+- [etherpad-lite](https://github.com/ether/etherpad): Etherpad: Really real-time collaborative document editing
+- [firechat](https://github.com/FirebaseExtended/firechat): Real-time Chat powered by Firebase (upstream archived)
+- [friendlychat-web](https://github.com/firebase/codelab-friendlychat-web): The source for the Firebase codelab for building a cross-platform chat app
+- [gnu-social](https://github.com/bankonme/gnu-social): GNU social is social communication software for both public and private communications
+- [hack.chat](https://github.com/AndrewBelt/hack.chat) (upstream archived)
+- [iphone-sms](https://github.com/dajulia3/iphone-sms): Ruby project for pulling the SMS convo records off of iPhone
+- [playSMS](https://github.com/playsms/playsms): playSMS is a flexible Web-based Mobile Portal System that it can be made to fit to various services such as an SMS gateway, personal messaging systems, corporate and group communication tools
+- [purple-facebook](https://github.com/dequis/purple-facebook): Facebook protocol plugin for libpurple
+- [rambox](https://github.com/ramboxapp/community-edition): Free and Open Source messaging and emailing app that combines common web applications into one (upstream archived)
+- [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat): Have your own Slack like online chat, built with Meteor
+- [Rocket.Chat.Android](https://github.com/d-test/Rocket.Chat.Android): Rocket.Chat Native Android Application
+- [Rocket.Chat.Audit](https://github.com/RocketChat/Rocket.Chat.Audit): Audits Rocket.Chat communications for compliance
+- [Rocket.Chat.Docs](https://github.com/RocketChat/docs-old) (upstream archived)
+- [Rocket.Chat.Docs.Generator](https://github.com/RocketChat/Rocket.Chat.Docs.Generator): Static pages generator for https://rocket.chat/docs (upstream archived)
+- [Rocket.Chat.Federation](https://github.com/RocketChat/Rocket.Chat.Federation): Chat servers (upstream archived)
+- [Rocket.Chat.iOS](https://github.com/RocketChat/Rocket.Chat.iOS): Rocket.Chat Native iOS Application (upstream archived)
+- [Rocket.Chat.Ops](https://github.com/RocketChat/Rocket.Chat.Ops): Integrate your apps to Rocket.Chat ! Powered by Hubot (upstream archived)
+- [ssh-chat](https://github.com/shazow/ssh-chat): Chat over SSH
+- [talkcoin-wallet](https://github.com/talkcoin/talkcoin-wallet): The first cryptocurrency with decentralized chat
+- [unstoppable-chat](https://github.com/unstoppabledomains/unstoppable-chat): Decentralized chat library with GunDB (upstream archived)
+- [WordPressPlugin](https://github.com/RocketChat/WordPressPlugin): Live chat plug-in for WordPress
+- [zulip](https://github.com/zulip/zulip): Zulip server - powerful open source group chat
+- [zulip-android](https://github.com/zulip/zulip-android-legacy): Zulip Android app (upstream archived)
+- [zulip-desktop](https://github.com/zulip/zulip-desktop-legacy): Zulip desktop app (upstream archived)
+- [zulip-ios](https://github.com/zulip/zulip-ios-legacy): Zulip iOS app (upstream archived)
+
+## Talk: Realtime & notifications
+
+- [android-CustomNotifications](https://github.com/googlearchive/android-CustomNotifications) (upstream archived)
+- [android-NotificationChannels](https://github.com/googlearchive/android-NotificationChannels) (upstream archived)
+- [android-Notifications](https://github.com/FreeDao/android-Notifications)
+- [angular-meteor](https://github.com/javascriptit/angular-meteor): Combining the simplicity and power of AngularJS and Meteor
+- [calendar](https://github.com/DemocracyOS/calendar): Calendar UI component
+- [firetube](https://github.com/eranation/firetube): A simple example of using Firebase security rules to secure a YouTube-like comment system
+- [gateway](https://github.com/darkwallet/gateway): Websockets Server Gateway for wallets
+- [growl4j](https://github.com/jitsi/growl4j): the OpenSource Java Solution for using Growl
+- [guide](https://github.com/meteor/guide): :book: Articles about Meteor best practices (upstream archived)
+- [meteor](https://github.com/RocketChat/meteor): Meteor, the JavaScript App Platform
+- [msgpack-lite](https://github.com/javascriptit/msgpack-lite): Fast Pure JavaScript MessagePack Encoder and Decoder / msgpack.org[JavaScript]
+- [notify-demo](https://github.com/eXcomm/notify-demo): Simplest broadcast written in Go
+- [quill](https://github.com/DemocracyOS/quill): A cross browser rich text editor with an API (upstream archived)
+- [socket.io](https://github.com/socketio/socket.io): Realtime application framework (Node.JS server)
+- [socket.io-compression-demo](https://github.com/socketio/socket.io-compression-demo)
+- [socket.io-p2p](https://github.com/socketio/socket.io-p2p)
+- [todos](https://github.com/meteor/todos): The example app "Todos", written following the Meteor Guide (upstream archived)
+- [tornado](https://github.com/tornadoweb/tornado): Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed
+- [Websocket-Server](https://github.com/nickolanack/Websocket-Server): A WebSocket server written in Node JS, allows a client to stream captured audio video to a server where it will be recombined into web friendly formats and served privately to the client or published elsewhere, or made into a broadcast stream for live communication
+
+## Talk: Mail
+
+- [disposable-mailbox](https://github.com/synox/disposable-mailbox): self-hosted simple disposable email system (php+js) using catch-all and imap (upstream archived)
+- [email](https://github.com/nodejs/email): MX server management for iojs.org (and eventually nodejs.org)
+- [ethmail.cc](https://github.com/CryptoverseCC/ethmail.cc): ETHMail.cc
+- [GPGMail](https://github.com/GPGTools/GPGMail): GPG plugin for Apple Mail
+- [mailinabox.email](https://github.com/mail-in-a-box/mailinabox.email): The website at mailinabox.email
+- [pecl-mail-mailparse](https://github.com/php/pecl-mail-mailparse): Email message manipulation
+- [roundcube-majordomo](https://github.com/dyne/roundcube-majordomo): Roundcube webmail server-side whitelist helper
+- [tutanota](https://github.com/tutao/tutanota): Tutanota is the end-to-end encrypted mail client that enables you to communicate securely with anyone
+- [WebClient](https://github.com/mallocnode/WebClient): Official AngularJS Web Client for ProtonMail
+- [wmail](https://github.com/Thomas101/wmail): The missing desktop client for Gmail & Google Inbox (upstream archived)
+
+## Protect: Off-the-record messaging
+
+- [crypto-emscripten](https://github.com/mnaamani/crypto-emscripten): GNU libgcrypt and (OTR) Off-the-Record Messaging compiled to javascript using Emscripten
+- [docker-weechat-otr](https://github.com/fstab/docker-weechat-otr): Run the weechat IRC client with Off-the-Record (OTR) encryption
+- [kurotr-js](https://github.com/captainkuro/kurotr-js): JavaScript OTR (Off the Record) Library
+- [mpenc_doc](https://github.com/meganz/mpenc_doc): mpENC Multi-Party Encrypted Messaging Protocol Documentation
+- [mpenc_js](https://github.com/javascriptit/mpenc_js): mpENC Multi-Party Encrypted Messaging Protocol Implementation (JavaScript)
+- [mpOTR](https://github.com/ioerror/mpOTR): mpOTR: Multi-party Off-the-Record Messaging
+- [np1sec](https://github.com/equalitie/np1sec): A library for off-the-record (deniable authenticated forward secure confidential) multiparty messaging
+- [off-the-record](https://github.com/adminion/off-the-record): Chat for the paranoid
+- [otr](https://github.com/arlolra/otr): Off-the-Record Messaging Protocol implemented in JavaScript
+- [otr-1](https://github.com/eXcomm/otr-1): Off-the-Record Messaging (.NET)
+- [otr-2](https://github.com/brahms/otr): Off the record protocol written in golang
+- [otr-anywhere](https://github.com/arlolra/otr-anywhere): Use Off-the-Record (OTR) Messaging Anywhere
+- [otr-for-facebook](https://github.com/liamja/otr-for-facebook): Encrypt Facebook chat with off-the-record messaging (upstream archived)
+- [otr4j](https://github.com/ibauersachs/otr4j): Off-the-Record messaging library for Java (upstream archived)
+- [otrcat](https://github.com/andrewclausen/otrcat): Otrcat is a general purpose tool for communicating using the Off-The-Record protocol
+- [OTRKit](https://github.com/ChatSecure/OTRKit): An Objective-C Off-the-Record library for iOS
+- [php-cryptoxi](https://github.com/eXcomm/php-cryptoxi): Safe Off The Record Chat via PHP, MySQL and jQuery
+- [pure-python-otr](https://github.com/python-otr/pure-python-otr): Off-The-Record Protocol Implementation in Python
+- [Skype-OTR](https://github.com/eXcomm/Skype-OTR): Skype off-the-record communications using the legacy Skype4COMLib
+- [yapyotr](https://github.com/ejconlon/yapyotr): yet another python binding for Off-the-Record (OTR) Messaging
+
+## Protect: Encrypted messengers
+
+- [cryptocat](https://github.com/glamrock/cryptocat): Easy to use encrypted instant messaging built on modern web technologies
+- [cryptocat-android](https://github.com/rom1v/cryptocat-android): Cryptocat for Android
+- [cryptocat-ios](https://github.com/hesaul/cryptocat-ios): Cryptocat for iOS
+- [cryptocat-meta](https://github.com/glamrock/cryptocat-meta): Storage for Cryptocat project metadata, such as websites, drafts
+- [elgamal-for-private-comm](https://github.com/phpsource/elgamal-for-private-comm): Proof of concept implementation of a private network communication protocol using ElGamal
+- [janus-method-chat](https://github.com/timschwartz/janus-method-chat): Adds 'method' message for private communication
+- [mobius](https://github.com/zhengm09/mobius): a private anonymous communication system
+- [PyBitmessage](https://github.com/Bitmessage/PyBitmessage): Reference client for Bitmessage: a P2P encrypted decentralised communication protocol:
+- [PyTox](https://github.com/GrayHatter/PyTox): Python binding for Project-Tox the skype replacement
+- [qTox](https://github.com/TokTok/qTox): Powerful Tox chat client that follows the Tox design guidelines
+- [qTox-Website](https://github.com/qTox/qTox-Website): qTox website source
+- [secure-chat](https://github.com/dhs3000/secure-chat): Secure chat (upstream archived)
+- [subrosa-client](https://github.com/bankonme/subrosa-client): Secure, end to end encrypted messaging, voice and video chats
+- [subrosa-server](https://github.com/bankonme/subrosa-server): Server for Subrosa
+- [TorChat](https://github.com/prof7bit/TorChat): Decentralized anonymous instant messenger on top of Tor Hidden Services
+- [TorChat-Android](https://github.com/prof7bit/TorChat-Android): TorChat implementation for Android
+- [Tox-Client-Standard](https://github.com/GrayHatter/Tox-Client-Standard): A standard for Tox client interoperability and security
+- [tox-dns](https://github.com/GrayHatter/tox-dns): tox dns server
+- [Tox-Sounds](https://github.com/GrayHatter/Tox-Sounds): Sounds that Tox client developers may use freely in their software
+- [toxcore](https://github.com/TokTok/c-toxcore): The future of online communications
+- [toxcrawler](https://github.com/GrayHatter/toxcrawler): A Tox DHT network crawler and stats generator
+- [toxme](https://github.com/LittleVulpix/toxme): Backend for toxme
+- [toxvpn](https://github.com/GrayHatter/toxvpn)
+- [uTox](https://github.com/uTox/uTox): µTox the lightest and fluffiest Tox client
+- [wire-desktop](https://github.com/wireapp/wire-desktop): :computer: Wire for Desktop
+- [wire-webapp](https://github.com/wireapp/wire-webapp): 👽 Wire for Web — Modern communication
+- [wire-webapp-cryptobox](https://github.com/phpsource/wire-webapp-cryptobox): High-level API with persistent storage for Proteus
+
+## Protect: Private networks
+
+- [ahmia](https://github.com/juhanurmi/ahmia): Ahmia hidden service search engine
+- [cjdns](https://github.com/bitpay/cjdns)
+- [cjdns-openwrt](https://github.com/xakep666/cjdns-openwrt)
+- [cjdnsmap](https://github.com/cjdelisle/cjdnsmap): Shows the routing table of a cjdns node as a nice map
+- [Convergence](https://github.com/namecoin/Convergence): Secure peer-to-peer DNS resolution and HTTPS authentication for Firefox, without certificate authorities, using the Namecoin blockchain
+- [dnscrypt-proxy](https://github.com/ginhom/dnscrypt-proxy): A tool for securing communications between a client and a DNS resolver
+- [dnscrypt-server-docker](https://github.com/DNSCrypt/dnscrypt-server-docker): A Docker image for a non-censoring, non-logging, DNSSEC-capable, DNSCrypt-enabled DNS resolver
+- [docker-tor](https://github.com/sekure/docker-tor): A docker'ized internal-only tor relay
+- [docs-1](https://github.com/hyperboria/docs): Documentation for cjdns and Hyperboria
+- [foxtrot](https://github.com/bitpay/foxtrot): Simple and secure routing based on Bitcoin cryptography
+- [i2p.i2p](https://github.com/bankonme/i2p.i2p): I2P is an anonymizing network, offering a simple layer that identity-sensitive applications can use to securely communicate
+- [i2pd](https://github.com/PurpleI2P/i2pd): Full C++ implementation of I2P client
+- [iOS-OnionBrowser](https://github.com/OnionBrowser/OnionBrowser): An open-source, privacy-enhancing web browser for iOS, utilizing the Tor anonymity network
+- [meshbox](https://github.com/SeattleMeshnet/meshbox): OpenWrt integration and UI for cjdns
+- [node-Tor](https://github.com/Ayms/node-Tor): Javascript implementation of the Tor (or Tor like) anonymizer project (The Onion Router)
+- [onionshare](https://github.com/cryptocurrent/onionshare): Securely and anonymously share a file of any size
+- [packages](https://github.com/openwrt/routing): OpenWrt Routing Packages
+- [python-cjdns](https://github.com/bankonme/python-cjdns): A python cjdns admin library, with Python 2 and Python 3 support
+- [tor-hidden-service-setup](https://github.com/whackashoe/tor-hidden-service-setup): Create your own TOR hidden service, and keep it secure
+- [tor-ios](https://github.com/cocoaplayground/tor-ios): Tor for iOS 9+
+- [tor-relay-bootstrap](https://github.com/bankonme/tor-relay-bootstrap): Script to bootstrap a debian server to be a set-and-forget Tor relay
+- [Tor2web](https://github.com/bankonme/Tor2web): Tor2web is an HTTP proxy software that enables access to Tor Hidden Services by mean of common web browsers
+- [Tori](https://github.com/CryptoverseCC/Tori): :globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Ethereum blockchain enabled websites
+- [TorStatus](https://github.com/hellais/TorStatus)
+- [ZeroNet](https://github.com/HelloZeroNet/ZeroNet): ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network
+
+## Protect: Keys, encryption & sign-in
+
+- [3D-Password](https://github.com/nithinputhenveettil/3D-Password): An application of 3D password crested by using WebGL and PHP
+- [apps-script-oauth2](https://github.com/googleworkspace/apps-script-oauth2): An OAuth2 library for Google Apps Script
+- [AuthService](https://github.com/CryptoverseCC/AuthService): Authentication Service
+- [bccontrib](https://github.com/jitsi/bccontrib): Skein/Threefish/Fortuna implementations for ZRTP4J used by Jitsi (upstream archived)
+- [bitauth](https://github.com/bitpay/bitauth): Authenticate with web services utilizing the same strategy as Bitcoin
+- [bitid](https://github.com/bitid/bitid): Bitcoin Authentication Open Protocol
+- [cryptoauth.io](https://github.com/CryptoverseCC/cryptoauth.io): Cryptoauth.io (a.k.a
+- [dropbear](https://github.com/mkj/dropbear): Official read-only git mirror of the Dropbear mercurial repository
+- [FinalCrypt](https://github.com/ron-from-nl/FinalCrypt): Free File Encryption - The highest protection with One-Time Pad Encryption
+- [github](https://github.com/opauth/github): GitHub authentication strategy for Opauth
+- [gpg4usb](https://github.com/bankonme/gpg4usb): gpg4usb is an easy to use portable editor to encrypt and decrypt with gnupg
+- [identity-toolkit-android](https://github.com/googlearchive/identity-toolkit-android) (upstream archived)
+- [identity-toolkit-php](https://github.com/googlesamples/identity-toolkit-php) (upstream archived)
+- [javascript-crypto-library](https://github.com/clipperz/javascript-crypto-library): The JavaScript Crypto Library provides web developers with an extensive and efficient set of cryptographic functions
+- [letsencrypt](https://github.com/bankonme/letsencrypt): This Let's Encrypt repo is an ACME client that can obtain certs and extensibly update server configurations (currently supports Apache on .deb based systems, nginx support coming soon)
+- [node-pgp-search](https://github.com/xdamman/node-pgp-search): Search for a PGP key by email address using SKS Key Servers
+- [nodegui-password-generator](https://github.com/javascriptit/nodegui-password-generator): A simple password generator
+- [onetimepass](https://github.com/GrayHatter/onetimepass): One-time password library for HMAC-based (HOTP) and time-based (TOTP) passwords
+- [openpgpjs](https://github.com/javascriptit/openpgpjs): OpenPGP implementation for JavaScript
+- [openssl](https://github.com/openssl/openssl): TLS/SSL and crypto library
+- [password-manager](https://github.com/clipperz/password-manager): Clipperz is an online vault and password manager that knows nothing about you and your data
+- [php-login-minimal](https://github.com/panique/php-login-minimal): A super-simple user authentication ("login") script in basic PHP, using the most correct password hashing implementation possible
+- [Tomb](https://github.com/dyne/tomb): the Crypto Undertaker
+- [urs](https://github.com/meling/urs): Unique Ring Signatures to sign messages anonymously
+
+## Protect: Privacy & hardening
+
+- [adblockplus](https://github.com/adblockplus/backup-adblockplus): Adblock Plus extension for Firefox and other Gecko-based browsers
+- [adblockpluscore](https://github.com/adblockplus/adblockpluscore): Shared Adblock Plus source code
+- [android-google-accounts](https://github.com/googlearchive/android-google-accounts) (upstream archived)
+- [domain-list](https://github.com/dyne/domain-list): A list of domains (including CDN hosts) belonging to ICT company silos, i.e
+- [How-To-Secure-A-Linux-Server](https://github.com/imthenachoman/How-To-Secure-A-Linux-Server): An evolving how-to guide for securing a Linux server
+- [MozDef](https://github.com/mozilla/MozDef): MozDef: The Mozilla Defense Platform (upstream archived)
+- [prey-android-client](https://github.com/prey/prey-android-client): Android client for the Prey anti-theft software
+- [prey-bash-client](https://github.com/prey/prey-bash-client): Bash client for the Prey anti-theft software (Mac, Windows, Linux) (upstream archived)
+- [prey-cookbooks](https://github.com/prey/prey-cookbooks)
+- [prey-ios-client](https://github.com/prey/prey-ios-client): iOS client for the Prey anti-theft software
+- [prey-node-client](https://github.com/prey/prey-node-client): Node.js client for the Prey anti-theft software
+- [prey-standalone-control-panel](https://github.com/stephenjudge/prey-standalone-control-panel): Simple app to trigger reports for Prey Standalone users
+- [prey-support](https://github.com/kissmetrics/km-support): KISSmetrics documentation
+- [prey.github.io](https://github.com/prey/prey.github.io)
+- [privacytools.io](https://github.com/bankonme/privacytools.io): encryption against global mass surveillance
+- [security-cheatsheets](https://github.com/Snifer/security-cheatsheets): A collection of cheatsheets for various infosec tools and topics
+- [sniffly](https://github.com/diracdeltas/sniffly): Sniffing browser history using HSTS + CSP
+- [usbkill](https://github.com/hephaest0s/usbkill): « usbkill » is an anti-forensic kill-switch that waits for a change on your USB ports and then immediately shuts down your computer
+
+## Move: Files, SSH & sync
+
+- [autosshfs](https://github.com/dyne/autosshfs): Per user SSHFS automount using user's SSH configuration
+- [chrome-connect](https://github.com/taalmahret/chrome-connect): Chrome FTP/SSH Extension based on FireFTP and FireSSH
+- [fireftp](https://github.com/mimecuvalo/fireftp): free, secure, cross-platform FTP/SFTP client for Mozilla Firefox
+- [firessh](https://github.com/bankonme/firessh): free, cross-platform SSH terminal client for Firefox and Chrome
+- [GitTorrent](https://github.com/cjb/GitTorrent): A decentralization of GitHub using BitTorrent and Bitcoin
+- [jade-server](https://github.com/bankonme/jade-server): a basic file server for jade
+- [magic-wormhole](https://github.com/sekure/magic-wormhole): get things from one computer to another, safely
+- [MEGAsync](https://github.com/cryptocurrent/MEGAsync): Easy automated syncing between your computers and your MEGA Cloud Drive
+- [node-torrent](https://github.com/fent/node-torrent): Fully featured torrent reader, writer, and hash checker for node
+- [send](https://github.com/mozilla/send): Simple, private file sharing from the makers of Firefox (upstream archived)
+- [ssh-container](https://github.com/RocketChat/ssh-container): Alpine Linux Docker Image with SSH support (upstream archived)
+- [torrent](https://github.com/max-mapper/torrent): download torrents with node from the CLI
+- [torrent-docker](https://github.com/mafintosh/torrent-docker): MAD SCIENCE realtime boot of remote docker images using bittorrent
+- [TorrenTV](https://github.com/guerrerocarlos/TorrenTV): TorrenTV node-webkit source code
+- [weupnp](https://github.com/jitsi/weupnp): A tiny UPnP (Universal Plug and Play) client library written in Java
+
+## Pay: Bitcoin, wallets & exchanges
+
+- [angular-bitcore-wallet-client](https://github.com/bitpay/angular-bitcore-wallet-client): angular module for bitcore-wallet-client
+- [api-v1-client-php](https://github.com/gatomalo/api-v1-client-php)
+- [bitaddress.org](https://github.com/pointbiz/bitaddress.org): JavaScript Client-Side Bitcoin Wallet Generator
+- [Bitcoin-Gateway-Paid-Memberships-Pro](https://github.com/cryptoapi/Bitcoin-Gateway-Paid-Memberships-Pro): Provides a Bitcoin/Altcoins Payment Gateway for Paid Memberships Pro 1.8+
+- [bitcoin-price-ticker](https://github.com/cryptocurrent/bitcoin-price-ticker): Bitcoin Price Ticker Firefox Addon with multiple price sources and configuration options
+- [BitcoinArmory](https://github.com/sekure/BitcoinArmory): Adding Namecoin support to the Armory Bitcoin client
+- [bitcoind-rpc](https://github.com/bitpay/bitcoind-rpc): A client library to connect to Bitcoin Core RPC in JavaScript
+- [bitcoind.js](https://github.com/bitpay/bitcoind.js): bitcoind linked to node.js
+- [bitcoinjs-lib](https://github.com/bitcoinjs/bitcoinjs-lib): Bitcoin-related functions implemented in pure JavaScript
+- [bitcore](https://github.com/bitpay/bitcore): A pure and powerful JavaScript Bitcoin library
+- [bitcore-channel](https://github.com/bitpay/bitcore-channel): Payment channels smart contract support for bitcore
+- [bitcore-ecies](https://github.com/bitpay/bitcore-ecies): A module for bitcore that implements the Elliptic Curve Integrated Encryption Scheme (ECIES)
+- [bitcore-message](https://github.com/bitpay/bitcore-message): Bitcoin Message Verification and Signing for Bitcore
+- [bitcore-mnemonic](https://github.com/bankonca/bitcore-mnemonic): BIP39 Mnemonics implemented for Bitcore
+- [bitcore-p2p](https://github.com/bitpay/bitcore-p2p): Interface to the bitcoin P2P network for bitcore
+- [bitcore-stealth](https://github.com/bitpay/bitcore-stealth): Stealth Addresses implemented for Bitcore
+- [bitcore-wallet](https://github.com/bitpay/bitcore-wallet): A command line interface Multisig HD Wallet, based on `bitcore-wallet-service` (upstream archived)
+- [bitcore-wallet-utils](https://github.com/matiaspando/bitcore-wallet-utils): Common Library for bitcore wallet service and client
+- [bitmonero](https://github.com/monero-project/monero): Monero: the secure, private, untraceable cryptocurrency
+- [bitpay-c-keyutils](https://github.com/bankonme/bitpay-c-keyutils): Provides required cryptographic functions to use the BitPay 2.0 API
+- [bitpay-python](https://github.com/bitpay/bitpay-python): Powerful, flexible, lightweight SDK for the BitPay Bitcoin Payment Gateway API (upstream archived)
+- [bitsquare](https://github.com/bankonme/bitsquare): The decentralized bitcoin exchange
+- [buttercoin](https://github.com/bankonme/buttercoin): Opensource Bitcoin Exchange Software
+- [cannabiscoin420](https://github.com/cannabiscoindev/cannabiscoin420): CannabisCoin X11 Wallet
+- [coinjoin.js](https://github.com/darkwallet/coinjoin.js): Javascript module with coinjoin implementation compatible with bitcoinjs-lib
+- [coinpunk](https://github.com/bitpay/coinpunk): Open source, self-hosted DIY Bitcoin wallet service
+- [coretools](https://github.com/jgarzik/coretools): Bitcoin tools for bitcore (upstream archived)
+- [cosign-old](https://github.com/bankonme/cosign-old): A secure command-line tool for advanced bitcoin transactions
+- [cryptonotewallet](https://github.com/cryptonotefoundation/cryptonotewallet)
+- [dashcoin](https://github.com/dashcoin/dashcoin): Automated anonymous cryptocurrency
+- [DyName](https://github.com/JeremyRand/DyName): VECLabs DyName: Namecoin Dynamic DNS Client
+- [easy-digital-downloads](https://github.com/wordpressPHP/easy-digital-downloads): Sell digital downloads through WordPress
+- [ecwid-plugin](https://github.com/phpsource/ecwid-plugin): plugin for connecting ecwid with bitpay.com
+- [electrum-server](https://github.com/spesmilo/electrum-server): Electrum server (upstream archived)
+- [electrum-xvg-i2p](https://github.com/vergecurrency/electrum-xvg-i2p): XVG i2P Electrum client for connecting to the VERGE i2p Electrum Server
+- [freecoin](https://github.com/Commonfare-net/macao-social-wallet): Complementary currency toolkit
+- [gratipay.com](https://github.com/gratipay/gratipay.com): Voluntary Payments and Payroll for Open Work (upstream archived)
+- [i-made-this](https://github.com/bankonca/i-made-this): Timestamp your work in the Bitcoin blockchain
+- [insight-api](https://github.com/bitpay/insight-api): A bitcoin blockchain API for web wallets
+- [LibertyCoin](https://github.com/CryptoRepairCrew/LibertyCoin): 100% Proof of Stake Cryptocurrency
+- [libzerocoin](https://github.com/bankonme/libzerocoin): Zerocoin: C++ lib for anonymous extension to bitcoin
+- [litecoin](https://github.com/litecoin-project/litecoin): Litecoin source tree
+- [multipaper](https://github.com/bitpay/multipaper): Multi-signature address (P2SH) paper wallet using bitcore
+- [namecoin](https://github.com/namecoin/namecoin-legacy): Official Namecoin tree
+- [namecoin-graphics](https://github.com/namecoin/namecoin-graphics): Collateral (designer speak for graphics, logos, etc.) for Namecoin
+- [nmcontrol](https://github.com/namecoin/nmcontrol): Namecoin Control
+- [node-bitpay-client](https://github.com/bitpay/node-bitpay-client): A Node.js module and command line client for interacting with BitPay's Cryptographically Secure API (upstream archived)
+- [node-open-mining-portal](https://github.com/dashpay/node-open-mining-portal): An extremely efficient, highly scalable, all-in-one, easy to setup cryptocurrency mining pool and portal written entirely in Node.js (upstream archived)
+- [OfflineWallet](https://github.com/visvirial/OfflineWallet): Browser (Javascript) base cryptocurrency wallet app
+- [OpenBazaar](https://github.com/eXcomm/OpenBazaar): Test Drive at http://seed.openbazaar.org:8888 (copy only)
+- [OpenBazaar-Client](https://github.com/bankonme/OpenBazaar-Client): Front-end Electron application for talking with the OpenBazaar-Server daemon
+- [openbazaar-connector](https://github.com/bankonme/openbazaar-connector): Official SDK for connecting to the openbazaar websocket
+- [OpenBazaar-Design](https://github.com/bankonme/OpenBazaar-Design): Prototype repository for design/development of new UI features and capabilities
+- [OpenBazaar-Installer](https://github.com/bankonme/OpenBazaar-Installer): Process for building the OpenBazaar executables on OSX, Linux and Windows
+- [OpenBazaar-Server](https://github.com/bankonme/OpenBazaar-Server): Server daemon for communication between client and OpenBazaar network
+- [opencart-plugin](https://github.com/phpsource/opencart-plugin): Opencart payment plugin for Bitpay.com
+- [OpenExchange](https://github.com/bankonme/OpenExchange): Open source cryptocurrency exchange
+- [oscommerce-plugin](https://github.com/phpsource/oscommerce-plugin): Plugin for connecting osCommerce with Bitpay.com
+- [p2pool](https://github.com/p2pool/p2pool): Peer-to-peer Bitcoin mining pool
+- [payment-gateway-template](https://github.com/Ecwid/payment-gateway-template): Template for new payment gateway integrations
+- [php-bitpay-client](https://github.com/phpsource/php-bitpay-client): PHP implementation for the BitPay cryptographically secure RESTful API
+- [php-mpos](https://github.com/MPOS/php-mpos): MPOS stands for Mining Portal Open Source
+- [satoshi-fire-alarm](https://github.com/javascriptit/satoshi-fire-alarm)
+- [shapeshift-lens](https://github.com/cryptocurrent/shapeshift-lens)
+- [ShapeShift-Skeleton](https://github.com/cryptocurrent/ShapeShift-Skeleton)
+- [Shifty](https://github.com/bankonmecoin/Shifty): The Shifty Button is for website owners that want to easily accept altcoins on their site
+- [stealth.js](https://github.com/bankonme/stealth.js): Javascript module with stealth implementation compatible with bitcoinjs-lib
+- [wallet-key-tool](https://github.com/sekure/wallet-key-tool): edit the contents of bitcoin wallet files (add/remove keys, import/export in different formats, move keys between different wallets)
+- [wally](https://github.com/kyledrake/wally): Bitcoin SPV wallet client
+- [wiki](https://github.com/namecoin/wiki): Namecoin Wiki "Git" - The Namecoin wiki has moved to:
+- [wpmembership-plugin](https://github.com/phpsource/wpmembership-plugin): Payment gateway plugin for WPMU Membership
+- [zencart-plugin](https://github.com/phpsource/zencart-plugin): Zencart payment plugin for Bitpay.com
+- [zns](https://github.com/cnxtech/zns): Zilliqa Naming Service
+
+## Build: 3D & the visual interface
+
+- [3D-CSS-Solar-System](https://github.com/juliangarnier/3D-CSS-Solar-System): Solar System data visualisation done in HTML/CSS and a bit of Javascript
+- [3d-image-generator](https://github.com/cranklin/3d-image-generator): 3D image generator using PHP and GD
+- [3D-PHP-Class](https://github.com/Leeios/3D-PHP-Class): j06 PISC WEB
+- [3dcarousel](https://github.com/dacorvo/3dcarousel): An all-purpose pure CSS 3D carousel
+- [3dfi-api-php](https://github.com/nViso/3dfi-api-php): nViso 3D Facial Imaging API - This repository contains the open source PHP SDK that allows you to access the nViso Developer Platform from your PHP application
+- [3dtransforms](https://github.com/desandro/3dtransforms): Introduction to CSS 3D transforms
+- [Aleph3DSuite](https://github.com/aleph3d/Aleph3DSuite): The Aleph3D Suite of 3D Web Software is written in PHP and JavaScript using MySQLi, HTML5 DHTML, CSS3, WebSockets and WebGL
+- [alive](https://github.com/dionyziz/alive): Old, slow, simple 3D rendering engine in PHP
+- [captcha3d](https://github.com/GeorgeChan/captcha3d): Generate PHP 3D captcha images
+- [csscube](https://github.com/codepo8/csscube): A 3D cube in CSS - cleaned up to be simple to read
+- [divsugar](https://github.com/kitao/divsugar): A CSS-based 3D graphics library
+- [Framework5](https://github.com/aleph3d/Framework5): Framework5 is an HTML5 (Web 2.0) Framework coded in JavaScript and PHP using WebGL, Canvas (2D and 3D), HTML5, CSS3 and WebSocket technologies
+- [KinectLinux](https://github.com/Malek44/KinectLinux): A shell script for installing and setting up Kinect for Ubuntu machines (including Raspberry Pi)
+- [libvector3d](https://github.com/eXcomm/libvector3d): 3d vector lib in PHP
+- [opensim-php-3D-virtual-world-web-front-end](https://github.com/zheliu/opensim-php-3D-virtual-world-web-front-end): php based web 3D virtual world front end for opensim
+- [pecl-multimedia-xmp](https://github.com/phpsource/pecl-multimedia-xmp): xmp module file
+- [php-Minecraft-3D-skin](https://github.com/supermamie/php-Minecraft-3D-skin): render a 3D view of a skin as a svg or png image
+- [phpxengine](https://github.com/engineworks/phpxengine): A 3D Web Engine Based on OpenGL and the Three.js Libraries
+- [Shmup](https://github.com/fabiensanglard/Shmup): 3D Shoot'em Up written with OpenGL ES 1.1/2.0 running on iOS, Android, Windows and MacOS X
+- [simple-css3-sphere-3d](https://github.com/jaydson/simple-css3-sphere-3d): Simple CSS3 3D Sphere
+- [Surround360](https://github.com/facebookarchive/Surround360): Surround360 is Facebook's open source hardware and software for capturing stereoscopic 3D 360 video for VR (upstream archived)
+- [three.js](https://github.com/javascriptit/three.js): JavaScript 3D library
+- [transform](https://github.com/meta/transform360): A equirectangular to cubemap transform for video
+- [visual](https://github.com/vpython/visual): Visual is a 3D graphics module for Python with a friendly API
+- [visual.obsolete](https://github.com/vpython/visual.obsolete): Archived history of the old CVS repository for Visual
+- [vpython.docs](https://github.com/vpython/vpython.docs): The source repository has moved to https://github.com/BruceSherwood/vpython-wx
+- [webgl-examples](https://github.com/mdn/webgl-examples): https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API (upstream archived)
+- [z-index](https://github.com/kdoh/z-index): Dead simple CSS z-index utilities
+
+## Build: Sound, sight & learning
+
+- [audiostream](https://github.com/kivy/audiostream): Audio API for streaming raw data to speakers
+- [cartographer](https://github.com/cartographer-project/cartographer): Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations
+- [CNTK](https://github.com/microsoft/CNTK): Microsoft Cognition Toolkit (CNTK) (upstream archived)
+- [models](https://github.com/tensorflow/models): Models built with TensorFlow
+- [motion-1](https://github.com/sekure/motion-1): Motion, a software motion detector
+- [motion-notify](https://github.com/amdean/motion-notify): Notification system for Linux Motion providing upload to Google Drive and email notificaiton
+- [openface](https://github.com/cmusatyalab/openface): Face recognition with Google's FaceNet deep neural network
+- [web-audio-api](https://github.com/WebAudio/web-audio-api): The Web Audio API, developed by the W3C Audio WG
+
+## Build: Android & phones
+
+- [android-BasicGestureDetect](https://github.com/googlearchive/android-BasicGestureDetect) (upstream archived)
+- [android-BasicManagedProfile](https://github.com/googlearchive/android-BasicManagedProfile) (upstream archived)
+- [android-BasicMediaDecoder](https://github.com/googlearchive/android-BasicMediaDecoder) (upstream archived)
+- [android-BasicMediaRouter](https://github.com/googlearchive/android-BasicMediaRouter) (upstream archived)
+- [android-BasicNetworking](https://github.com/googlearchive/android-BasicNetworking) (upstream archived)
+- [android-Camera2Basic](https://github.com/googlearchive/android-Camera2Basic) (upstream archived)
+- [android-DragAndDropAcrossApps](https://github.com/googlearchive/android-DragAndDropAcrossApps) (upstream archived)
+- [android-Flashlight](https://github.com/googlearchive/android-Flashlight): Deprecated - commit 380bf35a77fa18f557d5ec4f8f9af3e512f17a91 (upstream archived)
+- [android-NetworkConnect](https://github.com/googlearchive/android-NetworkConnect) (upstream archived)
+- [android-PermissionRequest](https://github.com/googlesamples/android-PermissionRequest) (upstream archived)
+- [android-RuntimePermissions](https://github.com/googlearchive/android-RuntimePermissions) (upstream archived)
+- [android-UniversalMusicPlayer](https://github.com/android/uamp): This sample shows how to implement an audio media app that works across multiple form factors and provide a consistent user experience on Android phones, tablets, Auto, Wear and Cast devices (upstream archived)
+- [android-vision](https://github.com/googlesamples/android-vision): Sample code for the Android Mobile Vision API (upstream archived)
+- [easypermissions](https://github.com/googlesamples/easypermissions): Simplify Android M system permissions (upstream archived)
+- [facebook-php-sdk-v4](https://github.com/facebookarchive/php-graph-sdk): The Facebook SDK for PHP provides a native interface to the Graph API and Facebook Login (upstream archived)
+- [google-services](https://github.com/googlesamples/google-services): A collection of quickstart samples demonstrating the Google APIs for Android and iOS (upstream archived)
+- [PressKit](https://github.com/OpenBazaar/PressKit): This repository contains information for the media about the OpenBazaar project
+- [weave-ledflasher-web](https://github.com/kleopatra999/weave-ledflasher-web): Weave LEDFlasher controller for the web
+- [Xiaomi_Kernel_OpenSource](https://github.com/MiCode/Xiaomi_Kernel_OpenSource): Xiaomi Mobile Phone Kernel OpenSource
+
+## Build: Systems & live Linux
+
+- [awesome](https://github.com/sekure/awesome): awesome window manager
+- [Broth](https://github.com/cryptocurrent/Broth): Script to cook a live-cd based on Debian and Ubuntu
+- [CHIP-SDK](https://github.com/bankonme/CHIP-SDK)
+- [CustomDebian](https://github.com/phpsource/CustomDebian): script to build your custom live Debian
+- [debian-live-with-luks](https://github.com/F-Hauri/debian-live-with-luks): Bash script for Debian live-helper installation on USB and creation of crypted 2nd *persistance* partition
+- [dynebolic](https://github.com/dyne/dynebolic-upstream): dyne:bolic is a nomadic operating system, 100% Free, based on GNU/Linux
+- [env-switcher](https://github.com/prey/env-switcher): Small OSX app that allows quick environment switch in Prey config files
+- [f.lux-indicator-applet](https://github.com/Kilian/f.lux-indicator-applet): This repository is unmaintained
+- [hacker-laptop](https://github.com/david415/hacker-laptop): Debian-live setup for hacker laptops
+- [hostkeeper](https://github.com/frdmn/hostkeeper): :computer: Vagrant box that comes with a DNS server and a web interface to manage LAN-wide /etc/hosts-modifications
+- [katoolin](https://github.com/LionSec/katoolin): Automatically install all Kali linux tools
+- [khacker](https://github.com/cjdelisle/khacker): Kernel development environment (upstream archived)
+- [live-installer-1](https://github.com/bankonme/live-installer-1): Debian Live Installer
+- [openswr-mesa](https://github.com/bssrdf/openswr-mesa)
+- [rootfs-overlay](https://github.com/headslive/rootfs-overlay): heads' rootfs overlay
+- [unetbootin](https://github.com/unetbootin/unetbootin): UNetbootin installs Linux/BSD distributions to a partition or USB drive
+- [xf86-video-nouveau](https://github.com/Plombo/xf86-video-nouveau): DDX component of the Nouveau graphics driver, a reverse-engineered FOSS driver for Nvidia GPUs
+- [xflux-gui](https://github.com/xflux-gui/fluxgui): Better lighting for Linux
+- [zfs](https://github.com/cryptocurrent/zfs): ZFS on Linux - the official OpenZFS implementation for Linux
+
+## Build: Network study & forensics
+
+- [autopsy](https://github.com/sleuthkit/autopsy): Autopsy® is a digital forensics platform and graphical interface to The Sleuth Kit® and other digital forensics tools
+- [FlameGraph](https://github.com/brendangregg/FlameGraph): stack trace visualizer
+- [IMSI-catcher](https://github.com/Oros42/IMSI-catcher): This program show you IMSI numbers of cellphones around you
+- [passivedns](https://github.com/gamelinux/passivedns): A network sniffer that logs all DNS server replies for use in a passive DNS setup
+- [sleuthkit](https://github.com/sleuthkit/sleuthkit): The Sleuth Kit® (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data
+- [Snoopy](https://github.com/sensepost/Snoopy): Snoopy: A distributed tracking and data interception framework
+- [treetracert](https://github.com/cjdelisle/treetracert): A tool for building graphical depictions of traceroutes from many source locations to a single destination (upstream archived)
+- [wifite](https://github.com/derv82/wifite)
+
+## Build: Web & developer tools
+
+- [artatus](https://github.com/eXcomm/artatus): A (classic) PHP library for packing (virtual) 3D things into a compressed space
+- [developer.github.com](https://github.com/github/developer.github.com): GitHub Developer site (upstream archived)
+- [django-contrib-comments](https://github.com/prey/django-contrib-comments)
+- [firebase-tools](https://github.com/firebase/firebase-tools): The Firebase Command Line Tools
+- [gomysql](https://github.com/prey/gomysql): Go-MySQL-Driver is a lightweight and fast MySQL-Driver for Go's (golang) database/sql package
+- [libsrc](https://github.com/jitsi/libsrc): Source code snapshots for all external dependencies and libraries used by Jitsi (upstream archived)
+- [octopus](https://github.com/prey/octopus): Database Sharding for ActiveRecord
+- [pecl-caching-apc](https://github.com/phpsource/pecl-caching-apc): Alternative PHP Cache
+- [tips](https://github.com/git-tips/tips): Most commonly used git tips and tricks
+- [viewmaster](https://github.com/prey/viewmaster): The layout version switcher for Rails (upstream archived)

@@ -1,0 +1,407 @@
+name,category,description,url,fork,upstream,note,language,created,pushed,stars
+android-webrtc,Voice & video calls,,https://github.com/eXcomm/android-webrtc,fork,jitsi/android-webrtc,upstream archived,Java,2016-03-16,2015-06-18,0
+ari-examples,Voice & video calls,ARI examples in Python and JavaScript.,https://github.com/eXcomm/ari-examples,fork,asterisk/ari-examples,,JavaScript,2016-02-11,2015-12-03,0
+asterisk,Voice & video calls,Mirror of the Asterisk Project repository on https://gerrit.asterisk.org,https://github.com/eXcomm/asterisk,fork,asterisk/asterisk,,C,2016-02-11,2016-02-10,0
+bbb-install,Voice & video calls,Easy to use install script for BigBlueButton 2.0 (install/setup BigBlueButton in 15 minutes),https://github.com/eXcomm/bbb-install,fork,bigbluebutton/bbb-install,,Shell,2018-08-30,2018-08-30,0
+bigbluebutton,Voice & video calls,Complete open source web conferencing system.,https://github.com/eXcomm/bigbluebutton,fork,bigbluebutton/bigbluebutton,,Java,2018-08-30,2018-08-30,0
+bigbluebutton-api-js,Voice & video calls,A very simple Javascript library that generates links to all methods in BigBlueButton's API,https://github.com/eXcomm/bigbluebutton-api-js,fork,javascriptit/bigbluebutton-api-js,,CoffeeScript,2018-08-30,2012-12-01,0
+bigbluebutton-api-php,Voice & video calls,BigBlueButton PHP API,https://github.com/eXcomm/bigbluebutton-api-php,fork,bigbluebutton/bigbluebutton-api-php,,PHP,2018-08-30,2018-08-12,0
+dahdi-linux,Voice & video calls,Official mirror of git://git.asterisk.org/dahdi/linux,https://github.com/eXcomm/dahdi-linux,fork,asterisk/dahdi-linux,,C,2016-02-11,2015-12-23,0
+docker,Voice & video calls,Docker files for BigBluebutton,https://github.com/eXcomm/docker,fork,bigbluebutton/docker,,Shell,2018-08-30,2018-08-10,0
+embedded-jitsi,Voice & video calls,,https://github.com/eXcomm/embedded-jitsi,fork,aeternity/embedded-jitsi,upstream archived,,2021-04-19,2020-05-11,0
+greenlight,Voice & video calls,A really simple end-user interface for your BigBlueButton server.,https://github.com/eXcomm/greenlight,fork,bigbluebutton/greenlight,,Ruby,2018-08-30,2018-08-30,0
+infrastructure,Voice & video calls,Configuration for the Asterisk project Continuous Integration infrastructure,https://github.com/eXcomm/infrastructure,fork,asterisk/infrastructure,upstream archived,Shell,2016-02-11,2016-02-08,0
+jain-sip,Voice & video calls,"Mirror of http://code.google.com/p/jain-sip/. Disclaimer: The default repository is a git-svn mirror of the project found at http://java.net/projects/jsip whose original repository is developed collaboratively by the Advanced Networking Technologies Division at the National Institute of Standards and Technology (NIST) - an agency of the United States Department of Commerce and by a community of individual and enterprise contributors. TeleStax, Inc. will perform some productization work, new features experimentation branches, etc for its TelScale jSIP product that doesn't concern the community from the main repository hence this git repository.",https://github.com/eXcomm/jain-sip,fork,jitsi/jain-sip,,Java,2015-07-03,2015-06-29,0
+jicofo,Voice & video calls,JItsi COnference FOcus is a server side focus component used in Jitsi Meet conferences.,https://github.com/eXcomm/jicofo,fork,jitsi/jicofo,,Java,2015-07-03,2015-06-19,0
+jidesha,Voice & video calls,A Chrome extension for Desktop Sharing in Jitsi Meet,https://github.com/eXcomm/jidesha,fork,jitsi/jidesha,,JavaScript,2015-07-03,2015-06-18,0
+jigasi,Voice & video calls,JItsi GAteway to SIP : a server-side application that links allows regular SIP clients to join JitMeet conferences hosted by Jitsi Videobridge.,https://github.com/eXcomm/jigasi,fork,jitsi/jigasi,,Java,2015-07-03,2015-06-19,0
+jiloin,Voice & video calls,Jitsi Logging Interface,https://github.com/eXcomm/jiloin,fork,jitsi/jiloin,upstream archived,JavaScript,2015-07-03,2015-06-24,0
+jipopro,Voice & video calls,,https://github.com/eXcomm/jipopro,fork,jitsi/jipopro,upstream archived,Java,2015-07-03,2015-06-24,0
+jirecon,Voice & video calls,A Standalone recording container for Jitsi Videobridge conferences that would allow us to run a video recorder as a separat MUC participant.,https://github.com/eXcomm/jirecon,fork,jitsi/jirecon,upstream archived,Java,2015-07-03,2015-06-28,0
+jitsi,Voice & video calls,"Jitsi is an audio/video and chat communicator that supports protocols such as SIP, XMPP/Jabber, AIM/ICQ, IRC, Yahoo! and many other useful features.",https://github.com/eXcomm/jitsi,fork,jitsi/jitsi,,Java,2015-07-03,2015-06-21,0
+jitsi-1,Voice & video calls,Open Source Video Calls and Chat,https://github.com/eXcomm/jitsi-1,fork,bankonme/jitsi,,Shell,2015-08-24,2013-03-06,0
+jitsi-android,Voice & video calls,"Jitsi for Android is an Android port of the Jitsi project: The most feature-rich communicator with support for encrypted audio/video, chat and presence over SIP and XMPP",https://github.com/eXcomm/jitsi-android,fork,jitsi/jitsi-android,upstream archived,Java,2015-07-03,2015-06-18,0
+jitsi-android-osgi,Voice & video calls,,https://github.com/eXcomm/jitsi-android-osgi,fork,jitsi/jitsi-android-osgi,,Java,2016-03-16,2016-02-02,0
+jitsi-hammer,Voice & video calls,A traffic generator for Jitsi Videobridge,https://github.com/eXcomm/jitsi-hammer,fork,jitsi/jitsi-hammer,upstream archived,Java,2015-07-03,2015-06-24,0
+jitsi-lgpl-dependencies,Voice & video calls,,https://github.com/eXcomm/jitsi-lgpl-dependencies,fork,jitsi/jitsi-lgpl-dependencies,,C,2015-07-03,2015-05-27,0
+jitsi-meet,Voice & video calls,Jitsi Videobridge meets WebRTC,https://github.com/eXcomm/jitsi-meet,fork,jitsi/jitsi-meet,,JavaScript,2015-07-03,2015-07-02,0
+jitsi-meet-ios,Voice & video calls,Jitsi Meet for iOS,https://github.com/eXcomm/jitsi-meet-ios,fork,kosmosby/jitsi-meet-ios,,,2016-03-16,2016-01-25,0
+jitsi-meet-packaging,Voice & video calls,Packaging for Jitsi Meet,https://github.com/eXcomm/jitsi-meet-packaging,fork,dardevelin/jitsi-meet-packaging,,,2015-07-03,2015-06-18,0
+jitsi-meet-torture,Voice & video calls,,https://github.com/eXcomm/jitsi-meet-torture,fork,jitsi/jitsi-meet-torture,,Java,2015-07-03,2015-06-24,0
+jitsi-networking,Voice & video calls,,https://github.com/eXcomm/jitsi-networking,fork,aeternity/jitsi-networking,upstream archived,,2021-04-19,2020-04-24,0
+jitsi-utils,Voice & video calls,"Utility scripts and tools for use with jitsi, recorded audio and video",https://github.com/eXcomm/jitsi-utils,fork,hpi-m1-2014/jitsi-utils,,JavaScript,2015-08-24,2014-09-08,0
+jitsi-videobridge,Voice & video calls,"Jitsi Videobridge is an XMPP server component that allows for multiuser video communication. Unlike the expensive dedicated hardware videobridges, Jitsi Videobridge does not mix the video channels into a composite video stream, but only relays the received video channels to all call participants. Therefore, while it does need to run on a server with good network bandwidth, CPU horsepower is not that critical for performance.",https://github.com/eXcomm/jitsi-videobridge,fork,jitsi/jitsi-videobridge,,Java,2015-07-03,2015-06-26,0
+jitsi-videobridge-groovysh,Voice & video calls,A Groovy Shell for the Jitsi Videobridge,https://github.com/eXcomm/jitsi-videobridge-groovysh,fork,jitsi/jitsi-videobridge-groovysh,upstream archived,Java,2015-07-03,2014-12-02,0
+jitsi_js,Voice & video calls,Javascript library that interops with the jitsi_applet,https://github.com/eXcomm/jitsi_js,original,,,JavaScript,2015-08-24,2011-12-30,0
+jsip-api,Voice & video calls,Java API for JAIN-SIP-1.2(JSR-32 maintenance release).,https://github.com/eXcomm/jsip-api,fork,hassenemarnissi/jsip-api,,,2015-07-03,2014-07-18,0
+libjitsi,Voice & video calls,"libjitsi is an advanced Java media library for secure real-time audio/video communication. It allows applications to capture, playback, stream, encode/decode and encrypt audio and video flows. It also allows for advanced features such as audio mixing, handling multiple streams, participation in audio and video conferences. Originally libjitsi was part of the Jitsi client source code but we decided to spin it off so that other projects can also use it. libjitsi is distributed under the terms of the LGPL.",https://github.com/eXcomm/libjitsi,fork,jitsi/libjitsi,,Java,2015-07-03,2015-06-23,0
+mumble,Voice & video calls,Mumble VoIP Client/Server,https://github.com/eXcomm/mumble,fork,mumble-voip/mumble,,C++,2016-03-16,2016-03-15,0
+obs-studio,Voice & video calls,OBS,https://github.com/eXcomm/obs-studio,fork,obsproject/obs-studio,,C,2016-09-03,2016-09-03,0
+ring-client-android,Voice & video calls,Mirror of Gerrit Ring Android Client,https://github.com/eXcomm/ring-client-android,fork,savoirfairelinux/jami-client-android,,Java,2016-02-14,2016-02-08,0
+ring-client-gnome,Voice & video calls,Mirror of Gerrit Ring GNOME Client,https://github.com/eXcomm/ring-client-gnome,fork,savoirfairelinux/jami-client-gnome,upstream archived,C++,2016-02-14,2016-02-12,0
+ring-client-macosx,Voice & video calls,Mirror of Gerrit Ring MacOSX Client,https://github.com/eXcomm/ring-client-macosx,fork,savoirfairelinux/jami-client-macos,upstream archived,Objective-C++,2016-02-14,2016-02-13,0
+ring-daemon,Voice & video calls,Mirror of Gerrit Ring Core Library and Daemon,https://github.com/eXcomm/ring-daemon,fork,savoirfairelinux/jami-daemon,,C++,2016-02-14,2016-02-13,0
+ring-lrc,Voice & video calls,Mirror of Gerrit Ring LRC Library,https://github.com/eXcomm/ring-lrc,fork,savoirfairelinux/jami-libclient,upstream archived,C++,2016-02-14,2016-02-11,0
+ring-project,Voice & video calls,All-in-one Ring repository,https://github.com/eXcomm/ring-project,fork,savoirfairelinux/jami-project,,Python,2016-04-15,2016-04-08,0
+sdp-interop,Voice & video calls,An npm module that converts a Unified Plan SDP to Plan B and vice versa.,https://github.com/eXcomm/sdp-interop,fork,jitsi/sdp-interop,upstream archived,JavaScript,2015-07-03,2015-06-18,0
+sdp-simulcast,Voice & video calls,An npm module that enables the native WebRTC simulcast support in Chrome,https://github.com/eXcomm/sdp-simulcast,fork,jitsi/sdp-simulcast,upstream archived,JavaScript,2015-07-03,2015-06-18,0
+SimpleRTC,Voice & video calls,A simple WebRTC Video and Voice App,https://github.com/eXcomm/SimpleRTC,fork,pubnub/SimpleRTC,,JavaScript,2016-09-05,2016-02-01,0
+Telephone,Voice & video calls,SIP softphone for Mac,https://github.com/eXcomm/Telephone,fork,64characters/Telephone,,Objective-C,2015-12-30,2015-12-23,0
+turnserver,Voice & video calls,Open-source TURN server implementation.,https://github.com/eXcomm/turnserver,fork,jitsi/turnserver,upstream archived,Java,2015-07-03,2015-06-18,0
+voiceconfmanager,Voice & video calls,BigBlueButton Voice Conference Manager,https://github.com/eXcomm/voiceconfmanager,fork,bigbluebutton/voiceconfmanager,upstream archived,Go,2018-08-30,2015-02-05,0
+webrtc-chat,Voice & video calls,A simple webrtc chatting application.,https://github.com/eXcomm/webrtc-chat,fork,pubnub/webrtc-chat,,JavaScript,2016-09-05,2016-03-25,0
+3dchat,Chat & teams,The foundation for a communications interface to faciliate private audio and video conversations in both 2 and 3 dimensions.,https://github.com/eXcomm/3dchat,original,,,,2015-07-03,2015-07-03,0
+android-BluetoothChat,Chat & teams,,https://github.com/eXcomm/android-BluetoothChat,fork,googlearchive/android-BluetoothChat,upstream archived,Java,2017-04-15,2017-02-09,0
+calleth.me,Chat & teams,Communication platform for Ethereum community,https://github.com/eXcomm/calleth.me,fork,CryptoverseCC/calleth.me,,,2021-04-03,2021-03-23,0
+chat-example,Chat & teams,,https://github.com/eXcomm/chat-example,fork,socketio/chat-example,,HTML,2018-12-22,2018-09-25,0
+cryptopurr,Chat & teams,"CryptoPurr - Purrbook, Facebook For CryptoKitties",https://github.com/eXcomm/cryptopurr,fork,CryptoverseCC/cryptopurr,,,2021-04-03,2018-08-03,0
+discourse-openid-connect,Chat & teams,Log in to Discourse with Ethereum Wallet,https://github.com/eXcomm/discourse-openid-connect,fork,CryptoverseCC/discourse-openid-connect,,,2021-04-03,2020-11-07,0
+emojione,Chat & teams,EmojiOne™ is the open emoji standard. #iwantemojione,https://github.com/eXcomm/emojione,fork,RocketChat/emojione,,HTML,2016-06-27,2016-03-24,0
+etherpad-lite,Chat & teams,Etherpad: Really real-time collaborative document editing,https://github.com/eXcomm/etherpad-lite,fork,ether/etherpad,,JavaScript,2015-09-18,2015-09-17,0
+firechat,Chat & teams,Real-time Chat powered by Firebase,https://github.com/eXcomm/firechat,fork,FirebaseExtended/firechat,upstream archived,JavaScript,2016-04-13,2016-02-24,0
+friendlychat-web,Chat & teams,The source for the Firebase codelab for building a cross-platform chat app,https://github.com/eXcomm/friendlychat-web,fork,firebase/codelab-friendlychat-web,,JavaScript,2018-09-29,2018-09-28,0
+gnu-social,Chat & teams,GNU social is social communication software for both public and private communications.,https://github.com/eXcomm/gnu-social,fork,bankonme/gnu-social,,PHP,2015-08-24,2015-08-15,0
+hack.chat,Chat & teams,,https://github.com/eXcomm/hack.chat,fork,AndrewBelt/hack.chat,upstream archived,JavaScript,2015-09-16,2015-08-30,0
+iphone-sms,Chat & teams,Ruby project for pulling the SMS convo records off of iPhone. Implemented using ActiveRecord,https://github.com/eXcomm/iphone-sms,fork,dajulia3/iphone-sms,,Ruby,2015-07-03,2012-09-05,0
+playSMS,Chat & teams,"playSMS is a flexible Web-based Mobile Portal System that it can be made to fit to various services such as an SMS gateway, personal messaging systems, corporate and group communication tools",https://github.com/eXcomm/playSMS,fork,playsms/playsms,,PHP,2016-03-21,2016-01-22,0
+purple-facebook,Chat & teams,Facebook protocol plugin for libpurple,https://github.com/eXcomm/purple-facebook,fork,dequis/purple-facebook,,C,2016-02-19,2016-02-15,0
+rambox,Chat & teams,Free and Open Source messaging and emailing app that combines common web applications into one.,https://github.com/eXcomm/rambox,fork,ramboxapp/community-edition,upstream archived,JavaScript,2017-03-14,2017-03-11,0
+Rocket.Chat,Chat & teams,"Have your own Slack like online chat, built with Meteor.",https://github.com/eXcomm/Rocket.Chat,fork,RocketChat/Rocket.Chat,,JavaScript,2016-06-27,2016-06-27,0
+Rocket.Chat.Android,Chat & teams,Rocket.Chat Native Android Application,https://github.com/eXcomm/Rocket.Chat.Android,fork,d-test/Rocket.Chat.Android,,Java,2016-06-27,2015-12-17,0
+Rocket.Chat.Audit,Chat & teams,Audits Rocket.Chat communications for compliance,https://github.com/eXcomm/Rocket.Chat.Audit,fork,RocketChat/Rocket.Chat.Audit,,Python,2018-01-29,2017-01-26,0
+Rocket.Chat.Docs,Chat & teams,,https://github.com/eXcomm/Rocket.Chat.Docs,fork,RocketChat/docs-old,upstream archived,Ruby,2016-07-05,2016-07-01,0
+Rocket.Chat.Docs.Generator,Chat & teams,Static pages generator for https://rocket.chat/docs,https://github.com/eXcomm/Rocket.Chat.Docs.Generator,fork,RocketChat/Rocket.Chat.Docs.Generator,upstream archived,CSS,2016-06-27,2016-06-27,0
+Rocket.Chat.Federation,Chat & teams,Chat servers. United.,https://github.com/eXcomm/Rocket.Chat.Federation,fork,RocketChat/Rocket.Chat.Federation,upstream archived,JavaScript,2016-06-27,2016-01-30,0
+Rocket.Chat.iOS,Chat & teams,Rocket.Chat Native iOS Application,https://github.com/eXcomm/Rocket.Chat.iOS,fork,RocketChat/Rocket.Chat.iOS,upstream archived,Swift,2016-06-27,2015-12-31,0
+Rocket.Chat.Ops,Chat & teams,Integrate your apps to Rocket.Chat ! Powered by Hubot.,https://github.com/eXcomm/Rocket.Chat.Ops,fork,RocketChat/Rocket.Chat.Ops,upstream archived,JavaScript,2016-06-27,2015-12-12,0
+ssh-chat,Chat & teams,Chat over SSH.,https://github.com/eXcomm/ssh-chat,fork,shazow/ssh-chat,,Go,2017-06-10,2017-06-04,0
+talkcoin-wallet,Chat & teams,The first cryptocurrency with decentralized chat,https://github.com/eXcomm/talkcoin-wallet,fork,talkcoin/talkcoin-wallet,,C++,2015-08-24,2014-11-08,0
+unstoppable-chat,Chat & teams,Decentralized chat library with GunDB,https://github.com/eXcomm/unstoppable-chat,fork,unstoppabledomains/unstoppable-chat,upstream archived,,2021-04-02,2020-07-22,0
+WordPressPlugin,Chat & teams,Live chat plug-in for WordPress,https://github.com/eXcomm/WordPressPlugin,fork,RocketChat/WordPressPlugin,,PHP,2016-06-27,2016-05-31,0
+zulip,Chat & teams,Zulip server - powerful open source group chat,https://github.com/eXcomm/zulip,fork,zulip/zulip,,Python,2015-10-06,2015-10-06,0
+zulip-android,Chat & teams,Zulip Android app,https://github.com/eXcomm/zulip-android,fork,zulip/zulip-android-legacy,upstream archived,Java,2015-10-06,2015-10-05,0
+zulip-desktop,Chat & teams,Zulip desktop app,https://github.com/eXcomm/zulip-desktop,fork,zulip/zulip-desktop-legacy,upstream archived,C++,2015-10-06,2015-09-28,0
+zulip-ios,Chat & teams,Zulip iOS app,https://github.com/eXcomm/zulip-ios,fork,zulip/zulip-ios-legacy,upstream archived,Objective-C,2015-10-06,2015-10-05,0
+android-CustomNotifications,Realtime & notifications,,https://github.com/eXcomm/android-CustomNotifications,fork,googlearchive/android-CustomNotifications,upstream archived,Java,2017-04-15,2016-12-13,0
+android-NotificationChannels,Realtime & notifications,,https://github.com/eXcomm/android-NotificationChannels,fork,googlearchive/android-NotificationChannels,upstream archived,Java,2017-04-15,2017-04-13,0
+android-Notifications,Realtime & notifications,,https://github.com/eXcomm/android-Notifications,fork,FreeDao/android-Notifications,,Java,2017-04-15,2017-03-15,0
+angular-meteor,Realtime & notifications,Combining the simplicity and power of AngularJS and Meteor,https://github.com/eXcomm/angular-meteor,fork,javascriptit/angular-meteor,,JavaScript,2016-06-27,2016-05-26,0
+calendar,Realtime & notifications,Calendar UI component,https://github.com/eXcomm/calendar,fork,DemocracyOS/calendar,,JavaScript,2015-08-24,2015-08-13,0
+firetube,Realtime & notifications,A simple example of using Firebase security rules to secure a YouTube-like comment system.,https://github.com/eXcomm/firetube,fork,eranation/firetube,,HTML,2016-04-13,2014-10-06,0
+gateway,Realtime & notifications,Websockets Server Gateway for wallets,https://github.com/eXcomm/gateway,fork,darkwallet/gateway,,Python,2015-08-24,2015-01-22,0
+growl4j,Realtime & notifications,the OpenSource Java Solution for using Growl,https://github.com/eXcomm/growl4j,fork,jitsi/growl4j,,Objective-C,2015-07-03,2015-06-18,0
+guide,Realtime & notifications,:book: Articles about Meteor best practices,https://github.com/eXcomm/guide,fork,meteor/guide,upstream archived,HTML,2016-07-05,2016-07-04,0
+meteor,Realtime & notifications,"Meteor, the JavaScript App Platform",https://github.com/eXcomm/meteor,fork,RocketChat/meteor,,JavaScript,2016-06-27,2016-02-13,0
+msgpack-lite,Realtime & notifications,Fast Pure JavaScript MessagePack Encoder and Decoder / msgpack.org[JavaScript],https://github.com/eXcomm/msgpack-lite,fork,javascriptit/msgpack-lite,,,2021-04-19,2018-02-21,0
+notify-demo,Realtime & notifications,Simplest broadcast written in Go.,https://github.com/eXcomm/notify-demo,original,,,Go,2015-09-19,2015-09-03,0
+quill,Realtime & notifications,A cross browser rich text editor with an API,https://github.com/eXcomm/quill,fork,DemocracyOS/quill,upstream archived,JavaScript,2015-08-24,2015-08-14,0
+socket.io,Realtime & notifications,Realtime application framework (Node.JS server),https://github.com/eXcomm/socket.io,fork,socketio/socket.io,,JavaScript,2018-12-22,2018-12-01,0
+socket.io-compression-demo,Realtime & notifications,,https://github.com/eXcomm/socket.io-compression-demo,fork,socketio/socket.io-compression-demo,,JavaScript,2018-12-22,2015-12-15,0
+socket.io-p2p,Realtime & notifications,,https://github.com/eXcomm/socket.io-p2p,fork,socketio/socket.io-p2p,,JavaScript,2018-12-22,2018-11-15,0
+todos,Realtime & notifications,"The example app ""Todos"", written following the Meteor Guide",https://github.com/eXcomm/todos,fork,meteor/todos,upstream archived,JavaScript,2016-07-05,2016-07-04,0
+tornado,Realtime & notifications,"Tornado is a Python web framework and asynchronous networking library, originally developed at FriendFeed.",https://github.com/eXcomm/tornado,fork,tornadoweb/tornado,,Python,2015-08-24,2015-08-23,0
+Websocket-Server,Realtime & notifications,"A WebSocket server written in Node JS, allows a client to stream captured audio video to a server where it will be recombined into web friendly formats and served privately to the client or published elsewhere, or made into a broadcast stream for live communication",https://github.com/eXcomm/Websocket-Server,fork,nickolanack/Websocket-Server,,JavaScript,2015-08-24,2015-04-20,0
+disposable-mailbox,Mail,self-hosted simple disposable email system (php+js) using catch-all and imap,https://github.com/eXcomm/disposable-mailbox,fork,synox/disposable-mailbox,upstream archived,PHP,2018-01-29,2018-01-24,0
+email,Mail,MX server management for iojs.org (and eventually nodejs.org),https://github.com/eXcomm/email,fork,nodejs/email,,JavaScript,2015-07-06,2015-06-11,0
+ethmail.cc,Mail,ETHMail.cc,https://github.com/eXcomm/ethmail.cc,fork,CryptoverseCC/ethmail.cc,,,2021-04-03,2021-03-01,0
+GPGMail,Mail,GPG plugin for Apple Mail,https://github.com/eXcomm/GPGMail,fork,GPGTools/GPGMail,,Objective-C,2015-09-18,2015-09-17,0
+mailinabox.email,Mail,The website at mailinabox.email.,https://github.com/eXcomm/mailinabox.email,fork,mail-in-a-box/mailinabox.email,,HTML,2015-09-18,2015-09-08,0
+pecl-mail-mailparse,Mail,Email message manipulation,https://github.com/eXcomm/pecl-mail-mailparse,fork,php/pecl-mail-mailparse,,C,2015-08-24,2015-08-11,0
+roundcube-majordomo,Mail,Roundcube webmail server-side whitelist helper,https://github.com/eXcomm/roundcube-majordomo,fork,dyne/roundcube-majordomo,,Shell,2015-12-04,2014-11-24,0
+tutanota,Mail,Tutanota is the end-to-end encrypted mail client that enables you to communicate securely with anyone.,https://github.com/eXcomm/tutanota,fork,tutao/tutanota,,JavaScript,2015-07-05,2015-07-03,0
+WebClient,Mail,Official AngularJS Web Client for ProtonMail,https://github.com/eXcomm/WebClient,fork,mallocnode/WebClient,,JavaScript,2015-08-17,2015-08-14,0
+wmail,Mail,The missing desktop client for Gmail & Google Inbox,https://github.com/eXcomm/wmail,fork,Thomas101/wmail,upstream archived,JavaScript,2016-11-14,2016-11-12,0
+crypto-emscripten,Off-the-record messaging,GNU libgcrypt and (OTR) Off-the-Record Messaging compiled to javascript using Emscripten,https://github.com/eXcomm/crypto-emscripten,fork,mnaamani/crypto-emscripten,,HTML,2015-07-03,2014-10-27,0
+docker-weechat-otr,Off-the-record messaging,Run the weechat IRC client with Off-the-Record (OTR) encryption.,https://github.com/eXcomm/docker-weechat-otr,fork,fstab/docker-weechat-otr,,,2015-07-03,2015-04-04,0
+kurotr-js,Off-the-record messaging,JavaScript OTR (Off the Record) Library,https://github.com/eXcomm/kurotr-js,fork,captainkuro/kurotr-js,,JavaScript,2015-07-03,2012-12-05,0
+mpenc_doc,Off-the-record messaging,mpENC Multi-Party Encrypted Messaging Protocol Documentation,https://github.com/eXcomm/mpenc_doc,fork,meganz/mpenc_doc,,Python,2017-11-27,2016-01-20,0
+mpenc_js,Off-the-record messaging,mpENC Multi-Party Encrypted Messaging Protocol Implementation (JavaScript),https://github.com/eXcomm/mpenc_js,fork,javascriptit/mpenc_js,,JavaScript,2017-11-27,2016-01-19,0
+mpOTR,Off-the-record messaging,mpOTR: Multi-party Off-the-Record Messaging,https://github.com/eXcomm/mpOTR,fork,ioerror/mpOTR,,,2015-07-03,2013-02-15,0
+np1sec,Off-the-record messaging,A library for off-the-record (deniable authenticated forward secure confidential) multiparty messaging,https://github.com/eXcomm/np1sec,fork,equalitie/np1sec,,C++,2015-07-03,2015-06-26,0
+off-the-record,Off-the-record messaging,Chat for the paranoid..,https://github.com/eXcomm/off-the-record,fork,adminion/off-the-record,,JavaScript,2015-07-03,2014-12-17,0
+otr,Off-the-record messaging,Off-the-Record Messaging Protocol implemented in JavaScript,https://github.com/eXcomm/otr,fork,arlolra/otr,,JavaScript,2015-07-03,2015-06-17,0
+otr-1,Off-the-record messaging,Off-the-Record Messaging (.NET),https://github.com/eXcomm/otr-1,original,,,C#,2015-07-03,2015-05-20,0
+otr-2,Off-the-record messaging,Off the record protocol written in golang.,https://github.com/eXcomm/otr-2,fork,brahms/otr,,Go,2015-07-03,2014-11-30,0
+otr-anywhere,Off-the-record messaging,Use Off-the-Record (OTR) Messaging Anywhere.,https://github.com/eXcomm/otr-anywhere,fork,arlolra/otr-anywhere,,JavaScript,2015-07-03,2014-06-14,0
+otr-for-facebook,Off-the-record messaging,Encrypt Facebook chat with off-the-record messaging.,https://github.com/eXcomm/otr-for-facebook,fork,liamja/otr-for-facebook,upstream archived,JavaScript,2015-07-03,2013-09-11,0
+otr4j,Off-the-record messaging,Off-the-Record messaging library for Java,https://github.com/eXcomm/otr4j,fork,ibauersachs/otr4j,upstream archived,Java,2015-07-03,2015-06-18,0
+otrcat,Off-the-record messaging,Otrcat is a general purpose tool for communicating using the Off-The-Record protocol.,https://github.com/eXcomm/otrcat,fork,andrewclausen/otrcat,,Go,2015-07-03,2014-09-13,0
+OTRKit,Off-the-record messaging,An Objective-C Off-the-Record library for iOS.,https://github.com/eXcomm/OTRKit,fork,ChatSecure/OTRKit,,Objective-C,2015-07-03,2015-05-19,0
+php-cryptoxi,Off-the-record messaging,"Safe Off The Record Chat via PHP, MySQL and jQuery",https://github.com/eXcomm/php-cryptoxi,original,,,PHP,2015-07-03,2013-02-13,0
+pure-python-otr,Off-the-record messaging,Off-The-Record Protocol Implementation in Python,https://github.com/eXcomm/pure-python-otr,fork,python-otr/pure-python-otr,,Python,2015-07-03,2015-06-08,0
+Skype-OTR,Off-the-record messaging,Skype off-the-record communications using the legacy Skype4COMLib,https://github.com/eXcomm/Skype-OTR,original,,,,2015-07-03,2015-04-08,0
+yapyotr,Off-the-record messaging,yet another python binding for Off-the-Record (OTR) Messaging,https://github.com/eXcomm/yapyotr,fork,ejconlon/yapyotr,,Python,2015-07-03,2009-09-24,0
+cryptocat,Encrypted messengers,Easy to use encrypted instant messaging built on modern web technologies.,https://github.com/eXcomm/cryptocat,fork,glamrock/cryptocat,,JavaScript,2016-02-19,2015-10-12,0
+cryptocat-android,Encrypted messengers,Cryptocat for Android. Easy to use encrypted instant messaging.,https://github.com/eXcomm/cryptocat-android,fork,rom1v/cryptocat-android,,Java,2016-02-19,2015-08-28,0
+cryptocat-ios,Encrypted messengers,Cryptocat for iOS. Easy to use encrypted instant messaging.,https://github.com/eXcomm/cryptocat-ios,fork,hesaul/cryptocat-ios,,Objective-C,2016-02-19,2015-12-01,0
+cryptocat-meta,Encrypted messengers,"Storage for Cryptocat project metadata, such as websites, drafts...",https://github.com/eXcomm/cryptocat-meta,fork,glamrock/cryptocat-meta,,TeX,2016-02-19,2015-10-06,0
+elgamal-for-private-comm,Encrypted messengers,Proof of concept implementation of a private network communication protocol using ElGamal,https://github.com/eXcomm/elgamal-for-private-comm,fork,phpsource/elgamal-for-private-comm,,PHP,2015-08-24,2015-03-14,0
+janus-method-chat,Encrypted messengers,Adds 'method' message for private communication.,https://github.com/eXcomm/janus-method-chat,fork,timschwartz/janus-method-chat,,JavaScript,2015-08-24,2015-07-22,0
+mobius,Encrypted messengers,a private anonymous communication system,https://github.com/eXcomm/mobius,fork,zhengm09/mobius,,Groff,2015-08-24,2014-09-29,0
+PyBitmessage,Encrypted messengers,Reference client for Bitmessage: a P2P encrypted decentralised communication protocol:,https://github.com/eXcomm/PyBitmessage,fork,Bitmessage/PyBitmessage,,Python,2016-08-07,2016-07-22,0
+PyTox,Encrypted messengers,Python binding for Project-Tox the skype replacement.,https://github.com/eXcomm/PyTox,fork,GrayHatter/PyTox,,C,2016-09-01,2015-12-29,0
+qTox,Encrypted messengers,Powerful Tox chat client that follows the Tox design guidelines.,https://github.com/eXcomm/qTox,fork,TokTok/qTox,,C++,2016-09-01,2016-08-31,0
+qTox-Website,Encrypted messengers,qTox website source,https://github.com/eXcomm/qTox-Website,fork,qTox/qTox-Website,,HTML,2016-09-01,2016-08-16,0
+secure-chat,Encrypted messengers,Secure chat. Uses public/private key encryption for communication between client (browser) and server.,https://github.com/eXcomm/secure-chat,fork,dhs3000/secure-chat,upstream archived,JavaScript,2015-08-24,2013-10-11,0
+subrosa-client,Encrypted messengers,"Secure, end to end encrypted messaging, voice and video chats.",https://github.com/eXcomm/subrosa-client,fork,bankonme/subrosa-client,,JavaScript,2015-08-24,2015-03-30,0
+subrosa-server,Encrypted messengers,Server for Subrosa,https://github.com/eXcomm/subrosa-server,fork,bankonme/subrosa-server,,JavaScript,2015-08-24,2015-05-12,0
+TorChat,Encrypted messengers,Decentralized anonymous instant messenger on top of Tor Hidden Services,https://github.com/eXcomm/TorChat,fork,prof7bit/TorChat,,Pascal,2015-08-24,2014-01-20,0
+TorChat-Android,Encrypted messengers,TorChat implementation for Android,https://github.com/eXcomm/TorChat-Android,fork,prof7bit/TorChat-Android,,Java,2016-01-18,2013-01-22,0
+Tox-Client-Standard,Encrypted messengers,A standard for Tox client interoperability and security,https://github.com/eXcomm/Tox-Client-Standard,fork,GrayHatter/Tox-Client-Standard,,,2016-09-01,2016-01-03,0
+tox-dns,Encrypted messengers,tox dns server,https://github.com/eXcomm/tox-dns,fork,GrayHatter/tox-dns,,C,2016-09-01,2015-03-29,0
+Tox-Sounds,Encrypted messengers,Sounds that Tox client developers may use freely in their software,https://github.com/eXcomm/Tox-Sounds,fork,GrayHatter/Tox-Sounds,,,2016-09-01,2016-01-08,0
+toxcore,Encrypted messengers,The future of online communications.,https://github.com/eXcomm/toxcore,fork,TokTok/c-toxcore,,C,2016-09-01,2016-09-01,0
+toxcrawler,Encrypted messengers,A Tox DHT network crawler and stats generator,https://github.com/eXcomm/toxcrawler,fork,GrayHatter/toxcrawler,,C,2016-09-01,2016-03-07,0
+toxme,Encrypted messengers,Backend for toxme,https://github.com/eXcomm/toxme,fork,LittleVulpix/toxme,,Python,2016-09-02,2016-08-29,0
+toxvpn,Encrypted messengers,,https://github.com/eXcomm/toxvpn,fork,GrayHatter/toxvpn,,C++,2016-09-01,2015-11-13,0
+uTox,Encrypted messengers,µTox the lightest and fluffiest Tox client,https://github.com/eXcomm/uTox,fork,uTox/uTox,,C,2016-09-01,2016-09-01,0
+wire-desktop,Encrypted messengers,:computer: Wire for Desktop,https://github.com/eXcomm/wire-desktop,fork,wireapp/wire-desktop,,JavaScript,2016-10-12,2016-10-11,0
+wire-webapp,Encrypted messengers,👽 Wire for Web — Modern communication. Full privacy.,https://github.com/eXcomm/wire-webapp,fork,wireapp/wire-webapp,,CoffeeScript,2016-10-12,2016-10-11,0
+wire-webapp-cryptobox,Encrypted messengers,High-level API with persistent storage for Proteus,https://github.com/eXcomm/wire-webapp-cryptobox,fork,phpsource/wire-webapp-cryptobox,,JavaScript,2016-10-12,2016-10-05,0
+ahmia,Private networks,Ahmia hidden service search engine,https://github.com/eXcomm/ahmia,fork,juhanurmi/ahmia,,HTML,2015-10-03,2015-07-31,0
+cjdns,Private networks,,https://github.com/eXcomm/cjdns,fork,bitpay/cjdns,,Assembly,2015-08-24,2014-05-23,0
+cjdns-openwrt,Private networks,,https://github.com/eXcomm/cjdns-openwrt,fork,xakep666/cjdns-openwrt,,,2015-08-25,2014-05-30,0
+cjdnsmap,Private networks,Shows the routing table of a cjdns node as a nice map,https://github.com/eXcomm/cjdnsmap,fork,cjdelisle/cjdnsmap,,Python,2015-08-25,2013-03-21,0
+Convergence,Private networks,"Secure peer-to-peer DNS resolution and HTTPS authentication for Firefox, without certificate authorities, using the Namecoin blockchain",https://github.com/eXcomm/Convergence,fork,namecoin/Convergence,,JavaScript,2015-08-25,2014-11-23,0
+dnscrypt-proxy,Private networks,A tool for securing communications between a client and a DNS resolver,https://github.com/eXcomm/dnscrypt-proxy,fork,ginhom/dnscrypt-proxy,,C,2015-09-18,2015-09-10,0
+dnscrypt-server-docker,Private networks,"A Docker image for a non-censoring, non-logging, DNSSEC-capable, DNSCrypt-enabled DNS resolver",https://github.com/eXcomm/dnscrypt-server-docker,fork,DNSCrypt/dnscrypt-server-docker,,Shell,2015-09-18,2015-09-04,0
+docker-tor,Private networks,A docker'ized internal-only tor relay.,https://github.com/eXcomm/docker-tor,fork,sekure/docker-tor,,,2019-12-06,2017-11-22,0
+docs-1,Private networks,Documentation for cjdns and Hyperboria,https://github.com/eXcomm/docs-1,fork,hyperboria/docs,,JavaScript,2015-08-24,2015-08-12,0
+foxtrot,Private networks,Simple and secure routing based on Bitcoin cryptography.,https://github.com/eXcomm/foxtrot,fork,bitpay/foxtrot,,JavaScript,2015-08-24,2014-12-17,0
+i2p.i2p,Private networks,"I2P is an anonymizing network, offering a simple layer that identity-sensitive applications can use to securely communicate. All data is wrapped with several layers of encryption, and the network is both distributed and dynamic, with no trusted parties.",https://github.com/eXcomm/i2p.i2p,fork,bankonme/i2p.i2p,,Java,2015-10-14,2015-10-14,0
+i2pd,Private networks,Full C++ implementation of I2P client,https://github.com/eXcomm/i2pd,fork,PurpleI2P/i2pd,,C++,2016-06-11,2016-06-11,0
+iOS-OnionBrowser,Private networks,"An open-source, privacy-enhancing web browser for iOS, utilizing the Tor anonymity network",https://github.com/eXcomm/iOS-OnionBrowser,fork,OnionBrowser/OnionBrowser,,Objective-C,2015-08-24,2015-03-20,0
+meshbox,Private networks,OpenWrt integration and UI for cjdns,https://github.com/eXcomm/meshbox,fork,SeattleMeshnet/meshbox,,Lua,2015-08-25,2015-03-23,0
+node-Tor,Private networks,Javascript implementation of the Tor (or Tor like) anonymizer project (The Onion Router),https://github.com/eXcomm/node-Tor,fork,Ayms/node-Tor,,JavaScript,2015-08-24,2015-01-29,0
+onionshare,Private networks,Securely and anonymously share a file of any size,https://github.com/eXcomm/onionshare,fork,cryptocurrent/onionshare,,Python,2015-11-25,2015-11-21,0
+packages,Private networks,OpenWrt Routing Packages,https://github.com/eXcomm/packages,fork,openwrt/routing,,Shell,2015-08-25,2015-06-23,0
+python-cjdns,Private networks,"A python cjdns admin library, with Python 2 and Python 3 support",https://github.com/eXcomm/python-cjdns,fork,bankonme/python-cjdns,,Python,2015-08-24,2015-07-17,0
+tor-hidden-service-setup,Private networks,"Create your own TOR hidden service, and keep it secure. A guide on how to create a virtual machine that runs a tor hidden service website.",https://github.com/eXcomm/tor-hidden-service-setup,fork,whackashoe/tor-hidden-service-setup,,Shell,2015-08-24,2015-08-18,0
+tor-ios,Private networks,Tor for iOS 9+,https://github.com/eXcomm/tor-ios,fork,cocoaplayground/tor-ios,,Objective-C,2015-08-24,2015-08-10,0
+tor-relay-bootstrap,Private networks,Script to bootstrap a debian server to be a set-and-forget Tor relay,https://github.com/eXcomm/tor-relay-bootstrap,fork,bankonme/tor-relay-bootstrap,,Shell,2015-08-24,2015-05-13,0
+Tor2web,Private networks,Tor2web is an HTTP proxy software that enables access to Tor Hidden Services by mean of common web browsers,https://github.com/eXcomm/Tor2web,fork,bankonme/Tor2web,,Python,2015-08-24,2015-08-04,0
+Tori,Private networks,:globe_with_meridians: :electric_plug: The MetaMask browser extension enables browsing Ethereum blockchain enabled websites.,https://github.com/eXcomm/Tori,fork,CryptoverseCC/Tori,,,2021-04-03,2019-05-09,0
+TorStatus,Private networks,,https://github.com/eXcomm/TorStatus,fork,hellais/TorStatus,,JavaScript,2015-08-24,2012-07-06,0
+ZeroNet,Private networks,ZeroNet - Decentralized websites using Bitcoin crypto and BitTorrent network,https://github.com/eXcomm/ZeroNet,fork,HelloZeroNet/ZeroNet,,Python,2016-07-05,2016-06-10,0
+3D-Password,"Keys, encryption & sign-in",An application of 3D password crested by using WebGL and PHP,https://github.com/eXcomm/3D-Password,fork,nithinputhenveettil/3D-Password,,PHP,2015-07-03,2015-01-30,0
+apps-script-oauth2,"Keys, encryption & sign-in",An OAuth2 library for Google Apps Script.,https://github.com/eXcomm/apps-script-oauth2,fork,googleworkspace/apps-script-oauth2,,JavaScript,2017-04-15,2017-04-07,0
+AuthService,"Keys, encryption & sign-in",Authentication Service,https://github.com/eXcomm/AuthService,fork,CryptoverseCC/AuthService,,,2021-04-03,2020-03-03,0
+bccontrib,"Keys, encryption & sign-in",Skein/Threefish/Fortuna implementations for ZRTP4J used by Jitsi,https://github.com/eXcomm/bccontrib,fork,jitsi/bccontrib,upstream archived,Java,2015-07-03,2014-07-10,0
+bitauth,"Keys, encryption & sign-in",Authenticate with web services utilizing the same strategy as Bitcoin.,https://github.com/eXcomm/bitauth,fork,bitpay/bitauth,,JavaScript,2015-08-24,2015-02-03,0
+bitid,"Keys, encryption & sign-in",Bitcoin Authentication Open Protocol,https://github.com/eXcomm/bitid,fork,bitid/bitid,,,2016-04-12,2016-02-08,0
+cryptoauth.io,"Keys, encryption & sign-in",Cryptoauth.io (a.k.a. Cryptoverse Auth) website,https://github.com/eXcomm/cryptoauth.io,fork,CryptoverseCC/cryptoauth.io,,,2021-04-03,2021-03-05,0
+dropbear,"Keys, encryption & sign-in",Official read-only git mirror of the Dropbear mercurial repository,https://github.com/eXcomm/dropbear,fork,mkj/dropbear,,C,2015-09-10,2015-08-08,0
+FinalCrypt,"Keys, encryption & sign-in",Free File Encryption - The highest protection with One-Time Pad Encryption,https://github.com/eXcomm/FinalCrypt,fork,ron-from-nl/FinalCrypt,,Java,2019-02-19,2019-02-18,0
+github,"Keys, encryption & sign-in",GitHub authentication strategy for Opauth,https://github.com/eXcomm/github,fork,opauth/github,,PHP,2015-08-24,2015-03-26,0
+gpg4usb,"Keys, encryption & sign-in",gpg4usb is an easy to use portable editor to encrypt and decrypt with gnupg. Homepage: http://www.gpg4usb.org,https://github.com/eXcomm/gpg4usb,fork,bankonme/gpg4usb,,C++,2015-09-18,2015-03-16,0
+identity-toolkit-android,"Keys, encryption & sign-in",,https://github.com/eXcomm/identity-toolkit-android,fork,googlearchive/identity-toolkit-android,upstream archived,Java,2017-04-15,2015-12-03,0
+identity-toolkit-php,"Keys, encryption & sign-in",,https://github.com/eXcomm/identity-toolkit-php,fork,googlesamples/identity-toolkit-php,upstream archived,PHP,2017-04-15,2016-03-05,0
+javascript-crypto-library,"Keys, encryption & sign-in",The JavaScript Crypto Library provides web developers with an extensive and efficient set of cryptographic functions. The library aims to obtain maximum execution speed while preserving modularity and reusability. The library is released as open source under a BDS license.,https://github.com/eXcomm/javascript-crypto-library,fork,clipperz/javascript-crypto-library,,JavaScript,2015-08-24,2015-03-22,0
+letsencrypt,"Keys, encryption & sign-in","This Let's Encrypt repo is an ACME client that can obtain certs and extensibly update server configurations (currently supports Apache on .deb based systems, nginx support coming soon)",https://github.com/eXcomm/letsencrypt,fork,bankonme/letsencrypt,,Python,2015-12-06,2015-12-06,0
+node-pgp-search,"Keys, encryption & sign-in",Search for a PGP key by email address using SKS Key Servers,https://github.com/eXcomm/node-pgp-search,fork,xdamman/node-pgp-search,,JavaScript,2015-08-24,2015-07-06,0
+nodegui-password-generator,"Keys, encryption & sign-in",A simple password generator,https://github.com/eXcomm/nodegui-password-generator,fork,javascriptit/nodegui-password-generator,,,2019-10-05,2019-09-27,0
+onetimepass,"Keys, encryption & sign-in",One-time password library for HMAC-based (HOTP) and time-based (TOTP) passwords,https://github.com/eXcomm/onetimepass,fork,GrayHatter/onetimepass,,Python,2016-09-01,2014-04-05,0
+openpgpjs,"Keys, encryption & sign-in",OpenPGP implementation for JavaScript,https://github.com/eXcomm/openpgpjs,fork,javascriptit/openpgpjs,,JavaScript,2015-12-10,2015-12-10,0
+openssl,"Keys, encryption & sign-in",TLS/SSL and crypto library,https://github.com/eXcomm/openssl,fork,openssl/openssl,,C,2016-04-16,2016-04-15,0
+password-manager,"Keys, encryption & sign-in",Clipperz is an online vault and password manager that knows nothing about you and your data. Everything you submit is locally encrypted by your browser before being uploaded to Clipperz. The encryption key is a passphrase known only to you and Clipperz could never access your data. Clipperz is built upon open proven and trusted encryption algorithms.,https://github.com/eXcomm/password-manager,fork,clipperz/password-manager,,JavaScript,2015-08-24,2015-08-21,0
+php-login-minimal,"Keys, encryption & sign-in","A super-simple user authentication (""login"") script in basic PHP, using the most correct password hashing implementation possible. Useful for very basic projects. Comes with typical basic functions such a script needs: register, login, logout",https://github.com/eXcomm/php-login-minimal,fork,panique/php-login-minimal,,PHP,2015-08-24,2015-08-16,0
+Tomb,"Keys, encryption & sign-in",the Crypto Undertaker,https://github.com/eXcomm/Tomb,fork,dyne/tomb,,Shell,2015-12-04,2015-12-02,0
+urs,"Keys, encryption & sign-in",Unique Ring Signatures to sign messages anonymously,https://github.com/eXcomm/urs,fork,meling/urs,,Go,2016-02-07,2015-08-15,0
+adblockplus,Privacy & hardening,Adblock Plus extension for Firefox and other Gecko-based browsers,https://github.com/eXcomm/adblockplus,fork,adblockplus/backup-adblockplus,,JavaScript,2015-08-23,2015-08-13,0
+adblockpluscore,Privacy & hardening,Shared Adblock Plus source code,https://github.com/eXcomm/adblockpluscore,fork,adblockplus/adblockpluscore,,JavaScript,2015-08-23,2015-08-23,0
+android-google-accounts,Privacy & hardening,,https://github.com/eXcomm/android-google-accounts,fork,googlearchive/android-google-accounts,upstream archived,Java,2017-04-15,2015-03-24,0
+domain-list,Privacy & hardening,"A list of domains (including CDN hosts) belonging to ICT company silos, i.e. FB, GOOG, AMZN etc.",https://github.com/eXcomm/domain-list,fork,dyne/domain-list,,Shell,2015-12-04,2015-11-12,0
+How-To-Secure-A-Linux-Server,Privacy & hardening,An evolving how-to guide for securing a Linux server.,https://github.com/eXcomm/How-To-Secure-A-Linux-Server,fork,imthenachoman/How-To-Secure-A-Linux-Server,,,2019-02-16,2019-02-14,0
+MozDef,Privacy & hardening,MozDef: The Mozilla Defense Platform,https://github.com/eXcomm/MozDef,fork,mozilla/MozDef,upstream archived,JavaScript,2015-09-19,2015-09-02,0
+prey-android-client,Privacy & hardening,Android client for the Prey anti-theft software.,https://github.com/eXcomm/prey-android-client,fork,prey/prey-android-client,,Java,2015-09-19,2015-09-15,0
+prey-bash-client,Privacy & hardening,"Bash client for the Prey anti-theft software (Mac, Windows, Linux). The original.",https://github.com/eXcomm/prey-bash-client,fork,prey/prey-bash-client,upstream archived,Shell,2015-09-19,2015-07-29,0
+prey-cookbooks,Privacy & hardening,,https://github.com/eXcomm/prey-cookbooks,fork,prey/prey-cookbooks,,Ruby,2015-09-20,2015-05-13,0
+prey-ios-client,Privacy & hardening,iOS client for the Prey anti-theft software.,https://github.com/eXcomm/prey-ios-client,fork,prey/prey-ios-client,,Objective-C,2015-09-20,2015-07-16,0
+prey-node-client,Privacy & hardening,Node.js client for the Prey anti-theft software.,https://github.com/eXcomm/prey-node-client,fork,prey/prey-node-client,,JavaScript,2015-09-19,2015-09-16,0
+prey-standalone-control-panel,Privacy & hardening,Simple app to trigger reports for Prey Standalone users.,https://github.com/eXcomm/prey-standalone-control-panel,fork,stephenjudge/prey-standalone-control-panel,,Ruby,2015-09-20,2013-07-01,0
+prey-support,Privacy & hardening,KISSmetrics documentation,https://github.com/eXcomm/prey-support,fork,kissmetrics/km-support,,HTML,2015-09-20,2015-07-20,0
+prey.github.io,Privacy & hardening,,https://github.com/eXcomm/prey.github.io,fork,prey/prey.github.io,,CSS,2015-09-20,2014-10-29,0
+privacytools.io,Privacy & hardening,encryption against global mass surveillance,https://github.com/eXcomm/privacytools.io,fork,bankonme/privacytools.io,,HTML,2015-09-18,2015-09-18,0
+security-cheatsheets,Privacy & hardening,A collection of cheatsheets for various infosec tools and topics.,https://github.com/eXcomm/security-cheatsheets,fork,Snifer/security-cheatsheets,,,2015-09-05,2015-08-10,0
+sniffly,Privacy & hardening,Sniffing browser history using HSTS + CSP.,https://github.com/eXcomm/sniffly,fork,diracdeltas/sniffly,,JavaScript,2015-11-30,2015-10-27,0
+usbkill,Privacy & hardening,« usbkill » is an anti-forensic kill-switch that waits for a change on your USB ports and then immediately shuts down your computer.,https://github.com/eXcomm/usbkill,fork,hephaest0s/usbkill,,Python,2015-09-16,2015-09-04,0
+autosshfs,"Files, SSH & sync",Per user SSHFS automount using user's SSH configuration,https://github.com/eXcomm/autosshfs,fork,dyne/autosshfs,,Shell,2015-12-04,2013-05-28,0
+chrome-connect,"Files, SSH & sync",Chrome FTP/SSH Extension based on FireFTP and FireSSH,https://github.com/eXcomm/chrome-connect,fork,taalmahret/chrome-connect,,,2015-08-24,2012-04-22,0
+fireftp,"Files, SSH & sync","free, secure, cross-platform FTP/SFTP client for Mozilla Firefox",https://github.com/eXcomm/fireftp,fork,mimecuvalo/fireftp,,JavaScript,2015-08-24,2013-11-19,0
+firessh,"Files, SSH & sync","free, cross-platform SSH terminal client for Firefox and Chrome",https://github.com/eXcomm/firessh,fork,bankonme/firessh,,JavaScript,2015-08-24,2015-07-07,0
+GitTorrent,"Files, SSH & sync",A decentralization of GitHub using BitTorrent and Bitcoin,https://github.com/eXcomm/GitTorrent,fork,cjb/GitTorrent,,JavaScript,2015-08-24,2015-07-27,0
+jade-server,"Files, SSH & sync",a basic file server for jade,https://github.com/eXcomm/jade-server,fork,bankonme/jade-server,,JavaScript,2015-09-16,2014-02-17,0
+magic-wormhole,"Files, SSH & sync","get things from one computer to another, safely",https://github.com/eXcomm/magic-wormhole,fork,sekure/magic-wormhole,,Python,2017-07-31,2017-07-30,0
+MEGAsync,"Files, SSH & sync",Easy automated syncing between your computers and your MEGA Cloud Drive,https://github.com/eXcomm/MEGAsync,fork,cryptocurrent/MEGAsync,,C++,2018-01-18,2017-12-18,0
+node-torrent,"Files, SSH & sync","Fully featured torrent reader, writer, and hash checker for node.",https://github.com/eXcomm/node-torrent,fork,fent/node-torrent,,JavaScript,2015-08-24,2015-06-08,0
+send,"Files, SSH & sync","Simple, private file sharing from the makers of Firefox",https://github.com/eXcomm/send,fork,mozilla/send,upstream archived,JavaScript,2019-04-14,2019-04-13,0
+ssh-container,"Files, SSH & sync",Alpine Linux Docker Image with SSH support,https://github.com/eXcomm/ssh-container,fork,RocketChat/ssh-container,upstream archived,Shell,2016-06-27,2015-11-18,0
+torrent,"Files, SSH & sync",download torrents with node from the CLI,https://github.com/eXcomm/torrent,fork,max-mapper/torrent,,JavaScript,2015-08-24,2015-08-14,0
+torrent-docker,"Files, SSH & sync",MAD SCIENCE realtime boot of remote docker images using bittorrent,https://github.com/eXcomm/torrent-docker,fork,mafintosh/torrent-docker,,JavaScript,2015-08-24,2015-06-25,0
+TorrenTV,"Files, SSH & sync",TorrenTV node-webkit source code,https://github.com/eXcomm/TorrenTV,fork,guerrerocarlos/TorrenTV,,JavaScript,2015-08-24,2015-06-21,0
+weupnp,"Files, SSH & sync",A tiny UPnP (Universal Plug and Play) client library written in Java,https://github.com/eXcomm/weupnp,fork,jitsi/weupnp,,Java,2015-07-03,2015-06-23,0
+angular-bitcore-wallet-client,"Bitcoin, wallets & exchanges",angular module for bitcore-wallet-client,https://github.com/eXcomm/angular-bitcore-wallet-client,fork,bitpay/angular-bitcore-wallet-client,,JavaScript,2015-08-24,2015-08-11,0
+api-v1-client-php,"Bitcoin, wallets & exchanges",,https://github.com/eXcomm/api-v1-client-php,fork,gatomalo/api-v1-client-php,,PHP,2016-08-15,2016-05-26,0
+bitaddress.org,"Bitcoin, wallets & exchanges",JavaScript Client-Side Bitcoin Wallet Generator,https://github.com/eXcomm/bitaddress.org,fork,pointbiz/bitaddress.org,,HTML,2015-08-24,2015-08-23,0
+Bitcoin-Gateway-Paid-Memberships-Pro,"Bitcoin, wallets & exchanges","Provides a Bitcoin/Altcoins Payment Gateway for Paid Memberships Pro 1.8+. Direct Integration on your website, no external payment pages opens. Accept Bitcoin, Litecoin, Dogecoin, Paycoin, Reddcoin, Speedcoin, Darkcoin, Potcoin, Feathercoin, Vertcoin, Vericoin payments online. You will see the bitcoin/altcoin payment statistics in one common table on your website. No Chargebacks, Global, Secure. All in automatic mode.",https://github.com/eXcomm/Bitcoin-Gateway-Paid-Memberships-Pro,fork,cryptoapi/Bitcoin-Gateway-Paid-Memberships-Pro,,PHP,2016-08-09,2015-12-12,0
+bitcoin-price-ticker,"Bitcoin, wallets & exchanges",Bitcoin Price Ticker Firefox Addon with multiple price sources and configuration options,https://github.com/eXcomm/bitcoin-price-ticker,fork,cryptocurrent/bitcoin-price-ticker,,JavaScript,2015-12-28,2015-12-12,0
+BitcoinArmory,"Bitcoin, wallets & exchanges",Adding Namecoin support to the Armory Bitcoin client,https://github.com/eXcomm/BitcoinArmory,fork,sekure/BitcoinArmory,,C++,2015-12-07,2014-12-17,0
+bitcoind-rpc,"Bitcoin, wallets & exchanges",A client library to connect to Bitcoin Core RPC in JavaScript.,https://github.com/eXcomm/bitcoind-rpc,fork,bitpay/bitcoind-rpc,,JavaScript,2015-08-24,2015-07-27,0
+bitcoind.js,"Bitcoin, wallets & exchanges",bitcoind linked to node.js,https://github.com/eXcomm/bitcoind.js,fork,bitpay/bitcoind.js,,JavaScript,2015-08-24,2015-07-31,0
+bitcoinjs-lib,"Bitcoin, wallets & exchanges",Bitcoin-related functions implemented in pure JavaScript,https://github.com/eXcomm/bitcoinjs-lib,fork,bitcoinjs/bitcoinjs-lib,,JavaScript,2015-08-24,2015-08-23,0
+bitcore,"Bitcoin, wallets & exchanges",A pure and powerful JavaScript Bitcoin library,https://github.com/eXcomm/bitcore,fork,bitpay/bitcore,,JavaScript,2015-07-31,2015-07-31,0
+bitcore-channel,"Bitcoin, wallets & exchanges",Payment channels smart contract support for bitcore.,https://github.com/eXcomm/bitcore-channel,fork,bitpay/bitcore-channel,,JavaScript,2015-08-24,2015-08-19,0
+bitcore-ecies,"Bitcoin, wallets & exchanges",A module for bitcore that implements the Elliptic Curve Integrated Encryption Scheme (ECIES).,https://github.com/eXcomm/bitcore-ecies,fork,bitpay/bitcore-ecies,,JavaScript,2015-08-24,2015-08-19,0
+bitcore-message,"Bitcoin, wallets & exchanges",Bitcoin Message Verification and Signing for Bitcore,https://github.com/eXcomm/bitcore-message,fork,bitpay/bitcore-message,,JavaScript,2015-08-24,2015-08-19,0
+bitcore-mnemonic,"Bitcoin, wallets & exchanges",BIP39 Mnemonics implemented for Bitcore,https://github.com/eXcomm/bitcore-mnemonic,fork,bankonca/bitcore-mnemonic,,JavaScript,2016-06-12,2016-05-06,0
+bitcore-p2p,"Bitcoin, wallets & exchanges",Interface to the bitcoin P2P network for bitcore,https://github.com/eXcomm/bitcore-p2p,fork,bitpay/bitcore-p2p,,JavaScript,2015-08-24,2015-08-19,0
+bitcore-stealth,"Bitcoin, wallets & exchanges",Stealth Addresses implemented for Bitcore,https://github.com/eXcomm/bitcore-stealth,fork,bitpay/bitcore-stealth,,JavaScript,2015-08-24,2014-12-30,0
+bitcore-wallet,"Bitcoin, wallets & exchanges","A command line interface Multisig HD Wallet, based on `bitcore-wallet-service`.",https://github.com/eXcomm/bitcore-wallet,fork,bitpay/bitcore-wallet,upstream archived,JavaScript,2015-08-24,2015-05-12,0
+bitcore-wallet-utils,"Bitcoin, wallets & exchanges",Common Library for bitcore wallet service and client.,https://github.com/eXcomm/bitcore-wallet-utils,fork,matiaspando/bitcore-wallet-utils,,JavaScript,2015-08-24,2015-08-14,0
+bitmonero,"Bitcoin, wallets & exchanges","Monero: the secure, private, untraceable cryptocurrency",https://github.com/eXcomm/bitmonero,fork,monero-project/monero,,C++,2016-02-07,2016-02-06,0
+bitpay-c-keyutils,"Bitcoin, wallets & exchanges",Provides required cryptographic functions to use the BitPay 2.0 API,https://github.com/eXcomm/bitpay-c-keyutils,fork,bankonme/bitpay-c-keyutils,,C,2015-08-24,2015-07-22,0
+bitpay-python,"Bitcoin, wallets & exchanges","Powerful, flexible, lightweight SDK for the BitPay Bitcoin Payment Gateway API.",https://github.com/eXcomm/bitpay-python,fork,bitpay/bitpay-python,upstream archived,Python,2015-08-24,2015-07-01,0
+bitsquare,"Bitcoin, wallets & exchanges",The decentralized bitcoin exchange,https://github.com/eXcomm/bitsquare,fork,bankonme/bitsquare,,Java,2016-06-19,2016-05-06,0
+buttercoin,"Bitcoin, wallets & exchanges",Opensource Bitcoin Exchange Software,https://github.com/eXcomm/buttercoin,fork,bankonme/buttercoin,,CoffeeScript,2015-09-20,2014-08-14,0
+cannabiscoin420,"Bitcoin, wallets & exchanges",CannabisCoin X11 Wallet,https://github.com/eXcomm/cannabiscoin420,fork,cannabiscoindev/cannabiscoin420,,C++,2015-08-25,2015-06-19,0
+coinjoin.js,"Bitcoin, wallets & exchanges",Javascript module with coinjoin implementation compatible with bitcoinjs-lib,https://github.com/eXcomm/coinjoin.js,fork,darkwallet/coinjoin.js,,JavaScript,2015-08-24,2014-10-25,0
+coinpunk,"Bitcoin, wallets & exchanges","Open source, self-hosted DIY Bitcoin wallet service",https://github.com/eXcomm/coinpunk,fork,bitpay/coinpunk,,JavaScript,2015-08-24,2014-03-12,0
+coretools,"Bitcoin, wallets & exchanges",Bitcoin tools for bitcore,https://github.com/eXcomm/coretools,fork,jgarzik/coretools,upstream archived,JavaScript,2015-08-24,2014-01-12,0
+cosign-old,"Bitcoin, wallets & exchanges",A secure command-line tool for advanced bitcoin transactions,https://github.com/eXcomm/cosign-old,fork,bankonme/cosign-old,,JavaScript,2015-08-24,2014-02-24,0
+cryptonotewallet,"Bitcoin, wallets & exchanges",,https://github.com/eXcomm/cryptonotewallet,fork,cryptonotefoundation/cryptonotewallet,,C++,2015-09-01,2015-04-30,0
+dashcoin,"Bitcoin, wallets & exchanges",Automated anonymous cryptocurrency,https://github.com/eXcomm/dashcoin,fork,dashcoin/dashcoin,,C++,2015-07-08,2014-11-06,0
+DyName,"Bitcoin, wallets & exchanges",VECLabs DyName: Namecoin Dynamic DNS Client,https://github.com/eXcomm/DyName,fork,JeremyRand/DyName,,Python,2015-12-28,2014-09-08,0
+easy-digital-downloads,"Bitcoin, wallets & exchanges",Sell digital downloads through WordPress,https://github.com/eXcomm/easy-digital-downloads,fork,wordpressPHP/easy-digital-downloads,,PHP,2016-07-27,2016-07-26,0
+ecwid-plugin,"Bitcoin, wallets & exchanges",plugin for connecting ecwid with bitpay.com,https://github.com/eXcomm/ecwid-plugin,fork,phpsource/ecwid-plugin,,PHP,2015-08-24,2015-02-20,0
+electrum-server,"Bitcoin, wallets & exchanges",Electrum server,https://github.com/eXcomm/electrum-server,fork,spesmilo/electrum-server,upstream archived,Python,2015-07-31,2015-07-29,0
+electrum-xvg-i2p,"Bitcoin, wallets & exchanges",XVG i2P Electrum client for connecting to the VERGE i2p Electrum Server,https://github.com/eXcomm/electrum-xvg-i2p,fork,vergecurrency/electrum-xvg-i2p,,Python,2018-02-25,2017-12-24,0
+freecoin,"Bitcoin, wallets & exchanges",Complementary currency toolkit,https://github.com/eXcomm/freecoin,fork,Commonfare-net/macao-social-wallet,,Clojure,2015-08-24,2015-08-21,0
+gratipay.com,"Bitcoin, wallets & exchanges",Voluntary Payments and Payroll for Open Work,https://github.com/eXcomm/gratipay.com,fork,gratipay/gratipay.com,upstream archived,Python,2015-09-29,2015-09-28,0
+i-made-this,"Bitcoin, wallets & exchanges",Timestamp your work in the Bitcoin blockchain.,https://github.com/eXcomm/i-made-this,fork,bankonca/i-made-this,,JavaScript,2016-06-12,2016-06-07,0
+insight-api,"Bitcoin, wallets & exchanges",A bitcoin blockchain API for web wallets,https://github.com/eXcomm/insight-api,fork,bitpay/insight-api,,JavaScript,2015-08-24,2015-08-13,0
+LibertyCoin,"Bitcoin, wallets & exchanges",100% Proof of Stake Cryptocurrency,https://github.com/eXcomm/LibertyCoin,fork,CryptoRepairCrew/LibertyCoin,,C++,2015-08-27,2014-08-16,0
+libzerocoin,"Bitcoin, wallets & exchanges",Zerocoin: C++ lib for anonymous extension to bitcoin,https://github.com/eXcomm/libzerocoin,fork,bankonme/libzerocoin,,C++,2015-09-20,2014-03-01,0
+litecoin,"Bitcoin, wallets & exchanges",Litecoin source tree,https://github.com/eXcomm/litecoin,fork,litecoin-project/litecoin,,C++,2015-07-07,2015-07-04,0
+multipaper,"Bitcoin, wallets & exchanges",Multi-signature address (P2SH) paper wallet using bitcore,https://github.com/eXcomm/multipaper,fork,bitpay/multipaper,,HTML,2015-08-24,2014-03-14,0
+namecoin,"Bitcoin, wallets & exchanges",Official Namecoin tree. Note the release branch! - Official website:,https://github.com/eXcomm/namecoin,fork,namecoin/namecoin-legacy,,C++,2015-08-04,2015-06-03,0
+namecoin-graphics,"Bitcoin, wallets & exchanges","Collateral (designer speak for graphics, logos, etc.) for Namecoin.",https://github.com/eXcomm/namecoin-graphics,fork,namecoin/namecoin-graphics,,,2015-08-25,2015-02-11,0
+nmcontrol,"Bitcoin, wallets & exchanges",Namecoin Control. Pull requests for dns plugin/service please use the dns-dev branch. End users and everyone else please use the master branch.,https://github.com/eXcomm/nmcontrol,fork,namecoin/nmcontrol,,Python,2015-08-25,2015-08-23,0
+node-bitpay-client,"Bitcoin, wallets & exchanges",A Node.js module and command line client for interacting with BitPay's Cryptographically Secure API,https://github.com/eXcomm/node-bitpay-client,fork,bitpay/node-bitpay-client,upstream archived,JavaScript,2015-08-24,2015-05-11,0
+node-open-mining-portal,"Bitcoin, wallets & exchanges","An extremely efficient, highly scalable, all-in-one, easy to setup cryptocurrency mining pool and portal written entirely in Node.js.",https://github.com/eXcomm/node-open-mining-portal,fork,dashpay/node-open-mining-portal,upstream archived,JavaScript,2015-08-24,2014-06-11,0
+OfflineWallet,"Bitcoin, wallets & exchanges",Browser (Javascript) base cryptocurrency wallet app,https://github.com/eXcomm/OfflineWallet,fork,visvirial/OfflineWallet,,JavaScript,2015-08-28,2015-03-08,0
+OpenBazaar,"Bitcoin, wallets & exchanges",Test Drive at http://seed.openbazaar.org:8888,https://github.com/eXcomm/OpenBazaar,fork,,,Python,2015-08-24,2014-06-01,0
+OpenBazaar-Client,"Bitcoin, wallets & exchanges",Front-end Electron application for talking with the OpenBazaar-Server daemon,https://github.com/eXcomm/OpenBazaar-Client,fork,bankonme/OpenBazaar-Client,,HTML,2015-08-24,2015-08-23,0
+openbazaar-connector,"Bitcoin, wallets & exchanges",Official SDK for connecting to the openbazaar websocket.,https://github.com/eXcomm/openbazaar-connector,fork,bankonme/openbazaar-connector,,JavaScript,2015-08-24,2015-04-30,0
+OpenBazaar-Design,"Bitcoin, wallets & exchanges",Prototype repository for design/development of new UI features and capabilities,https://github.com/eXcomm/OpenBazaar-Design,fork,bankonme/OpenBazaar-Design,,JavaScript,2015-08-24,2015-08-17,0
+OpenBazaar-Installer,"Bitcoin, wallets & exchanges","Process for building the OpenBazaar executables on OSX, Linux and Windows",https://github.com/eXcomm/OpenBazaar-Installer,fork,bankonme/OpenBazaar-Installer,,,2015-08-24,2015-08-15,0
+OpenBazaar-Server,"Bitcoin, wallets & exchanges",Server daemon for communication between client and OpenBazaar network,https://github.com/eXcomm/OpenBazaar-Server,fork,bankonme/OpenBazaar-Server,,Python,2015-08-24,2015-08-22,0
+opencart-plugin,"Bitcoin, wallets & exchanges",Opencart payment plugin for Bitpay.com,https://github.com/eXcomm/opencart-plugin,fork,phpsource/opencart-plugin,,PHP,2015-08-24,2015-07-02,0
+OpenExchange,"Bitcoin, wallets & exchanges",Open source cryptocurrency exchange,https://github.com/eXcomm/OpenExchange,fork,bankonme/OpenExchange,,Python,2015-11-24,2014-12-27,0
+oscommerce-plugin,"Bitcoin, wallets & exchanges",Plugin for connecting osCommerce with Bitpay.com,https://github.com/eXcomm/oscommerce-plugin,fork,phpsource/oscommerce-plugin,,PHP,2015-08-24,2015-04-20,0
+p2pool,"Bitcoin, wallets & exchanges",Peer-to-peer Bitcoin mining pool,https://github.com/eXcomm/p2pool,fork,p2pool/p2pool,,Python,2015-09-20,2015-09-12,0
+payment-gateway-template,"Bitcoin, wallets & exchanges",Template for new payment gateway integrations,https://github.com/eXcomm/payment-gateway-template,fork,Ecwid/payment-gateway-template,,,2022-01-17,2018-12-04,0
+php-bitpay-client,"Bitcoin, wallets & exchanges",PHP implementation for the BitPay cryptographically secure RESTful API,https://github.com/eXcomm/php-bitpay-client,fork,phpsource/php-bitpay-client,,PHP,2015-08-24,2015-07-31,0
+php-mpos,"Bitcoin, wallets & exchanges",MPOS stands for Mining Portal Open Source. A unified mining interface for various Scrypt and SHA256d Crypto-currencies!,https://github.com/eXcomm/php-mpos,fork,MPOS/php-mpos,,PHP,2016-04-14,2016-03-11,0
+satoshi-fire-alarm,"Bitcoin, wallets & exchanges",,https://github.com/eXcomm/satoshi-fire-alarm,fork,javascriptit/satoshi-fire-alarm,,JavaScript,2016-06-12,2016-06-07,0
+shapeshift-lens,"Bitcoin, wallets & exchanges",,https://github.com/eXcomm/shapeshift-lens,fork,cryptocurrent/shapeshift-lens,,JavaScript,2015-11-30,2015-04-16,0
+ShapeShift-Skeleton,"Bitcoin, wallets & exchanges",,https://github.com/eXcomm/ShapeShift-Skeleton,fork,cryptocurrent/ShapeShift-Skeleton,,JavaScript,2015-11-30,2015-11-27,0
+Shifty,"Bitcoin, wallets & exchanges",The Shifty Button is for website owners that want to easily accept altcoins on their site.,https://github.com/eXcomm/Shifty,fork,bankonmecoin/Shifty,,JavaScript,2015-10-10,2014-12-11,0
+stealth.js,"Bitcoin, wallets & exchanges",Javascript module with stealth implementation compatible with bitcoinjs-lib,https://github.com/eXcomm/stealth.js,fork,bankonme/stealth.js,,JavaScript,2015-08-24,2014-10-26,0
+wallet-key-tool,"Bitcoin, wallets & exchanges","edit the contents of bitcoin wallet files (add/remove keys, import/export in different formats, move keys between different wallets)",https://github.com/eXcomm/wallet-key-tool,fork,sekure/wallet-key-tool,,Xtend,2016-11-08,2015-09-30,0
+wally,"Bitcoin, wallets & exchanges",Bitcoin SPV wallet client,https://github.com/eXcomm/wally,fork,kyledrake/wally,,JavaScript,2015-08-24,2014-01-23,0
+wiki,"Bitcoin, wallets & exchanges","Namecoin Wiki ""Git"" - The Namecoin wiki has moved to:",https://github.com/eXcomm/wiki,fork,namecoin/wiki,,,2015-08-25,2015-04-11,0
+wpmembership-plugin,"Bitcoin, wallets & exchanges",Payment gateway plugin for WPMU Membership,https://github.com/eXcomm/wpmembership-plugin,fork,phpsource/wpmembership-plugin,,PHP,2015-08-24,2015-08-12,0
+zencart-plugin,"Bitcoin, wallets & exchanges",Zencart payment plugin for Bitpay.com,https://github.com/eXcomm/zencart-plugin,fork,phpsource/zencart-plugin,,PHP,2015-08-24,2015-05-10,0
+zns,"Bitcoin, wallets & exchanges",Zilliqa Naming Service,https://github.com/eXcomm/zns,fork,cnxtech/zns,,,2021-04-02,2021-03-24,0
+3D-CSS-Solar-System,3D & the visual interface,Solar System data visualisation done in HTML/CSS and a bit of Javascript.,https://github.com/eXcomm/3D-CSS-Solar-System,fork,juliangarnier/3D-CSS-Solar-System,,CSS,2015-08-24,2013-03-01,0
+3d-image-generator,3D & the visual interface,3D image generator using PHP and GD.,https://github.com/eXcomm/3d-image-generator,fork,cranklin/3d-image-generator,,PHP,2015-07-03,2012-10-23,0
+3D-PHP-Class,3D & the visual interface,j06 PISC WEB,https://github.com/eXcomm/3D-PHP-Class,fork,Leeios/3D-PHP-Class,,PHP,2015-07-03,2014-06-20,0
+3dcarousel,3D & the visual interface,An all-purpose pure CSS 3D carousel.,https://github.com/eXcomm/3dcarousel,fork,dacorvo/3dcarousel,,JavaScript,2015-08-24,2013-04-09,0
+3dfi-api-php,3D & the visual interface,nViso 3D Facial Imaging API - This repository contains the open source PHP SDK that allows you to access the nViso Developer Platform from your PHP application.,https://github.com/eXcomm/3dfi-api-php,fork,nViso/3dfi-api-php,,PHP,2015-07-03,2012-12-29,0
+3dtransforms,3D & the visual interface,Introduction to CSS 3D transforms,https://github.com/eXcomm/3dtransforms,fork,desandro/3dtransforms,,HTML,2015-08-24,2015-07-22,0
+Aleph3DSuite,3D & the visual interface,"The Aleph3D Suite of 3D Web Software is written in PHP and JavaScript using MySQLi, HTML5 DHTML, CSS3, WebSockets and WebGL",https://github.com/eXcomm/Aleph3DSuite,fork,aleph3d/Aleph3DSuite,,JavaScript,2015-07-03,2014-03-02,0
+alive,3D & the visual interface,"Old, slow, simple 3D rendering engine in PHP",https://github.com/eXcomm/alive,fork,dionyziz/alive,,PHP,2015-07-03,2012-11-17,0
+captcha3d,3D & the visual interface,Generate PHP 3D captcha images,https://github.com/eXcomm/captcha3d,fork,GeorgeChan/captcha3d,,PHP,2015-07-03,2014-03-30,0
+csscube,3D & the visual interface,A 3D cube in CSS - cleaned up to be simple to read,https://github.com/eXcomm/csscube,fork,codepo8/csscube,,CSS,2015-08-24,2012-03-06,0
+divsugar,3D & the visual interface,A CSS-based 3D graphics library,https://github.com/eXcomm/divsugar,fork,kitao/divsugar,,JavaScript,2015-08-24,2014-03-08,0
+Framework5,3D & the visual interface,"Framework5 is an HTML5 (Web 2.0) Framework coded in JavaScript and PHP using WebGL, Canvas (2D and 3D), HTML5, CSS3 and WebSocket technologies.",https://github.com/eXcomm/Framework5,fork,aleph3d/Framework5,,JavaScript,2015-07-03,2014-03-10,0
+KinectLinux,3D & the visual interface,A shell script for installing and setting up Kinect for Ubuntu machines (including Raspberry Pi),https://github.com/eXcomm/KinectLinux,fork,Malek44/KinectLinux,,,2016-02-11,2015-01-01,0
+libvector3d,3D & the visual interface,3d vector lib in PHP.,https://github.com/eXcomm/libvector3d,original,,,PHP,2015-07-03,2013-12-29,0
+opensim-php-3D-virtual-world-web-front-end,3D & the visual interface,php based web 3D virtual world front end for opensim,https://github.com/eXcomm/opensim-php-3D-virtual-world-web-front-end,fork,zheliu/opensim-php-3D-virtual-world-web-front-end,,,2015-07-03,2012-07-05,0
+pecl-multimedia-xmp,3D & the visual interface,xmp module file,https://github.com/eXcomm/pecl-multimedia-xmp,fork,phpsource/pecl-multimedia-xmp,,C,2015-08-24,2014-09-12,0
+php-Minecraft-3D-skin,3D & the visual interface,render a 3D view of a skin as a svg or png image,https://github.com/eXcomm/php-Minecraft-3D-skin,fork,supermamie/php-Minecraft-3D-skin,,PHP,2015-07-03,2014-09-09,0
+phpxengine,3D & the visual interface,A 3D Web Engine Based on OpenGL and the Three.js Libraries,https://github.com/eXcomm/phpxengine,fork,engineworks/phpxengine,,,2015-07-03,2014-01-19,0
+Shmup,3D & the visual interface,"3D Shoot'em Up written with OpenGL ES 1.1/2.0 running on iOS, Android, Windows and MacOS X.",https://github.com/eXcomm/Shmup,fork,fabiensanglard/Shmup,,C,2015-07-03,2013-10-31,0
+simple-css3-sphere-3d,3D & the visual interface,Simple CSS3 3D Sphere,https://github.com/eXcomm/simple-css3-sphere-3d,fork,jaydson/simple-css3-sphere-3d,,CSS,2015-08-24,2012-03-09,0
+Surround360,3D & the visual interface,"Surround360 is Facebook's open source hardware and software for capturing stereoscopic 3D 360 video for VR. The repo contains hardware designs, as well as software for camera control and rendering.",https://github.com/eXcomm/Surround360,fork,facebookarchive/Surround360,upstream archived,C++,2016-07-27,2016-07-27,0
+three.js,3D & the visual interface,JavaScript 3D library.,https://github.com/eXcomm/three.js,fork,javascriptit/three.js,,JavaScript,2016-02-11,2016-02-11,0
+transform,3D & the visual interface,A equirectangular to cubemap transform for video,https://github.com/eXcomm/transform,fork,meta/transform360,,C,2016-01-22,2016-01-19,0
+visual,3D & the visual interface,Visual is a 3D graphics module for Python with a friendly API. The source repository has moved to https://github.com/BruceSherwood/vpython-wx. Also see,https://github.com/eXcomm/visual,fork,vpython/visual,,Python,2015-08-23,2012-08-07,0
+visual.obsolete,3D & the visual interface,Archived history of the old CVS repository for Visual. The source repository has moved to https://github.com/BruceSherwood/vpython-wx. Also see,https://github.com/eXcomm/visual.obsolete,fork,vpython/visual.obsolete,,Python,2015-08-23,2011-12-23,0
+vpython.docs,3D & the visual interface,The source repository has moved to https://github.com/BruceSherwood/vpython-wx. Also see,https://github.com/eXcomm/vpython.docs,fork,vpython/vpython.docs,,HTML,2015-08-23,2012-04-23,0
+webgl-examples,3D & the visual interface,https://developer.mozilla.org/en-US/docs/Web/API/WebGL_API,https://github.com/eXcomm/webgl-examples,fork,mdn/webgl-examples,upstream archived,JavaScript,2016-04-29,2015-12-13,0
+z-index,3D & the visual interface,Dead simple CSS z-index utilities.,https://github.com/eXcomm/z-index,fork,kdoh/z-index,,CSS,2015-08-24,2015-07-11,0
+audiostream,"Sound, sight & learning",Audio API for streaming raw data to speakers,https://github.com/eXcomm/audiostream,fork,kivy/audiostream,,Python,2018-02-04,2017-12-26,0
+cartographer,"Sound, sight & learning",Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations.,https://github.com/eXcomm/cartographer,fork,cartographer-project/cartographer,,C++,2016-10-06,2016-10-05,0
+CNTK,"Sound, sight & learning",Microsoft Cognition Toolkit (CNTK),https://github.com/eXcomm/CNTK,fork,microsoft/CNTK,upstream archived,C++,2016-10-27,2016-10-27,0
+models,"Sound, sight & learning",Models built with TensorFlow,https://github.com/eXcomm/models,fork,tensorflow/models,,Python,2016-09-24,2016-09-23,0
+motion-1,"Sound, sight & learning","Motion, a software motion detector",https://github.com/eXcomm/motion-1,fork,sekure/motion-1,,C,2016-09-07,2016-09-05,0
+motion-notify,"Sound, sight & learning",Notification system for Linux Motion providing upload to Google Drive and email notificaiton,https://github.com/eXcomm/motion-notify,fork,amdean/motion-notify,,Python,2015-12-06,2015-11-13,0
+openface,"Sound, sight & learning",Face recognition with Google's FaceNet deep neural network.,https://github.com/eXcomm/openface,fork,cmusatyalab/openface,,Lua,2015-10-27,2015-10-26,1
+web-audio-api,"Sound, sight & learning","The Web Audio API, developed by the W3C Audio WG",https://github.com/eXcomm/web-audio-api,fork,WebAudio/web-audio-api,,HTML,2016-09-06,2016-09-02,0
+android-BasicGestureDetect,Android & phones,,https://github.com/eXcomm/android-BasicGestureDetect,fork,googlearchive/android-BasicGestureDetect,upstream archived,Java,2017-04-15,2016-12-13,0
+android-BasicManagedProfile,Android & phones,,https://github.com/eXcomm/android-BasicManagedProfile,fork,googlearchive/android-BasicManagedProfile,upstream archived,Java,2017-04-15,2016-12-13,0
+android-BasicMediaDecoder,Android & phones,,https://github.com/eXcomm/android-BasicMediaDecoder,fork,googlearchive/android-BasicMediaDecoder,upstream archived,Java,2017-04-15,2016-12-13,0
+android-BasicMediaRouter,Android & phones,,https://github.com/eXcomm/android-BasicMediaRouter,fork,googlearchive/android-BasicMediaRouter,upstream archived,Java,2017-04-15,2016-12-13,0
+android-BasicNetworking,Android & phones,,https://github.com/eXcomm/android-BasicNetworking,fork,googlearchive/android-BasicNetworking,upstream archived,Java,2017-04-15,2016-12-13,0
+android-Camera2Basic,Android & phones,,https://github.com/eXcomm/android-Camera2Basic,fork,googlearchive/android-Camera2Basic,upstream archived,Java,2017-04-15,2017-04-07,0
+android-DragAndDropAcrossApps,Android & phones,,https://github.com/eXcomm/android-DragAndDropAcrossApps,fork,googlearchive/android-DragAndDropAcrossApps,upstream archived,Java,2017-04-15,2017-02-09,0
+android-Flashlight,Android & phones,Deprecated - commit 380bf35a77fa18f557d5ec4f8f9af3e512f17a91,https://github.com/eXcomm/android-Flashlight,fork,googlearchive/android-Flashlight,upstream archived,Java,2017-04-15,2017-02-09,0
+android-NetworkConnect,Android & phones,,https://github.com/eXcomm/android-NetworkConnect,fork,googlearchive/android-NetworkConnect,upstream archived,Java,2017-04-15,2017-02-09,0
+android-PermissionRequest,Android & phones,,https://github.com/eXcomm/android-PermissionRequest,fork,googlesamples/android-PermissionRequest,upstream archived,Java,2017-04-15,2017-02-09,0
+android-RuntimePermissions,Android & phones,,https://github.com/eXcomm/android-RuntimePermissions,fork,googlearchive/android-RuntimePermissions,upstream archived,Java,2017-04-15,2017-03-21,0
+android-UniversalMusicPlayer,Android & phones,"This sample shows how to implement an audio media app that works across multiple form factors and provide a consistent user experience on Android phones, tablets, Auto, Wear and Cast devices",https://github.com/eXcomm/android-UniversalMusicPlayer,fork,android/uamp,upstream archived,Java,2017-04-15,2017-04-11,0
+android-vision,Android & phones,Sample code for the Android Mobile Vision API.,https://github.com/eXcomm/android-vision,fork,googlesamples/android-vision,upstream archived,Java,2017-04-15,2017-02-16,0
+easypermissions,Android & phones,Simplify Android M system permissions,https://github.com/eXcomm/easypermissions,fork,googlesamples/easypermissions,upstream archived,Java,2017-04-15,2017-04-11,0
+facebook-php-sdk-v4,Android & phones,The Facebook SDK for PHP provides a native interface to the Graph API and Facebook Login. https://developers.facebook.com/docs/php,https://github.com/eXcomm/facebook-php-sdk-v4,fork,facebookarchive/php-graph-sdk,upstream archived,PHP,2016-02-26,2016-02-25,0
+google-services,Android & phones,A collection of quickstart samples demonstrating the Google APIs for Android and iOS,https://github.com/eXcomm/google-services,fork,googlesamples/google-services,upstream archived,Java,2017-04-15,2017-04-11,0
+PressKit,Android & phones,This repository contains information for the media about the OpenBazaar project.,https://github.com/eXcomm/PressKit,fork,OpenBazaar/PressKit,,,2015-08-24,2014-11-22,0
+weave-ledflasher-web,Android & phones,Weave LEDFlasher controller for the web,https://github.com/eXcomm/weave-ledflasher-web,fork,kleopatra999/weave-ledflasher-web,,JavaScript,2017-04-15,2015-11-16,0
+Xiaomi_Kernel_OpenSource,Android & phones,Xiaomi Mobile Phone Kernel OpenSource,https://github.com/eXcomm/Xiaomi_Kernel_OpenSource,fork,MiCode/Xiaomi_Kernel_OpenSource,,,2019-02-24,2019-02-22,0
+awesome,Systems & live Linux,awesome window manager,https://github.com/eXcomm/awesome,fork,sekure/awesome,,Lua,2017-03-28,2017-03-27,0
+Broth,Systems & live Linux,Script to cook a live-cd based on Debian and Ubuntu,https://github.com/eXcomm/Broth,fork,cryptocurrent/Broth,,Shell,2016-03-20,2011-06-05,0
+CHIP-SDK,Systems & live Linux,,https://github.com/eXcomm/CHIP-SDK,fork,bankonme/CHIP-SDK,,Ruby,2015-08-17,2015-08-03,0
+CustomDebian,Systems & live Linux,script to build your custom live Debian,https://github.com/eXcomm/CustomDebian,fork,phpsource/CustomDebian,,Shell,2015-08-24,2015-05-01,0
+debian-live-with-luks,Systems & live Linux,Bash script for Debian live-helper installation on USB and creation of crypted 2nd *persistance* partition,https://github.com/eXcomm/debian-live-with-luks,fork,F-Hauri/debian-live-with-luks,,Shell,2015-08-24,2014-04-02,0
+dynebolic,Systems & live Linux,"dyne:bolic is a nomadic operating system, 100% Free, based on GNU/Linux",https://github.com/eXcomm/dynebolic,fork,dyne/dynebolic-upstream,,Shell,2016-03-20,2011-10-10,0
+env-switcher,Systems & live Linux,Small OSX app that allows quick environment switch in Prey config files.,https://github.com/eXcomm/env-switcher,fork,prey/env-switcher,,Objective-C,2015-09-20,2014-10-21,0
+f.lux-indicator-applet,Systems & live Linux,This repository is unmaintained. Visit:,https://github.com/eXcomm/f.lux-indicator-applet,fork,Kilian/f.lux-indicator-applet,,Python,2016-07-27,2016-04-18,0
+hacker-laptop,Systems & live Linux,Debian-live setup for hacker laptops,https://github.com/eXcomm/hacker-laptop,fork,david415/hacker-laptop,,Shell,2015-08-24,2014-10-31,0
+hostkeeper,Systems & live Linux,:computer: Vagrant box that comes with a DNS server and a web interface to manage LAN-wide /etc/hosts-modifications,https://github.com/eXcomm/hostkeeper,fork,frdmn/hostkeeper,,JavaScript,2017-04-29,2016-01-23,0
+katoolin,Systems & live Linux,Automatically install all Kali linux tools,https://github.com/eXcomm/katoolin,fork,LionSec/katoolin,,Python,2015-09-01,2015-08-26,0
+khacker,Systems & live Linux,Kernel development environment,https://github.com/eXcomm/khacker,fork,cjdelisle/khacker,upstream archived,Shell,2015-08-25,2015-04-27,0
+live-installer-1,Systems & live Linux,Debian Live Installer,https://github.com/eXcomm/live-installer-1,fork,bankonme/live-installer-1,,HTML,2015-08-24,2012-11-26,0
+openswr-mesa,Systems & live Linux,,https://github.com/eXcomm/openswr-mesa,fork,bssrdf/openswr-mesa,,C,2015-10-21,2015-10-20,0
+rootfs-overlay,Systems & live Linux,heads' rootfs overlay,https://github.com/eXcomm/rootfs-overlay,fork,headslive/rootfs-overlay,,Shell,2018-09-23,2018-05-17,0
+unetbootin,Systems & live Linux,UNetbootin installs Linux/BSD distributions to a partition or USB drive,https://github.com/eXcomm/unetbootin,fork,unetbootin/unetbootin,,C++,2016-09-07,2016-05-21,0
+xf86-video-nouveau,Systems & live Linux,"DDX component of the Nouveau graphics driver, a reverse-engineered FOSS driver for Nvidia GPUs",https://github.com/eXcomm/xf86-video-nouveau,fork,Plombo/xf86-video-nouveau,,C,2016-02-11,2011-04-08,0
+xflux-gui,Systems & live Linux,Better lighting for Linux. Open source GUI for xflux,https://github.com/eXcomm/xflux-gui,fork,xflux-gui/fluxgui,,Python,2016-07-27,2016-07-23,0
+zfs,Systems & live Linux,ZFS on Linux - the official OpenZFS implementation for Linux.,https://github.com/eXcomm/zfs,fork,cryptocurrent/zfs,,C,2018-09-29,2018-09-13,0
+autopsy,Network study & forensics,"Autopsy® is a digital forensics platform and graphical interface to The Sleuth Kit® and other digital forensics tools. It can be used by law enforcement, military, and corporate examiners to investigate what happened on a computer. You can even use it to recover photos from your camera's memory card. Installers can be found at: http://www.sf.net/projects/autopsy/files/autopsy",https://github.com/eXcomm/autopsy,fork,sleuthkit/autopsy,,Java,2015-09-19,2015-09-18,0
+FlameGraph,Network study & forensics,stack trace visualizer,https://github.com/eXcomm/FlameGraph,fork,brendangregg/FlameGraph,,HTML,2015-09-11,2015-09-08,0
+IMSI-catcher,Network study & forensics,This program show you IMSI numbers of cellphones around you.,https://github.com/eXcomm/IMSI-catcher,fork,Oros42/IMSI-catcher,,Python,2018-11-17,2018-08-18,0
+passivedns,Network study & forensics,A network sniffer that logs all DNS server replies for use in a passive DNS setup,https://github.com/eXcomm/passivedns,fork,gamelinux/passivedns,,C,2015-09-19,2015-09-05,0
+sleuthkit,Network study & forensics,The Sleuth Kit® (TSK) is a library and collection of command line digital forensics tools that allow you to investigate volume and file system data. The library can be incorporated into larger digital forensics tools and the command line tools can be directly used to find evidence.,https://github.com/eXcomm/sleuthkit,fork,sleuthkit/sleuthkit,,C,2015-09-19,2015-09-18,0
+Snoopy,Network study & forensics,Snoopy: A distributed tracking and data interception framework,https://github.com/eXcomm/Snoopy,fork,sensepost/Snoopy,,Python,2016-04-15,2012-12-07,0
+treetracert,Network study & forensics,A tool for building graphical depictions of traceroutes from many source locations to a single destination.,https://github.com/eXcomm/treetracert,fork,cjdelisle/treetracert,upstream archived,JavaScript,2015-08-25,2015-03-30,0
+wifite,Network study & forensics,,https://github.com/eXcomm/wifite,fork,derv82/wifite,,Python,2016-08-31,2016-08-28,0
+artatus,Web & developer tools,A (classic) PHP library for packing (virtual) 3D things into a compressed space.,https://github.com/eXcomm/artatus,original,,,PHP,2015-07-03,2014-07-01,3
+developer.github.com,Web & developer tools,GitHub Developer site,https://github.com/eXcomm/developer.github.com,fork,github/developer.github.com,upstream archived,Ruby,2015-09-20,2015-09-19,0
+django-contrib-comments,Web & developer tools,,https://github.com/eXcomm/django-contrib-comments,fork,prey/django-contrib-comments,,Python,2015-09-20,2014-08-31,0
+firebase-tools,Web & developer tools,The Firebase Command Line Tools,https://github.com/eXcomm/firebase-tools,fork,firebase/firebase-tools,,JavaScript,2016-04-13,2016-03-14,0
+gomysql,Web & developer tools,Go-MySQL-Driver is a lightweight and fast MySQL-Driver for Go's (golang) database/sql package,https://github.com/eXcomm/gomysql,fork,prey/gomysql,,Go,2015-09-20,2014-06-03,0
+libsrc,Web & developer tools,Source code snapshots for all external dependencies and libraries used by Jitsi.,https://github.com/eXcomm/libsrc,fork,jitsi/libsrc,upstream archived,,2015-07-03,2015-06-24,0
+octopus,Web & developer tools,Database Sharding for ActiveRecord,https://github.com/eXcomm/octopus,fork,prey/octopus,,Ruby,2015-09-20,2014-07-25,0
+pecl-caching-apc,Web & developer tools,Alternative PHP Cache,https://github.com/eXcomm/pecl-caching-apc,fork,phpsource/pecl-caching-apc,,PHP,2015-08-24,2013-09-29,0
+tips,Web & developer tools,Most commonly used git tips and tricks.,https://github.com/eXcomm/tips,fork,git-tips/tips,,JavaScript,2017-08-26,2017-08-09,0
+viewmaster,Web & developer tools,The layout version switcher for Rails.,https://github.com/eXcomm/viewmaster,fork,prey/viewmaster,upstream archived,Ruby,2015-09-20,2015-03-09,0

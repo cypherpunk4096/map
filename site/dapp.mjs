@@ -32,6 +32,65 @@ export const ORGS = Object.freeze({
     "source": "https://github.com/cypherpunk4096/map",
     "repos": 18,
     "snapshot": "2026-12-12"
+  },
+  "eXcomm": {
+    "login": "eXcomm",
+    "host": "github",
+    "base": "https://github.com/",
+    "url": "https://github.com/eXcomm",
+    "description": "easy X communications machine",
+    "created": "2015-07-03",
+    "status": "frozen",
+    "frozenSince": "2022-01-17",
+    "page": "eXcomm.html",
+    "data": "data/eXcomm.json",
+    "source": "https://github.com/cypherpunk4096/map",
+    "repos": 406,
+    "snapshot": "2026-12-12",
+    "groups": [
+      {
+        "name": "Talk",
+        "categories": [
+          "Voice & video calls",
+          "Chat & teams",
+          "Realtime & notifications",
+          "Mail"
+        ]
+      },
+      {
+        "name": "Protect",
+        "categories": [
+          "Off-the-record messaging",
+          "Encrypted messengers",
+          "Private networks",
+          "Keys, encryption & sign-in",
+          "Privacy & hardening"
+        ]
+      },
+      {
+        "name": "Move",
+        "categories": [
+          "Files, SSH & sync"
+        ]
+      },
+      {
+        "name": "Pay",
+        "categories": [
+          "Bitcoin, wallets & exchanges"
+        ]
+      },
+      {
+        "name": "Build",
+        "categories": [
+          "3D & the visual interface",
+          "Sound, sight & learning",
+          "Android & phones",
+          "Systems & live Linux",
+          "Network study & forensics",
+          "Web & developer tools"
+        ]
+      }
+    ]
   }
 });
 
