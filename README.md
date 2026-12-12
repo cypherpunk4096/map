@@ -1,0 +1,69 @@
+<!-- written by refresh.py: edit that, or cypherpunk4096/repomapper.json, not this file -->
+# cypherpunk4096: its own map
+
+The map of [cypherpunk4096](https://github.com/cypherpunk4096), kept inside it. Internal: this repository is private, and it is on the map too.
+
+![4096 cells, one for each year from 1 to 4096, with 2026 lit](gfx/field.svg)
+
+| 4096 as a number | 4096 as a date |
+|---|---|
+| 2¹², the next power of two: twice [cypherpunk2048](https://github.com/cypherpunk2048), and a strict superset of it | The year [LIQlocker](https://github.com/cypherpunk4096/liqlocker), the ownerless timelock, is dated to: 2,070 years from 2026 |
+
+**18 repositories**: 17 its own, 1 forked. Snapshot 2026-12-12.
+
+## The standard
+
+| Repository | What it is | Since |
+|---|---|---|
+| [.github](https://github.com/cypherpunk4096/.github) | — | 2026-08-06 |
+| [map](https://github.com/cypherpunk4096/map) · *you are here* | The map of cypherpunk4096, kept inside it: every public repository of the organization, and this one. Internal. | 2026-12-12 |
+| [standard](https://github.com/cypherpunk4096/standard) | cypherpunk4096 — the standard (2¹²). Stands on cypherpunk2048; strict superset. Determinism · zero deps · green-checkmark verification · precision · quantum compliance. | 2026-08-06 |
+
+## Time
+
+| Repository | What it is | Since |
+|---|---|---|
+| [chronos](https://github.com/cypherpunk4096/chronos) | CHRONOS — χρόνος, the measured interval: the time paper, part one. Bit time (bits · blocks · doublings), the drift-free tick inherited from binaryclock, ₿TC.oracle + ETH.oracle blocktime, clocktime proven accurate from many chains. cypherpunk4096 standard. | 2026-08-26 |
+| [kairos](https://github.com/cypherpunk4096/kairos) | KAIROS — καιρός, the decisive moment: the time paper, part two. Inherits from the alarm (timesignal → event), the blockclock strikes of ₿TC.oracle, event-driven over polled, kairos made permanent in ordinals, LIQlocker's kairos release. cypherpunk4096 standard. | 2026-08-26 |
+| [liqlocker](https://github.com/cypherpunk4096/liqlocker) | LIQlocker — the ownerless timelock dated to the year 4096. One address on every chain, zero imports, chronos-measured blocktime, kairos release, the SCIEN·TIFIC measurement ladder. cypherpunk4096 standard. | 2026-08-25 |
+
+## The papers
+
+| Repository | What it is | Since |
+|---|---|---|
+| [emotonomics](https://github.com/cypherpunk4096/emotonomics) | EMOTONOMICS — the field paper: attention as the source of value, emotion as its price signal, distribution by protocol. cypherpunk4096 standard. | 2026-08-06 |
+| [engine](https://github.com/cypherpunk4096/engine) | THE LUV ENGINE — the engine paper: an engine derived from emotonomics, first organ the pulse at 60 bpm = 1 Hz, the green-checkmark verification doctrine. cypherpunk4096 standard. | 2026-08-06 |
+| [exabyte](https://github.com/cypherpunk4096/exabyte) | THE EXABYTE, THE ETHER, AND THE LUV — the identity paper: 10^18 as the shared atomic resolution of information and value. cypherpunk4096 standard. | 2026-08-06 |
+| [sentiment](https://github.com/cypherpunk4096/sentiment) | SENTIMENT — the measurement paper: from animal spirits to the Fear & Greed index to gesture velocity, plus the in-house Bitcoin rainbow chart. cypherpunk4096 standard. | 2026-08-06 |
+| [wei](https://github.com/cypherpunk4096/wei) | THE WEI OF LUV — the arithmetic paper: born at ten wei, the price at full 18-decimal precision, the uint112 seed, the atomic ladder of on-chain money. cypherpunk4096 standard. | 2026-08-06 |
+
+## Units & accounts
+
+| Repository | What it is | Since |
+|---|---|---|
+| [dmnemonic](https://github.com/cypherpunk4096/dmnemonic) | Algorand keys in two tongues: the standard dmnemonic and the demonic grimoire. Coven (Shamir) sharding and Falcon-1024 post-quantum master phrases. | 2026-10-02 |
+| [LUVwallet](https://github.com/cypherpunk4096/LUVwallet) | LUVwallet — the ERC-4337 smart account SHAMBA LUV creates at sign-in, and the cypherpunk4096 custody handoff: reveal on hold, then destroy the platform's copy. Live at luv.pythai.net/app.html. Made with LUV ❤ | 2026-09-06 |
+| [scientific](https://github.com/cypherpunk4096/scientific) | SCIEN·TIFIC — the scientific-maximum ERC-20 (2^256-1), deterministic on every chain at 0x99999923…Bea79. Built to cypherpunk4096. | 2026-08-06 |
+
+## Bitcoin
+
+| Repository | What it is | Since |
+|---|---|---|
+| [BANKONBTCWaaS](https://github.com/cypherpunk4096/BANKONBTCWaaS) | BANKON BTC WaaS — diagnostics build, pending cypherpunk audit completion | 2026-08-06 |
+| [bitcoin](https://github.com/cypherpunk4096/bitcoin) | Bitcoin Core — pinned at v31.0 (the immutable upstream v31.0 tag in this fork), the exact node version shipped with BANKON BTC WaaS v0.0.2. Forked from [bitcoin/bitcoin](https://github.com/bitcoin/bitcoin). | 2026-08-26 |
+| [coinpunkwallet](https://github.com/cypherpunk4096/coinpunkwallet) | Self-hosted bitcoin wallet, installed by a script you can read. The 2014 Coinpunk procedure, made to run again. | 2026-08-06 |
+| [pay2play](https://github.com/cypherpunk4096/pay2play) | pay2play — pay to play: a confirmed BTC payment IS the login. Modular LAN storefront over your own node: $50 complete-blockchain delivery (tip-attested at the data-initiation moment) · $99+$1 lifetime BANKON BTC WaaS membership. Wallet-signature auth (cryptossh concept, in-house for Bitcoin) · FireFTP/FireSSH lineage. cypherpunk4096. | 2026-08-26 |
+
+## In this repository
+
+| File | What it is |
+|---|---|
+| [site/](site/) | The browsable map. Clone, then open `site/index.html`, or `node site/server.js` |
+| [site/llms.txt](site/llms.txt) · [site/cypherpunk4096.xml](site/cypherpunk4096.xml) | The map for machines |
+| [cypherpunk4096/repomapper.json](cypherpunk4096/repomapper.json) · [site.json](site.json) · [theme.css](theme.css) | Categories, text and theme |
+| [refresh.py](refresh.py) | Takes a new snapshot and rebuilds everything here, this page included |
+| [snapshots/](snapshots/) | The GitHub API snapshot the map is built from |
+
+The organization's other private repositories are left out: no file here names them.
+
+Made with [repomapper](https://github.com/cryptoAGI/repomapper).

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cypherpunk4096 snapshot="2026-12-12" generator="repomapper" source="GitHub REST and GraphQL APIs">
+  <organization login="cypherpunk4096" host="github" url="https://github.com/cypherpunk4096" status="active" repositories="18" original="17" forks="1" upstream-deleted="0" upstream-archived="0" blocked="0" first="2026-08-06T00:09:16Z" last="2026-12-12T08:33:44Z" page="cypherpunk4096.html" created="2026-08-05" map="https://github.com/cypherpunk4096/map">
+    <description>2^3==8</description>
+    <categories>
+      <category name="The papers" repositories="5" />
+      <category name="Bitcoin" repositories="4" />
+      <category name="The standard" repositories="3" />
+      <category name="Time" repositories="3" />
+      <category name="Units &amp; accounts" repositories="3" />
+    </categories>
+    <repository name=".github" url="https://github.com/cypherpunk4096/.github" category="The standard" kind="original" created="2026-08-06T02:29:27Z" />
+    <repository name="map" url="https://github.com/cypherpunk4096/map" category="The standard" kind="original" created="2026-12-12T08:33:44Z">
+      <description>The map of cypherpunk4096, kept inside it: every public repository of the organization, and this one. Internal.</description>
+    </repository>
+    <repository name="standard" url="https://github.com/cypherpunk4096/standard" category="The standard" kind="original" created="2026-08-06T00:17:05Z">
+      <description>cypherpunk4096 — the standard (2¹²). Stands on cypherpunk2048; strict superset. Determinism · zero deps · green-checkmark verification · precision · quantum compliance.</description>
+    </repository>
+    <repository name="chronos" url="https://github.com/cypherpunk4096/chronos" category="Time" kind="original" created="2026-08-26T01:56:12Z">
+      <description>CHRONOS — χρόνος, the measured interval: the time paper, part one. Bit time (bits · blocks · doublings), the drift-free tick inherited from binaryclock, ₿TC.oracle + ETH.oracle blocktime, clocktime proven accurate from many chains. cypherpunk4096 standard.</description>
+    </repository>
+    <repository name="kairos" url="https://github.com/cypherpunk4096/kairos" category="Time" kind="original" created="2026-08-26T01:56:15Z">
+      <description>KAIROS — καιρός, the decisive moment: the time paper, part two. Inherits from the alarm (timesignal → event), the blockclock strikes of ₿TC.oracle, event-driven over polled, kairos made permanent in ordinals, LIQlocker's kairos release. cypherpunk4096 standard.</description>
+    </repository>
+    <repository name="liqlocker" url="https://github.com/cypherpunk4096/liqlocker" category="Time" kind="original" created="2026-08-25T05:02:06Z" language="Solidity">
+      <description>LIQlocker — the ownerless timelock dated to the year 4096. One address on every chain, zero imports, chronos-measured blocktime, kairos release, the SCIEN·TIFIC measurement ladder. cypherpunk4096 standard.</description>
+    </repository>
+    <repository name="emotonomics" url="https://github.com/cypherpunk4096/emotonomics" category="The papers" kind="original" created="2026-08-06T02:37:34Z">
+      <description>EMOTONOMICS — the field paper: attention as the source of value, emotion as its price signal, distribution by protocol. cypherpunk4096 standard.</description>
+    </repository>
+    <repository name="engine" url="https://github.com/cypherpunk4096/engine" category="The papers" kind="original" created="2026-08-06T01:50:56Z">
+      <description>THE LUV ENGINE — the engine paper: an engine derived from emotonomics, first organ the pulse at 60 bpm = 1 Hz, the green-checkmark verification doctrine. cypherpunk4096 standard.</description>
+    </repository>
+    <repository name="exabyte" url="https://github.com/cypherpunk4096/exabyte" category="The papers" kind="original" created="2026-08-06T01:46:48Z">
+      <description>THE EXABYTE, THE ETHER, AND THE LUV — the identity paper: 10^18 as the shared atomic resolution of information and value. cypherpunk4096 standard.</description>
+    </repository>
+    <repository name="sentiment" url="https://github.com/cypherpunk4096/sentiment" category="The papers" kind="original" created="2026-08-06T02:37:39Z" language="HTML">
+      <description>SENTIMENT — the measurement paper: from animal spirits to the Fear &amp; Greed index to gesture velocity, plus the in-house Bitcoin rainbow chart. cypherpunk4096 standard.</description>
+    </repository>
+    <repository name="wei" url="https://github.com/cypherpunk4096/wei" category="The papers" kind="original" created="2026-08-06T01:49:14Z">
+      <description>THE WEI OF LUV — the arithmetic paper: born at ten wei, the price at full 18-decimal precision, the uint112 seed, the atomic ladder of on-chain money. cypherpunk4096 standard.</description>
+    </repository>
+    <repository name="dmnemonic" url="https://github.com/cypherpunk4096/dmnemonic" category="Units &amp; accounts" kind="original" created="2026-10-02T02:14:42Z" language="HTML">
+      <description>Algorand keys in two tongues: the standard dmnemonic and the demonic grimoire. Coven (Shamir) sharding and Falcon-1024 post-quantum master phrases.</description>
+    </repository>
+    <repository name="LUVwallet" url="https://github.com/cypherpunk4096/LUVwallet" category="Units &amp; accounts" kind="original" created="2026-09-06T05:33:06Z" language="JavaScript">
+      <description>LUVwallet — the ERC-4337 smart account SHAMBA LUV creates at sign-in, and the cypherpunk4096 custody handoff: reveal on hold, then destroy the platform's copy. Live at luv.pythai.net/app.html. Made with LUV ❤</description>
+    </repository>
+    <repository name="scientific" url="https://github.com/cypherpunk4096/scientific" category="Units &amp; accounts" kind="original" created="2026-08-06T00:09:16Z" language="TypeScript">
+      <description>SCIEN·TIFIC — the scientific-maximum ERC-20 (2^256-1), deterministic on every chain at 0x99999923…Bea79. Built to cypherpunk4096.</description>
+    </repository>
+    <repository name="BANKONBTCWaaS" url="https://github.com/cypherpunk4096/BANKONBTCWaaS" category="Bitcoin" kind="original" created="2026-08-06T02:43:26Z" language="Python">
+      <description>BANKON BTC WaaS — diagnostics build, pending cypherpunk audit completion</description>
+    </repository>
+    <repository name="bitcoin" url="https://github.com/cypherpunk4096/bitcoin" category="Bitcoin" kind="fork" created="2026-08-26T00:52:51Z" upstream="bitcoin/bitcoin" upstream-url="https://github.com/bitcoin/bitcoin">
+      <description>Bitcoin Core — pinned at v31.0 (the immutable upstream v31.0 tag in this fork), the exact node version shipped with BANKON BTC WaaS v0.0.2</description>
+    </repository>
+    <repository name="coinpunkwallet" url="https://github.com/cypherpunk4096/coinpunkwallet" category="Bitcoin" kind="original" created="2026-08-06T02:56:48Z" language="Shell">
+      <description>Self-hosted bitcoin wallet, installed by a script you can read. The 2014 Coinpunk procedure, made to run again.</description>
+    </repository>
+    <repository name="pay2play" url="https://github.com/cypherpunk4096/pay2play" category="Bitcoin" kind="original" created="2026-08-26T02:47:55Z" language="JavaScript">
+      <description>pay2play — pay to play: a confirmed BTC payment IS the login. Modular LAN storefront over your own node: $50 complete-blockchain delivery (tip-attested at the data-initiation moment) · $99+$1 lifetime BANKON BTC WaaS membership. Wallet-signature auth (cryptossh concept, in-house for Bitcoin) · FireFTP/FireSSH lineage. cypherpunk4096.</description>
+    </repository>
+  </organization>
+</cypherpunk4096>

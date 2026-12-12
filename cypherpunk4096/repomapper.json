@@ -1,0 +1,58 @@
+{
+  "org": "cypherpunk4096",
+  "status": "active",
+  "lead": "lead.html",
+  "summary": "The next power of two. A strict superset of 2048: determinism, zero dependencies, verification, precision and quantum compliance.",
+  "intro": "The map of <a href=\"https://github.com/cypherpunk4096\">github.com/cypherpunk4096</a>, kept inside it: every public repository of the next power of two, and this map itself. Filled tiles are its own work; outlined tiles are forks.",
+  "notes": [
+    "2^12, the next power of two after cypherpunk2048 (2^11), and a strict superset of it",
+    "4096 is a date as well: LIQlocker is the ownerless timelock dated to the year 4096",
+    "This map lives inside the organization it maps and lists itself; its repository, map, is private"
+  ],
+  "categories": [
+    {
+      "name": "The standard",
+      "repos": [
+        ".github",
+        "standard",
+        "map"
+      ]
+    },
+    {
+      "name": "Time",
+      "repos": [
+        "chronos",
+        "kairos",
+        "liqlocker"
+      ]
+    },
+    {
+      "name": "The papers",
+      "repos": [
+        "exabyte",
+        "wei",
+        "engine",
+        "emotonomics",
+        "sentiment"
+      ]
+    },
+    {
+      "name": "Units & accounts",
+      "repos": [
+        "scientific",
+        "LUVwallet",
+        "dmnemonic"
+      ]
+    },
+    {
+      "name": "Bitcoin",
+      "repos": [
+        "bitcoin",
+        "BANKONBTCWaaS",
+        "coinpunkwallet",
+        "pay2play"
+      ]
+    }
+  ],
+  "source": "https://github.com/cypherpunk4096/map"
+}

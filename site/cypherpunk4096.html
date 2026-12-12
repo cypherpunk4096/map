@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>cypherpunk4096 repo map</title>
+<meta name="claude:search" content="A searchable map of every public repository in the cypherpunk4096 GitHub account, 18 repos from 2026 to 2026. Tiles grouped by category sit above a filterable catalogue with descriptions, upstream forks, languages and links, like a library catalogue.">
+<meta name="generator" content="repomapper">
+<link rel="alternate" type="text/plain" href="llms.txt" title="llms.txt">
+<link rel="alternate" type="application/xml" href="cypherpunk4096.xml" title="cypherpunk4096.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styled.css">
+<link rel="stylesheet" href="theme.css">
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent.replace(/[↑↓]/g,'').trim()||''}}).observe(document,{childList:true,subtree:true})</script></head>
+<body id="top" data-org="cypherpunk4096">
+<header class="band hero"><div class="in">
+<nav class="menu" aria-label="Maps, sections and files">
+<a class="home" href="index.html">cypherpunk4096</a>
+<div class="links"><a href="index.html">Maps</a><a href="cypherpunk4096.html" aria-current="page">cypherpunk4096</a><a href="#stacks">Stacks</a><a href="#catalogue">Catalogue</a><a href="llms.txt" class="mono">llms.txt</a><a href="cypherpunk4096.xml" class="mono">cypherpunk4096.xml</a><a href="dapp.mjs" class="mono">dapp.mjs</a></div>
+</nav>
+<h1>cypherpunk4096: 18 repositories, mapped</h1>
+<p>The map of <a href="https://github.com/cypherpunk4096">github.com/cypherpunk4096</a>, kept inside it: every public repository of the next power of two, and this map itself. Filled tiles are its own work; outlined tiles are forks.</p>
+<div class="figs" id="figs"></div>
+</div></header>
+<section class="band two v" aria-label="4096 as a number and as a date"><div class="in">
+<div class="say" role="group" aria-label="Read 4096 as">
+<button type="button" data-as="number" aria-pressed="false"><b>2<sup style="font-size:.55em">12</sup> = 4096</b><span>The number: the next power of two. 4096 doubles the bar and keeps everything 2048 asks.</span></button>
+<button type="button" data-as="date" aria-pressed="true"><b>4096-01-01</b><span>The date: the year 4096, the one LIQlocker, the ownerless timelock, is dated to.</span></button>
+</div>
+<canvas id="field" data-n="4096" role="img" aria-label="A field of 4096 cells: one for each bit, and one for each year from 1 to 4096."></canvas>
+<p id="reading" aria-live="polite"></p>
+</div></section>
+<script>
+{
+const N=4096,cv=document.getElementById('field'),out=document.getElementById('reading'),box=cv.closest('.two');
+const now=new Date().getUTCFullYear(),left=Math.max(0,N-now);
+const f=v=>v.toLocaleString('en-US');
+const say={
+number:`Read as a number: 4,096 bits, one cell each. The bright cells are the powers of two; 2,048 is the one that ends the first half.`,
+date:`Read as a date: one cell for each year from 1 to 4096. The white cell is ${now}; ${f(left)} years to go, and 2048 closes the first half.`};
+let as='date';
+const draw=()=>{
+  const w=cv.clientWidth,cols=w<620?64:128,rows=N/cols,s=w/cols,h=Math.round(rows*s),d=devicePixelRatio||1;
+  cv.width=w*d;cv.height=h*d;cv.style.height=h+'px';
+  const c=cv.getContext('2d'),lit=getComputedStyle(box).getPropertyValue('--lit').trim();c.scale(d,d);
+  const g=Math.max(1,s*.14);
+  for(let i=1;i<=N;i++){
+    const x=((i-1)%cols)*s,y=Math.floor((i-1)/cols)*s;
+    const pow=(i&(i-1))===0;
+    c.globalAlpha=1;
+    if(as==='number'){c.fillStyle=lit;c.globalAlpha=pow?1:.28}
+    else if(i===now||i===N){c.fillStyle=i===now?'#fff':lit}
+    else{c.fillStyle=lit;c.globalAlpha=i<now?.28:.75}
+    if(as==='date'&&i>now&&i<N){c.strokeStyle=lit;c.lineWidth=1;c.strokeRect(x+g/2+.5,y+g/2+.5,s-g-1,s-g-1)}
+    else c.fillRect(x+g/2,y+g/2,s-g,s-g);
+  }
+  out.textContent=say[as];
+  for(const b of box.querySelectorAll('button'))b.setAttribute('aria-pressed',b.dataset.as===as);
+};
+box.addEventListener('click',e=>{const b=e.target.closest('button');if(b){as=b.dataset.as;draw()}});
+new ResizeObserver(draw).observe(box);
+}
+</script>
+<section class="band" id="stacks"><div class="in">
+<h2>The stacks</h2>
+<div class="key"><span><s class="o"></s>Original</span><span><s></s>Fork, upstream on GitHub</span><span id="key-a"><s class="a"></s>Fork, upstream archived</span><span id="key-g"><s class="g"></s>Fork, upstream deleted or blocked</span><span>Click a category to filter the catalogue below.</span></div>
+<div class="map" id="map"><p class="empty">Loading the repository list…</p></div>
+</div></section>
+<section class="band" id="catalogue" style="padding-top:0"><div class="in">
+<h2>Catalogue</h2>
+<div class="tools">
+<input id="q" type="search" placeholder="Search name, description, upstream or language" aria-label="Search repositories">
+<select id="cat" aria-label="Category"><option value="">All categories</option></select>
+<select id="lang" aria-label="Language"><option value="">All languages</option></select>
+<button id="orig" type="button" aria-pressed="false">Originals only</button>
+<button id="gone" type="button" aria-pressed="false">Upstream deleted</button>
+</div>
+<div id="count"></div>
+<table class="stack"><thead><tr><th data-k="n">Repository</th><th data-k="d">Description</th><th data-k="u">Forked from</th><th data-k="l">Language</th><th data-k="cr" aria-sort="descending">Created</th></tr></thead><tbody id="rows"></tbody></table>
+</div></section>
+<footer class="band"><div class="in"><a class="made" href="https://github.com/cryptoAGI/repomapper"><img src="gfx/repomapper-logo.svg" alt="repomapper" width="210" height="135" loading="lazy"></a>Source: <a href="https://github.com/cypherpunk4096">github.com/cypherpunk4096</a>.<br>Active: the account still grows; this map is a snapshot. Snapshot of the GitHub API taken 2026-12-12. Data: <a href="data/cypherpunk4096.json">data/cypherpunk4096.json</a> · <a href="cypherpunk4096.xml">cypherpunk4096.xml</a> · <a href="llms.txt">llms.txt</a>. Made with repomapper.</div></footer>
+<div id="tip" role="tooltip"></div>
+<script src="data/cypherpunk4096.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

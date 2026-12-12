@@ -1,0 +1,39 @@
+/* cypherpunk2048 · cypherpunk4096: a theme for repomapper.
+   IDEA: 2048 is a number and a date. One field says both: a cell per bit, a cell per year.
+   COLOUR: the standards' own badges, green 008F11 for 2048 and violet 8338ec for 4096, on ink.
+   TYPE: numerals in mono, because here the digits are the subject. */
+:root{--green:light-dark(#007a0f,#3ddc5a);--violet:light-dark(#6d28d9,#b58cff);--acc:var(--green);
+--bg:light-dark(#fbfdfb,#080d0a);--ink:light-dark(#0d1a11,#e4efe7);--mute:light-dark(#4a5c50,#9bb0a2);
+--line:light-dark(#dbe6de,#1e2c23);--card:light-dark(#f2f7f3,#0f1812);--sky:var(--acc);--skyd:var(--acc);
+--skyl:light-dark(#dcebdf,#1b2c21);--or:var(--acc);--bandink:#e9f5ec;--num:ui-monospace,"Cascadia Code","JetBrains Mono",Menlo,Consolas,monospace}
+body[data-org=cypherpunk4096],.card[data-org=cypherpunk4096]{--acc:var(--violet);--sky:var(--acc);--skyd:var(--acc);--or:var(--acc)}
+.hero{background:#08120b;color:var(--bandink)}
+body[data-org=cypherpunk4096] .hero{background:#100a1c}
+.menu{border-bottom-color:rgba(233,245,236,.25)}
+.figs b{font-family:var(--num);font-weight:600;letter-spacing:-.03em}
+#tip{background:#08120b;border:1px solid var(--acc)}
+.tag,.status.active{background:var(--acc);color:light-dark(#fff,#08120b)}
+.tag.g,.tag.a,.status.frozen,.status.host{background:var(--skyl);color:var(--ink)}
+.tools button[aria-pressed=true]{color:light-dark(#fff,#08120b)}
+/* few repositories: a tile can carry its name */
+body[data-org] .map{grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr))}
+body[data-org] .tiles{gap:8px}
+body[data-org] .tiles a,.key s.o{background:var(--acc)}
+body[data-org] .tiles a{width:auto;height:auto;min-height:44px;padding:0 14px;display:inline-flex;align-items:center;border-radius:4px;color:light-dark(#fff,#08120b);text-decoration:none;font:600 14px/1.2 var(--num)}
+body[data-org] .tiles a::after{content:attr(data-n)}
+body[data-org] .tiles a:not(.o){background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--acc)}
+.key s:not(.o){background:transparent;box-shadow:inset 0 0 0 2px var(--acc)}
+body[data-org] .tiles a:hover,body[data-org] .tiles a:focus-visible{transform:translateY(-2px)}
+.card .tiles a:not(.o){background:transparent;box-shadow:inset 0 0 0 2px var(--acc)}
+/* the field */
+.two{background:#08120b;color:var(--bandink);padding-top:0}
+.two.v{background:#100a1c;--lit:#b58cff}.two{--lit:#3ddc5a}
+.two .say{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px 48px;margin:0 0 24px}
+.two button{all:unset;cursor:pointer;padding:16px 0 14px;border-top:2px solid rgba(233,245,236,.25);display:block}
+.two button[aria-pressed=true]{border-top-color:var(--lit)}
+.two button:focus-visible{outline:2px solid var(--lit);outline-offset:4px}
+.two button b{display:block;font:600 clamp(30px,5vw,52px)/1.1 var(--num);letter-spacing:-.04em}
+.two button[aria-pressed=true] b{color:var(--lit)}
+.two button span{display:block;margin-top:8px;font-size:15px;max-width:44ch}
+.two canvas{display:block;width:100%;height:auto}
+.two p{font-size:15px;margin:14px 0 0;max-width:72ch;min-height:3.2em}
