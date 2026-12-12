@@ -34,7 +34,7 @@ Every repository name links to its copy here; every *Forked from* entry links to
 | [kairos](https://github.com/cypherpunk4096/kairos) | KAIROS — καιρός, the decisive moment: the time paper, part two. Inherits from the alarm (timesignal → event), the blockclock strikes of ₿TC.oracle, event-driven over polled, kairos made permanent in ordinals, LIQlocker's kairos release. cypherpunk4096 standard. | — | 2026-08-26 |
 | [liqlocker](https://github.com/cypherpunk4096/liqlocker) | LIQlocker — the ownerless timelock dated to the year 4096. One address on every chain, zero imports, chronos-measured blocktime, kairos release, the SCIEN·TIFIC measurement ladder. cypherpunk4096 standard. | Solidity | 2026-08-25 |
 | [LUVwallet](https://github.com/cypherpunk4096/LUVwallet) | LUVwallet — the ERC-4337 smart account SHAMBA LUV creates at sign-in, and the cypherpunk4096 custody handoff: reveal on hold, then destroy the platform's copy. Live at luv.pythai.net/app.html. Made with LUV ❤ | JavaScript | 2026-09-06 |
-| [map](https://github.com/cypherpunk4096/map) | The map of cypherpunk4096, kept inside it: every public repository of the organization, and this one. Internal. | — | 2026-12-12 |
+| [map](https://github.com/cypherpunk4096/map) | The map of cypherpunk4096, the next power of two: every public repository, with a fast read for agents (llms.txt). 4096 is a number and a date. | HTML | 2026-12-12 |
 | [pay2play](https://github.com/cypherpunk4096/pay2play) | pay2play — pay to play: a confirmed BTC payment IS the login. Modular LAN storefront over your own node: $50 complete-blockchain delivery (tip-attested at the data-initiation moment) · $99+$1 lifetime BANKON BTC WaaS membership. Wallet-signature auth (cryptossh concept, in-house for Bitcoin) · FireFTP/FireSSH lineage. cypherpunk4096. | JavaScript | 2026-08-26 |
 | [scientific](https://github.com/cypherpunk4096/scientific) | SCIEN·TIFIC — the scientific-maximum ERC-20 (2^256-1), deterministic on every chain at 0x99999923…Bea79. Built to cypherpunk4096. | TypeScript | 2026-08-06 |
 | [sentiment](https://github.com/cypherpunk4096/sentiment) | SENTIMENT — the measurement paper: from animal spirits to the Fear & Greed index to gesture velocity, plus the in-house Bitcoin rainbow chart. cypherpunk4096 standard. | HTML | 2026-08-06 |
@@ -50,7 +50,7 @@ Every repository name links to its copy here; every *Forked from* entry links to
 | Repository | Description | Forked from | Lang | Created |
 |---|---|---|---|---|
 | [.github](https://github.com/cypherpunk4096/.github) | — | **original** | — | 2026-08-06 |
-| [map](https://github.com/cypherpunk4096/map) | The map of cypherpunk4096, kept inside it: every public repository of the organization, and this one. Internal. | **original** | — | 2026-12-12 |
+| [map](https://github.com/cypherpunk4096/map) | The map of cypherpunk4096, the next power of two: every public repository, with a fast read for agents (llms.txt). 4096 is a number and a date. | **original** | HTML | 2026-12-12 |
 | [standard](https://github.com/cypherpunk4096/standard) | cypherpunk4096 — the standard (2¹²). Stands on cypherpunk2048; strict superset. Determinism · zero deps · green-checkmark verification · precision · quantum compliance. | **original** | — | 2026-08-06 |
 
 [↑ Back to index](#index)

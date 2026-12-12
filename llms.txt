@@ -1,0 +1,49 @@
+# cypherpunk4096
+
+> The next power of two. 4096 is a number (2^12) and a date (the year 4096). A strict superset of cypherpunk2048: determinism as identity, zero dependencies, verification over trust, precision without approximation, quantum compliance.
+
+Fast read for agents: every public repository of https://github.com/cypherpunk4096, one line each, as of 2026-12-12. Each link is the README as plain text; the repository itself is https://github.com/cypherpunk4096/<name>.
+
+## The standard
+
+- [.github](https://raw.githubusercontent.com/cypherpunk4096/.github/HEAD/profile/README.md): the organization's profile: the standard in brief
+- [map](https://raw.githubusercontent.com/cypherpunk4096/map/HEAD/README.md): The map of cypherpunk4096, the next power of two: every public repository, with a fast read for agents (llms.txt)
+- [standard](https://raw.githubusercontent.com/cypherpunk4096/standard/HEAD/README.md): cypherpunk4096 — the standard (2¹²)
+
+## Time
+
+- [chronos](https://raw.githubusercontent.com/cypherpunk4096/chronos/HEAD/README.md): CHRONOS — χρόνος, the measured interval: the time paper, part one
+- [kairos](https://raw.githubusercontent.com/cypherpunk4096/kairos/HEAD/README.md): KAIROS — καιρός, the decisive moment: the time paper, part two
+- [liqlocker](https://raw.githubusercontent.com/cypherpunk4096/liqlocker/HEAD/README.md): LIQlocker — the ownerless timelock dated to the year 4096
+
+## The papers
+
+- [emotonomics](https://raw.githubusercontent.com/cypherpunk4096/emotonomics/HEAD/README.md): EMOTONOMICS — the field paper: attention as the source of value, emotion as its price signal, distribution by protocol
+- [engine](https://raw.githubusercontent.com/cypherpunk4096/engine/HEAD/README.md): THE LUV ENGINE — the engine paper: an engine derived from emotonomics, first organ the pulse at 60 bpm = 1 Hz, the green-checkmark verification doctrine
+- [exabyte](https://raw.githubusercontent.com/cypherpunk4096/exabyte/HEAD/README.md): THE EXABYTE, THE ETHER, AND THE LUV — the identity paper: 10^18 as the shared atomic resolution of information and value
+- [sentiment](https://raw.githubusercontent.com/cypherpunk4096/sentiment/HEAD/README.md): SENTIMENT — the measurement paper: from animal spirits to the Fear & Greed index to gesture velocity, plus the in-house Bitcoin rainbow chart
+- [wei](https://raw.githubusercontent.com/cypherpunk4096/wei/HEAD/README.md): THE WEI OF LUV — the arithmetic paper: born at ten wei, the price at full 18-decimal precision, the uint112 seed, the atomic ladder of on-chain money
+
+## Units & accounts
+
+- [dmnemonic](https://raw.githubusercontent.com/cypherpunk4096/dmnemonic/HEAD/README.md): Algorand keys in two tongues: the standard dmnemonic and the demonic grimoire
+- [LUVwallet](https://raw.githubusercontent.com/cypherpunk4096/LUVwallet/HEAD/README.md): LUVwallet — the ERC-4337 smart account SHAMBA LUV creates at sign-in, and the cypherpunk4096 custody handoff: reveal on hold, then destroy the platform's copy
+- [scientific](https://raw.githubusercontent.com/cypherpunk4096/scientific/HEAD/README.md): SCIEN·TIFIC — the scientific-maximum ERC-20 (2^256-1), deterministic on every chain at 0x99999923…Bea79
+
+## Bitcoin
+
+- [BANKONBTCWaaS](https://raw.githubusercontent.com/cypherpunk4096/BANKONBTCWaaS/HEAD/README.md): BANKON BTC WaaS — diagnostics build, pending cypherpunk audit completion
+- [bitcoin](https://raw.githubusercontent.com/cypherpunk4096/bitcoin/HEAD/README.md): Bitcoin Core — pinned at v31.0 (the immutable upstream v31.0 tag in this fork), the exact node version shipped with BANKON BTC WaaS v0.0.2 (fork of bitcoin/bitcoin)
+- [coinpunkwallet](https://raw.githubusercontent.com/cypherpunk4096/coinpunkwallet/HEAD/README.md): Self-hosted bitcoin wallet, installed by a script you can read
+- [pay2play](https://raw.githubusercontent.com/cypherpunk4096/pay2play/HEAD/README.md): pay2play — pay to play: a confirmed BTC payment IS the login
+
+## Thanks
+
+To the 100,000 developers and the million man-hours that made this possible. At an assumed 100 W a workstation: 0.1 kW each, 10,000 kW (10 MW) all at once, 100,000 kWh (100 MWh) over the million hours.
+
+## Optional
+
+- [Full reference](https://raw.githubusercontent.com/cypherpunk4096/map/main/site/llms.txt): dates, counts, categories and fields
+- [JSON](https://raw.githubusercontent.com/cypherpunk4096/map/main/site/data/cypherpunk4096.json): one object per repository
+- [XML](https://raw.githubusercontent.com/cypherpunk4096/map/main/site/cypherpunk4096.xml): the same catalogue as XML
+- [cypherpunk2048](https://github.com/cypherpunk2048): the standard this one stands on

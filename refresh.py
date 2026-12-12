@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Refresh this map: snapshot the organization, add this repository, build the site, gfx/field.svg and README.md.
+"""Refresh this map: snapshot the organization, build the site, gfx/field.svg, README.md and llms.txt.
 
   PYTHONPATH=<repomapper checkout> python3 refresh.py            snapshot, then build
   PYTHONPATH=<repomapper checkout> python3 refresh.py --offline  build from the snapshot already here
 
-Needs repomapper 0.3.0 or later and, for a snapshot, gh logged in. Other private repositories are left out.
+Needs repomapper 0.3.0 or later and, for a snapshot, gh logged in. Public repositories only.
 """
-import collections, datetime, json, os, sys
+import collections, json, os, re, sys
 
 from repomapper.build import build
-from repomapper.fetch import Api, fetch
+from repomapper.fetch import fetch
 
 ORG, SELF, N = "cypherpunk4096", "map", 4096
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
@@ -21,22 +21,44 @@ def load(path):
         return json.load(f)
 
 
-def save(path, obj):
-    with open(path, "w") as f:
-        json.dump(obj, f, indent=1, ensure_ascii=False)
-        f.write("\n")
+# The thanks, and what the work drew. The two counts are the author's tribute, not a measurement; WATTS is an assumption.
+DEVELOPERS, HOURS, WATTS = 100_000, 1_000_000, 100
+KW_EACH = WATTS / 1000
+KW_ALL = DEVELOPERS * KW_EACH
+KWH = HOURS * KW_EACH
 
 
-def add_self():
-    """fetch leaves private repositories out, this one included: put this one, and only this one, back."""
-    repos, graph = load(f"{SNAP}/repos.json"), load(f"{SNAP}/graph.json")
-    if any(r["name"] == SELF for r in repos):
-        return
-    _, me = Api().json(f"repos/{ORG}/{SELF}")
-    keep = ("name", "full_name", "html_url", "private", "fork", "description", "language", "homepage",
-            "created_at", "pushed_at", "stargazers_count")
-    save(f"{SNAP}/repos.json", repos + [{k: me.get(k) for k in keep}])
-    save(f"{SNAP}/graph.json", graph + [{"name": SELF, "parent": "", "parent_archived": False}])
+def first_sentence(r):
+    """A description short enough to read at a glance."""
+    d = r["d"] or "the organization's profile: the standard in brief"
+    return re.split(r"(?<=[^.\s])\.\s", d)[0].rstrip(".")
+
+
+def llms(rs, taken):
+    raw = lambda n: f"https://raw.githubusercontent.com/{ORG}/{n}/HEAD/" + ("profile/README.md" if n == ".github" else "README.md")
+    o = [f"# {ORG}\n",
+         f"> The next power of two. {N} is a number (2^12) and a date (the year {N}). A strict superset of cypherpunk2048: "
+         "determinism as identity, zero dependencies, verification over trust, precision without approximation, quantum compliance.\n",
+         f"Fast read for agents: every public repository of https://github.com/{ORG}, one line each, as of {taken}. "
+         f"Each link is the README as plain text; the repository itself is https://github.com/{ORG}/<name>.\n"]
+    shelves = collections.OrderedDict()
+    for r in rs:
+        shelves.setdefault(r["c"], []).append(r)
+    for c, sub in shelves.items():
+        o.append(f"## {c}\n")
+        o += [f"- [{r['n']}]({raw(r['n'])}): {first_sentence(r)}" + (f" (fork of {r['u']})" if r["u"] else "") for r in sub]
+        o.append("")
+    base = f"https://raw.githubusercontent.com/{ORG}/{SELF}/main/site"
+    o += ["## Thanks\n",
+          f"To the {DEVELOPERS:,} developers and the million man-hours that made this possible. At an assumed {WATTS} W a "
+          f"workstation: {KW_EACH:g} kW each, {KW_ALL:,.0f} kW ({KW_ALL / 1000:g} MW) all at once, {KWH:,.0f} kWh ({KWH / 1000:g} MWh) over the million hours.\n",
+          "## Optional\n",
+          f"- [Full reference]({base}/llms.txt): dates, counts, categories and fields",
+          f"- [JSON]({base}/data/{ORG}.json): one object per repository",
+          f"- [XML]({base}/{ORG}.xml): the same catalogue as XML",
+          "- [cypherpunk2048](https://github.com/cypherpunk2048): the standard this one stands on"]
+    with open("llms.txt", "w") as f:
+        f.write("\n".join(o) + "\n")
 
 
 def field(year):
@@ -61,8 +83,9 @@ def readme(rs, taken):
     year = int(taken[:4])
     cell = lambda t: (t or "—").replace("|", "\\|")
     o = ["<!-- written by refresh.py: edit that, or cypherpunk4096/repomapper.json, not this file -->",
-         f"# {ORG}: its own map\n",
-         f"The map of [{ORG}](https://github.com/{ORG}), kept inside it. Internal: this repository is private, and it is on the map too.\n",
+         f"# {ORG}: the map\n",
+         f"The map of [{ORG}](https://github.com/{ORG}), kept inside it: every public repository of the organization, this one included.\n",
+         f"**Agents:** read [llms.txt](https://raw.githubusercontent.com/{ORG}/{SELF}/main/llms.txt) first. It is one line and one link per repository.\n",
          f"![{N} cells, one for each year from 1 to {N}, with {year} lit](gfx/field.svg)\n",
          "| 4096 as a number | 4096 as a date |\n|---|---|",
          f"| 2¹², the next power of two: twice [cypherpunk2048](https://github.com/cypherpunk2048), and a strict superset of it "
@@ -77,23 +100,34 @@ def readme(rs, taken):
             what = cell(r["d"]) + (f"{'' if r['d'].endswith('.') else '.'} Forked from [{r['u']}](https://github.com/{r['u']})." if r["u"] else "")
             o.append(f"| [{r['n']}](https://github.com/{ORG}/{r['n']})" + (" · *you are here*" if r["n"] == SELF else "") + f" | {what} | {r['cr']} |")
         o.append("")
-    o += ["## In this repository\n",
+    o += ["## Thanks\n",
+          f"To the **{DEVELOPERS:,} developers** and the **million man-hours** that went into making this possible: the people who wrote "
+          "Bitcoin Core, the compilers, the libraries, the standards and the tools this work stands on. Thank you.\n",
+          "That work ran on electricity:\n",
+          "| | In kW | In MW |\n|---|---:|---:|",
+          f"| Power: one developer's workstation | {KW_EACH:g} kW | {KW_EACH / 1000:g} MW |",
+          f"| Power: all {DEVELOPERS:,} at once | {KW_ALL:,.0f} kW | {KW_ALL / 1000:g} MW |",
+          f"| Energy: the million hours | {KWH:,.0f} kWh | {KWH / 1000:g} MWh |\n",
+          f"The developers and the hours are a tribute in round numbers, not a count. The electricity follows from them at an assumed {WATTS} W a "
+          "workstation. kW and MW measure power; kWh and MWh measure the energy used over time.\n",
+          "## In this repository\n",
           "| File | What it is |\n|---|---|",
+          "| [llms.txt](llms.txt) | The fast read for agents: one line per repository |",
           "| [site/](site/) | The browsable map. Clone, then open `site/index.html`, or `node site/server.js` |",
-          "| [site/llms.txt](site/llms.txt) · [site/cypherpunk4096.xml](site/cypherpunk4096.xml) | The map for machines |",
+          "| [site/llms.txt](site/llms.txt) · [site/cypherpunk4096.xml](site/cypherpunk4096.xml) | The full map for machines |",
           "| [cypherpunk4096/repomapper.json](cypherpunk4096/repomapper.json) · [site.json](site.json) · [theme.css](theme.css) | Categories, text and theme |",
           "| [refresh.py](refresh.py) | Takes a new snapshot and rebuilds everything here, this page included |",
           "| [snapshots/](snapshots/) | The GitHub API snapshot the map is built from |\n",
-          "The organization's other private repositories are left out: no file here names them.\n",
-          "Made with [repomapper](https://github.com/cryptoAGI/repomapper)."]
+          "Made with [repomapper](https://github.com/cryptoAGI/repomapper). Licence: [BANKON](LICENSE), [MIT](LICENSE.MIT) tier; each mapped repository keeps its own."]
     with open("README.md", "w") as f:
         f.write("\n".join(o) + "\n")
 
 
 if "--offline" not in sys.argv:
     fetch(ORG, out="snapshots")
-    add_self()
 build("site.json")
 taken = load(f"{SNAP}/snapshot.json")["taken"][:10]
 field(int(taken[:4]))
-readme(load(f"site/data/{ORG}.json"), taken)
+rows = load(f"site/data/{ORG}.json")
+readme(rows, taken)
+llms(rows, taken)

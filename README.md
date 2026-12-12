@@ -1,7 +1,9 @@
 <!-- written by refresh.py: edit that, or cypherpunk4096/repomapper.json, not this file -->
-# cypherpunk4096: its own map
+# cypherpunk4096: the map
 
-The map of [cypherpunk4096](https://github.com/cypherpunk4096), kept inside it. Internal: this repository is private, and it is on the map too.
+The map of [cypherpunk4096](https://github.com/cypherpunk4096), kept inside it: every public repository of the organization, this one included.
+
+**Agents:** read [llms.txt](https://raw.githubusercontent.com/cypherpunk4096/map/main/llms.txt) first. It is one line and one link per repository.
 
 ![4096 cells, one for each year from 1 to 4096, with 2026 lit](gfx/field.svg)
 
@@ -16,7 +18,7 @@ The map of [cypherpunk4096](https://github.com/cypherpunk4096), kept inside it. 
 | Repository | What it is | Since |
 |---|---|---|
 | [.github](https://github.com/cypherpunk4096/.github) | — | 2026-08-06 |
-| [map](https://github.com/cypherpunk4096/map) · *you are here* | The map of cypherpunk4096, kept inside it: every public repository of the organization, and this one. Internal. | 2026-12-12 |
+| [map](https://github.com/cypherpunk4096/map) · *you are here* | The map of cypherpunk4096, the next power of two: every public repository, with a fast read for agents (llms.txt). 4096 is a number and a date. | 2026-12-12 |
 | [standard](https://github.com/cypherpunk4096/standard) | cypherpunk4096 — the standard (2¹²). Stands on cypherpunk2048; strict superset. Determinism · zero deps · green-checkmark verification · precision · quantum compliance. | 2026-08-06 |
 
 ## Time
@@ -54,16 +56,29 @@ The map of [cypherpunk4096](https://github.com/cypherpunk4096), kept inside it. 
 | [coinpunkwallet](https://github.com/cypherpunk4096/coinpunkwallet) | Self-hosted bitcoin wallet, installed by a script you can read. The 2014 Coinpunk procedure, made to run again. | 2026-08-06 |
 | [pay2play](https://github.com/cypherpunk4096/pay2play) | pay2play — pay to play: a confirmed BTC payment IS the login. Modular LAN storefront over your own node: $50 complete-blockchain delivery (tip-attested at the data-initiation moment) · $99+$1 lifetime BANKON BTC WaaS membership. Wallet-signature auth (cryptossh concept, in-house for Bitcoin) · FireFTP/FireSSH lineage. cypherpunk4096. | 2026-08-26 |
 
+## Thanks
+
+To the **100,000 developers** and the **million man-hours** that went into making this possible: the people who wrote Bitcoin Core, the compilers, the libraries, the standards and the tools this work stands on. Thank you.
+
+That work ran on electricity:
+
+| | In kW | In MW |
+|---|---:|---:|
+| Power: one developer's workstation | 0.1 kW | 0.0001 MW |
+| Power: all 100,000 at once | 10,000 kW | 10 MW |
+| Energy: the million hours | 100,000 kWh | 100 MWh |
+
+The developers and the hours are a tribute in round numbers, not a count. The electricity follows from them at an assumed 100 W a workstation. kW and MW measure power; kWh and MWh measure the energy used over time.
+
 ## In this repository
 
 | File | What it is |
 |---|---|
+| [llms.txt](llms.txt) | The fast read for agents: one line per repository |
 | [site/](site/) | The browsable map. Clone, then open `site/index.html`, or `node site/server.js` |
-| [site/llms.txt](site/llms.txt) · [site/cypherpunk4096.xml](site/cypherpunk4096.xml) | The map for machines |
+| [site/llms.txt](site/llms.txt) · [site/cypherpunk4096.xml](site/cypherpunk4096.xml) | The full map for machines |
 | [cypherpunk4096/repomapper.json](cypherpunk4096/repomapper.json) · [site.json](site.json) · [theme.css](theme.css) | Categories, text and theme |
 | [refresh.py](refresh.py) | Takes a new snapshot and rebuilds everything here, this page included |
 | [snapshots/](snapshots/) | The GitHub API snapshot the map is built from |
 
-The organization's other private repositories are left out: no file here names them.
-
-Made with [repomapper](https://github.com/cryptoAGI/repomapper).
+Made with [repomapper](https://github.com/cryptoAGI/repomapper). Licence: [BANKON](LICENSE), [MIT](LICENSE.MIT) tier; each mapped repository keeps its own.

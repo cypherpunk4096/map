@@ -10,8 +10,8 @@
       <category name="Units &amp; accounts" repositories="3" />
     </categories>
     <repository name=".github" url="https://github.com/cypherpunk4096/.github" category="The standard" kind="original" created="2026-08-06T02:29:27Z" />
-    <repository name="map" url="https://github.com/cypherpunk4096/map" category="The standard" kind="original" created="2026-12-12T08:33:44Z">
-      <description>The map of cypherpunk4096, kept inside it: every public repository of the organization, and this one. Internal.</description>
+    <repository name="map" url="https://github.com/cypherpunk4096/map" category="The standard" kind="original" created="2026-12-12T08:33:44Z" language="HTML">
+      <description>The map of cypherpunk4096, the next power of two: every public repository, with a fast read for agents (llms.txt). 4096 is a number and a date.</description>
     </repository>
     <repository name="standard" url="https://github.com/cypherpunk4096/standard" category="The standard" kind="original" created="2026-08-06T00:17:05Z">
       <description>cypherpunk4096 — the standard (2¹²). Stands on cypherpunk2048; strict superset. Determinism · zero deps · green-checkmark verification · precision · quantum compliance.</description>

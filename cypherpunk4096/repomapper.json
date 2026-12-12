@@ -7,7 +7,7 @@
   "notes": [
     "2^12, the next power of two after cypherpunk2048 (2^11), and a strict superset of it",
     "4096 is a date as well: LIQlocker is the ownerless timelock dated to the year 4096",
-    "This map lives inside the organization it maps and lists itself; its repository, map, is private"
+    "This map lives inside the organization it maps, and lists itself"
   ],
   "categories": [
     {
@@ -54,5 +54,6 @@
       ]
     }
   ],
-  "source": "https://github.com/cypherpunk4096/map"
+  "source": "https://github.com/cypherpunk4096/map",
+  "footer": "Thank you to the 100,000 developers and the million man-hours that made this possible. At an assumed 100 W a workstation, that is 10,000 kW (10 MW) with everyone at work at once, and 100,000 kWh (100 MWh) over the million hours."
 }
