@@ -3,6 +3,8 @@
 
 The map of [cypherpunk4096](https://github.com/cypherpunk4096), kept inside it: every public repository of the organization, this one included.
 
+**Open the map:** <https://cypherpunk4096.github.io/map/>
+
 **Agents:** read [llms.txt](https://raw.githubusercontent.com/cypherpunk4096/map/main/llms.txt) first. It is one line and one link per repository.
 
 ![4096 cells, one for each year from 1 to 4096, with 2026 lit](gfx/field.svg)
@@ -75,7 +77,7 @@ The developers and the hours are a tribute in round numbers, not a count. The el
 | File | What it is |
 |---|---|
 | [llms.txt](llms.txt) | The fast read for agents: one line per repository |
-| [site/](site/) | The browsable map. Clone, then open `site/index.html`, or `node site/server.js` |
+| [site/](site/) | The browsable map. Online at <https://cypherpunk4096.github.io/map/>, or clone and open `site/index.html` |
 | [site/llms.txt](site/llms.txt) · [site/cypherpunk4096.xml](site/cypherpunk4096.xml) | The full map for machines |
 | [cypherpunk4096/repomapper.json](cypherpunk4096/repomapper.json) · [site.json](site.json) · [theme.css](theme.css) | Categories, text and theme |
 | [refresh.py](refresh.py) | Takes a new snapshot and rebuilds everything here, this page included |
